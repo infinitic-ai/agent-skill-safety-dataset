@@ -4,7 +4,12 @@
 Default scope: filename:SKILL.md and filename:skill.md only.
 Optionally prints broader experimental queries behind --include-broader
 (default OFF). Broader mode still targets SKILL.md paths — not hooks,
-manifests, or AGENTS.md as corpus sources.
+manifests, or AGENTS.md as discovery roots.
+
+Option C package bundling (skill-folder siblings + depth-2 reference
+closure under max-files/bytes/tokens caps) is a future collector step —
+see collectors/README.md and docs/SOURCES.md. This stub does not fetch
+bundles or write a corpus.
 
 Uses GH_TOKEN from the environment when present. Never prints the token.
 """
@@ -82,7 +87,8 @@ def print_planned_queries(*, include_broader: bool) -> None:
         print("Tip: pass --include-broader to show experimental SKILL.md path queries.")
         print("     Hooks, manifests, and AGENTS.md are not corpus sources.\n")
     print("Next steps (not implemented in this stub):")
-    print("  discover → fetch → license/filter → normalize (v4, file_type=skill_md)")
+    print("  discover → Option C bundle (siblings + depth≤2 refs, caps)")
+    print("  → license/filter → normalize (v4, file_type=skill_md + bundle)")
     print("  → structure/safety labels → shard + checksum → Google Drive staging")
     print()
     print(f"GH_TOKEN present: {'yes' if _token_present() else 'no'}")

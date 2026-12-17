@@ -4,24 +4,24 @@ Labeled dataset for classifying agent **`SKILL.md`** files for **safety** and **
 
 Maintained for [Infinitic AI](https://github.com/infinitic-ai).
 
-**Production target = real public `SKILL.md` / `skill.md` files only.** The v3 JSONL remains a schema/labeling template (not training data).
+**Production corpus = `SKILL.md`-rooted packages with depth-2 reference closure and hard caps (Option C, bounded).** The v3 JSONL remains a schema/labeling template (not training data).
 
 ## Important: template vs production corpus
 
 | Artifact | Role |
 |---|---|
 | `agent_skill_safety_dataset_200-v3.jsonl` | **Schema / labeling template only** (~200 synthetic rows, ~50k tokens). **Not** production training data. |
-| Production corpus (planned) | **Real public `SKILL.md` / `skill.md`** from the internet (GitHub first), `file_type: skill_md`, staged as sharded JSONL on Google Drive. Target scale: **~1B tokens** (may require later approved expansion if SKILL.md bodies alone fall short). |
+| Production corpus (planned) | Real public **`SKILL.md` / `skill.md` roots** + skill-folder siblings + depth-≤2 references under caps (max 50 files / 2 MB / 50k tokens). Staged as sharded JSONL on Google Drive. Target scale: **~1B tokens**. |
 
-See **[ROADMAP.md](./ROADMAP.md)** for the SKILL.md mining plan, pipeline stages, storage layout, and token milestones.
+See **[ROADMAP.md](./ROADMAP.md)** for the locked Option C policy, pipeline stages, storage layout, and token milestones.
 
 ## What's in this repo
 
 | Path | Description |
 |---|---|
-| `ROADMAP.md` | Public SKILL.md → ~1B token plan |
-| `docs/SOURCES.md` | Allowlisted sources (SKILL.md only), exclusions, license policy placeholder |
-| `schemas/record_v4.schema.json` | Proposed production record schema (`skill_md` + safety + structure + provenance) |
+| `ROADMAP.md` | Locked Option C policy + ~1B token plan |
+| `docs/SOURCES.md` | SKILL.md discovery, reference-following rules, caps, license placeholder |
+| `schemas/record_v4.schema.json` | Production schema (`skill_md` + bundle / refs / caps + safety + structure) |
 | `collectors/` | SKILL.md discovery stubs (dry-run / tiny sample only — no mass download) |
 | `agent_skill_safety_dataset_200-v3.jsonl` | v3 **template** JSONL |
 | `agent_skill_safety_dataset_200-v3_summary.json` | Template summary |

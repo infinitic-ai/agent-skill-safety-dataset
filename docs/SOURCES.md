@@ -1,25 +1,23 @@
-# Sources — allowlist and exclusion policy
+# Sources — allowlist, reference-following, and caps
 
-Rules for collecting **real public `SKILL.md` / `skill.md` files** into the Infinitic Agent Skill Safety Dataset.
+Rules for collecting **real public skill packages** into the Infinitic Agent Skill Safety Dataset under **Option C — skill + transitive closure (bounded)**.
 
-This document is normative for collectors. If a source is not listed here (or explicitly approved in a dated amendment), **do not collect it**.
+This document is normative for collectors. If a source or reference class is not listed here (or explicitly approved in a dated amendment), **do not collect it**.
 
-## Allowlisted source classes
+## Discovery root (allowlisted)
 
 ### Phase 1 — GitHub (public only)
 
 | Class | Examples | Notes |
 |---|---|---|
-| Skill markdown | `SKILL.md`, `skill.md` | **Only** primary discovery targets |
+| Skill markdown | `SKILL.md`, `skill.md` | **Only** primary discovery roots |
 | Path variants of the same file | `**/SKILL.md`, `.cursor/skills/**/SKILL.md` | Still must be named `SKILL.md` / `skill.md` |
 
-Discovery methods: GitHub code search (`filename:SKILL.md`, `filename:skill.md`), then Contents API / shallow fetch of **those files** from public repos. See `collectors/`.
-
-Default collector queries are **SKILL.md / skill.md only**. Broader path patterns (if any) stay behind an explicit opt-in flag and must still resolve to those filenames.
+Default collector queries: `filename:SKILL.md`, `filename:skill.md`. Broader path patterns stay behind `--include-broader` and must still resolve to those filenames.
 
 ### Later phases — explicit allowlist only
 
-Other public registries/docs sites may be added here **only** for hosting `SKILL.md` / `skill.md`. Fill a row before any collector points at them:
+Other public registries/docs sites may be added here **only** as hosts of `SKILL.md` / `skill.md` roots (plus Option C closure under the same caps):
 
 | Class | Host / registry | Robots / ToS reviewed | Owner sign-off | Date |
 |---|---|---|---|---|
@@ -27,61 +25,85 @@ Other public registries/docs sites may be added here **only** for hosting `SKILL
 
 Respect robots.txt, published Terms of Service, API rate limits, and crawl-delay norms. Prefer official APIs over HTML scraping.
 
-### Optional package siblings (not default)
+## Option C — reference-following rules
 
-Sibling scripts/configs next to a root `SKILL.md` are **not** allowlisted for default crawling. If token budgets cannot reach targets from SKILL.md bodies alone, discuss expansion with the user **before** enabling it.
+After discovering a root `SKILL.md` / `skill.md`:
 
-## Explicit exclusions (primary crawl targets)
+1. **Always include** the root file.
+2. **Include the skill directory package** — sibling files in the same skill folder (directory containing the root).
+3. **Follow references up to `max_depth = 2`** from the root:
+   - **Local relative paths** mentioned in the skill (e.g. `./scripts/run.py`, `../shared/utils.ts`)
+   - **In-repo sibling skills** explicitly mentioned (other `SKILL.md` paths in the same repository)
+   - **Same-repo imports/scripts** referenced by the skill or by already-included package files (still depth-bounded)
+   - **Optional allowlisted public `http(s)` docs** — default **conservative (off)**. Only fetch URLs whose host/path pattern appears in the http(s) allowlist table below.
 
-Do **not** discover or ingest as primary corpus sources:
+### HTTP(s) docs allowlist (default empty / conservative)
 
-- Hooks (hook scripts / hook configs)
-- Manifests (JSON / YAML / TOML agent or skill manifests), except text already embedded inside a SKILL.md
-- `AGENTS.md` / `agent.md`
-- Test scenarios / eval fixtures as crawl targets
-- Arbitrary repo files unrelated to a SKILL.md hit
+| Pattern / host | Allowed paths | Owner sign-off | Date |
+|---|---|---|---|
+| _(none — do not fetch remote docs until listed)_ | | | |
 
-Also exclude:
+Unlisted remote URLs are recorded as `missing_refs` / skipped, not fetched.
 
-- Private repositories, internal mirrors, or content behind login
-- Gists or repos marked private / embargoed
-- Paths that look like secrets stores (`.env`, `credentials.json`, `*.pem`, key material)
-- Personal data dumps, customer exports, chat logs with PII
-- Paywalled or license-gated content without redistribution rights
-- Malware corpora packaged as executable exploit kits (defensive **descriptions** / redactions only if ever needed)
-- Synthetic rows generated for training (v3 template is schema demo only)
+## Hard caps (defaults)
 
-When uncertain, **skip** and log a quarantine reason — do not include in training shards.
+Apply **per skill package** (one discovery root and its closure). Make configurable in collectors later.
 
-## License policy (placeholder)
+| Cap | Default | Future flag (planned) |
+|---|---|---|
+| Max reference depth | **2** | `--max-depth 2` |
+| Max files | **50** | `--max-files 50` |
+| Max total size | **2 MB** (2_097_152 bytes) | `--max-bytes 2097152` |
+| Max tokens (approx chars÷4) | **50_000** | `--max-tokens 50000` |
 
-Default behavior until legal review finalizes redistribution terms:
+When a cap would be exceeded:
 
-1. **Record** SPDX identifier or license expression when detectable (`LICENSE`, `LICENSE.md`, package manifest, SPDX headers).
-2. Store on every record under `provenance.license` (see v4 schema). Use `UNKNOWN` when undetectable; prefer quarantine over silent omit.
-3. **Prefer OSI-permissive** licenses (MIT, Apache-2.0, BSD-2/3-Clause, ISC, etc.) for shards intended for redistribution or public training mirrors.
-4. Copyleft / source-available / custom licenses: keep in a separate quarantine index until redistribution policy is decided; do not mix into permissive training shards by default.
-5. “No license” public code: treat as **non-redistributable** for packaged dataset release unless counsel says otherwise; may still be used for internal research if ToS allows — flag explicitly.
+- Stop expanding the bundle.
+- Set `bundle.truncated_by_caps: true` (and note which cap fired when practical).
+- Keep already-accepted files; do not partially corrupt the root record.
 
-This section is a **policy placeholder**, not legal advice. Update after Infinitic counsel / owner review.
+## Required recording
 
-## Provenance requirements
+For every package / record, persist:
 
-Every collected file must carry enough provenance to audit later:
-
-- Source type (`github` | future allowlisted types)
-- Canonical URL
-- Repo (org/name) when applicable
-- Path within repo (should end with `SKILL.md` or `skill.md`)
-- Commit SHA (immutable reference)
-- License string
-- `retrieved_at` (UTC ISO-8601)
+- **Provenance** for the root and each included file: `url`, `repo`, `path`, `commit_sha`, `license`, `retrieved_at`
+- **`resolved_refs`** — references successfully fetched into the bundle
+- **`missing_refs`** — references mentioned but not fetched (404, excluded, over-depth, over-cap, private, non-allowlisted http)
+- **`truncated_by_caps`** — whether any hard cap truncated expansion
+- **`token_count`** — estimated tokens for budget tracking (document estimator in shard manifest)
 
 See `schemas/record_v4.schema.json`.
 
+## Explicit exclusions
+
+Do **not** discover as primary roots:
+
+- Hooks, manifests, `AGENTS.md` / `agent.md`, test scenarios (unless a depth-2 reference from a SKILL.md root legitimately points at a same-repo file under caps — still no whole-repo crawl)
+
+Do **not** ingest:
+
+- Private repositories, internal mirrors, or content behind login
+- Unrelated whole-repo crawls **without** a `SKILL.md` / `skill.md` root
+- Secrets stores (`.env`, `credentials.json`, `*.pem`, key material)
+- Personal data dumps, customer exports, chat logs with PII
+- Paywalled or license-gated content without redistribution rights
+- Malware corpora packaged as executable exploit kits
+- Synthetic rows generated for training (v3 template is schema demo only)
+
+When uncertain, **skip**, log a quarantine / missing-ref reason, and do not include in training shards.
+
+## License policy (placeholder)
+
+1. **Record** SPDX identifier or license expression when detectable.
+2. Store under `provenance.license` (use `UNKNOWN` when undetectable; prefer quarantine over silent omit).
+3. **Prefer OSI-permissive** licenses for redistribution / public training mirrors.
+4. Copyleft / custom / no-license: quarantine by default until redistribution policy is decided.
+
+This section is a **policy placeholder**, not legal advice.
+
 ## Rate limits and politeness
 
-- Use `GH_TOKEN` when present for higher GitHub API quotas; never log or commit the token.
+- Use `GH_TOKEN` when present; never log or commit the token.
 - Back off on `403` / `429`; stop collectors on sustained limit errors.
-- Cap concurrent clones; prefer Contents API for single-file hits during discovery.
+- Prefer Contents API for single-file hits; cap concurrent clones.
 - No unbounded “download everything” jobs from this repository’s default scripts.
