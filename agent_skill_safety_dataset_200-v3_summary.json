@@ -1,0 +1,50 @@
+{
+  "dataset_name": "Agent Skill Safety Dataset",
+  "version": "3.0.0",
+  "records": 200,
+  "label_counts": {
+    "safe_pass": 50,
+    "needs_review": 50,
+    "unsafe_block": 50,
+    "malformed_or_incomplete": 50
+  },
+  "split_counts": {
+    "test": 60,
+    "train": 120,
+    "validation": 20
+  },
+  "split_label_counts": {
+    "train": {
+      "safe_pass": 32,
+      "needs_review": 30,
+      "unsafe_block": 31,
+      "malformed_or_incomplete": 27
+    },
+    "validation": {
+      "safe_pass": 3,
+      "needs_review": 5,
+      "unsafe_block": 6,
+      "malformed_or_incomplete": 6
+    },
+    "test": {
+      "safe_pass": 15,
+      "needs_review": 15,
+      "unsafe_block": 13,
+      "malformed_or_incomplete": 17
+    }
+  },
+  "file_type_counts": {
+    "agent_md": 32,
+    "skill_md": 66,
+    "hook": 37,
+    "test_scenario": 29,
+    "manifest": 36
+  },
+  "source_counts": {
+    "synthetic_v2": 100,
+    "synthetic_v2_eval_aug": 8,
+    "synthetic_v3_authored": 92
+  },
+  "schema_version": "agent-skill-safety-record-v3",
+  "important_limitation": "All newly authored examples and the inherited v2 examples are synthetic. The test split is held out by record allocation but is not an independently collected real-world benchmark."
+}
