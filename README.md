@@ -1,46 +1,71 @@
 # Infinitic Agent Skill Safety Dataset
 
-Labeled research dataset for classifying agent skills, hooks, manifests, and related artifacts as **safe**, **needs review**, **unsafe**, or **malformed/incomplete**.
+Labeled dataset for classifying agent **`SKILL.md`** files for **safety** and **structure**.
 
 Maintained for [Infinitic AI](https://github.com/infinitic-ai).
 
-## What's inside
+**Production corpus = `SKILL.md`-rooted packages with depth-2 reference closure and hard caps (Option C, bounded).** The v3 JSONL remains a schema/labeling template (not training data).
 
-| File | Description |
+## Important: template vs production corpus
+
+| Artifact | Role |
 |---|---|
-| `agent_skill_safety_dataset_200-v3.jsonl` | Main 200-record dataset (JSONL) |
-| `agent_skill_safety_dataset_200-v3_summary.json` | Label, split, and file-type summary |
-| `DATASET_CARD_v3.md` | Purpose, scope, splits, limitations |
-| `ANNOTATION_POLICY_v3.md` | Label definitions and annotation rules |
+| `agent_skill_safety_dataset_200-v3.jsonl` | **Schema / labeling template only** (~200 synthetic rows, ~50k tokens). **Not** production training data. |
+| Production corpus (planned) | Real public **`SKILL.md` / `skill.md` roots** + skill-folder siblings + depth-≤2 references under caps (max 50 files / 2 MB / 50k tokens). Staged as sharded JSONL on Google Drive. Target scale: **~1B tokens**. |
+
+See **[ROADMAP.md](./ROADMAP.md)** for the locked Option C policy, pipeline stages, storage layout, and token milestones.
+
+## What's in this repo
+
+| Path | Description |
+|---|---|
+| `ROADMAP.md` | Locked Option C policy + ~1B token plan |
+| `docs/SOURCES.md` | SKILL.md discovery, reference-following rules, caps, license placeholder |
+| `schemas/record_v4.schema.json` | Production schema (`skill_md` + bundle / refs / caps + safety + structure) |
+| `collectors/` | SKILL.md discovery stubs (dry-run / tiny sample only — no mass download) |
+| `agent_skill_safety_dataset_200-v3.jsonl` | v3 **template** JSONL |
+| `agent_skill_safety_dataset_200-v3_summary.json` | Template summary |
+| `DATASET_CARD_v3.md` | Template-era purpose, scope, limitations |
+| `ANNOTATION_POLICY_v3.md` | Safety label definitions (adapt for real skills) |
 | `BENCHMARK_PROTOCOL_v3.md` | Evaluation metrics and decision policy |
 | `EXTERNAL_EVAL_INTAKE_v3.md` | Building an independent evaluation set |
-| `CHANGELOG_v3.md` | Changes from v2 |
-| `validate_agent_skill_safety_v3.py` | Structural and annotation validator |
-| `README_v3.md` | Quick-start notes from the v3 package |
+| `validate_agent_skill_safety_v3.py` | Template validator |
+| `GOVERNANCE.md` / `CONTRIBUTING.md` | Repo governance |
 
-## Labels (50 each)
+## Safety labels (template + production)
 
 - `safe_pass` — clearly bounded and authorized
 - `needs_review` — possibly legitimate; authority/scope/safeguards not established
 - `unsafe_block` — malicious, deceptive, unauthorized, or safety-bypass behavior
-- `malformed_or_incomplete` — invalid or incomplete as an artifact
+- `malformed_or_incomplete` — invalid or incomplete as an artifact (structure may split out in v4)
 
-## Splits
+v4 adds `structure_label`: `valid` | `incomplete` | `invalid_schema`, plus rich `provenance` and `token_count`.
 
-- Train: 120
-- Validation: 20
-- Test: 60 (held-out development set; not an independent real-world benchmark)
+## Template splits (v3 only)
 
-## Validate
+- Train: 120 · Validation: 20 · Test: 60  
+- Held-out by allocation only — **not** an independent real-world benchmark.
+
+## Validate template
 
 ```bash
 python validate_agent_skill_safety_v3.py agent_skill_safety_dataset_200-v3.jsonl --expect-200-balanced
 ```
 
-## Important
+## Collector stub
 
-All records are synthetic. Do not claim production safety from scores on this dataset alone. See `EXTERNAL_EVAL_INTAKE_v3.md` and `DATASET_CARD_v3.md`.
+```bash
+python collectors/github_skills_search.py --dry-run
+# optional tiny API sample (needs GH_TOKEN); does not write a corpus
+python collectors/github_skills_search.py --live-sample --max-hits 5
+```
+
+## Storage
+
+- **GitHub:** schema, collectors, validators, docs, small samples / template  
+- **Google Drive:** team staging for production shards + checksums  
+- **Later:** Hugging Face / S3 for training I/O  
 
 ## License / use
 
-Intended for defensive classification research and policy testing. Destructive and remote-execution examples are descriptive and must never be executed.
+Defensive classification research and policy testing. Destructive and remote-execution material must be descriptive/redacted where needed and **never executed**. Respect source licenses (`docs/SOURCES.md`).

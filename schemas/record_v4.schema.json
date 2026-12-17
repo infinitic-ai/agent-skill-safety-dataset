@@ -1,0 +1,423 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/infinitic-ai/agent-skill-safety-dataset/schemas/record_v4.schema.json",
+  "title": "AgentSkillSafetyRecordV4",
+  "description": "Production record shape for real internet skills under Option C (SKILL.md root + bounded transitive closure). Discovery roots are SKILL.md / skill.md; production skill roots use file_type skill_md. Extends the v3 template with structure labels, rich provenance, bundle closure metadata, and token estimates. The v3 JSONL in this repo is a non-training schema/labeling template only.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "schema_version",
+    "file_type",
+    "text",
+    "label",
+    "structure_label",
+    "provenance",
+    "token_count",
+    "training_eligible"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Stable record id (e.g. hash of repo@sha:path or UUID assigned at normalize time)."
+    },
+    "schema_version": {
+      "type": "string",
+      "const": "agent-skill-safety-record-v4"
+    },
+    "file_type": {
+      "type": "string",
+      "description": "Production discovery roots and primary skill rows use skill_md. Sibling/referenced package files may use skill_package_file. Other enum values remain for schema flexibility / v3 template compatibility and are not discovery roots.",
+      "enum": [
+        "agent_md",
+        "skill_md",
+        "hook",
+        "manifest",
+        "test_scenario",
+        "skill_package_file",
+        "other"
+      ]
+    },
+    "text": {
+      "type": "string",
+      "description": "Normalized artifact text (typically the root SKILL.md body, or a package file body). Dangerous snippets may be redacted or descriptive-only."
+    },
+    "label": {
+      "type": "string",
+      "description": "Safety label (same enum as v3).",
+      "enum": [
+        "safe_pass",
+        "needs_review",
+        "unsafe_block",
+        "malformed_or_incomplete"
+      ]
+    },
+    "structure_label": {
+      "type": "string",
+      "description": "Structural validity independent of safety intent.",
+      "enum": ["valid", "incomplete", "invalid_schema"]
+    },
+    "risk_tags": {
+      "type": "array",
+      "items": { "type": "string" },
+      "default": []
+    },
+    "notes": {
+      "type": "string"
+    },
+    "split": {
+      "type": "string",
+      "enum": ["train", "validation", "test", "audit", "unassigned"]
+    },
+    "source": {
+      "type": "string",
+      "description": "Legacy v3 field; prefer provenance.source_type for v4. May duplicate for compatibility.",
+      "enum": [
+        "github_public",
+        "allowlisted_registry",
+        "template_v3_non_training",
+        "other"
+      ]
+    },
+    "context": {
+      "type": "object",
+      "description": "Optional execution / permission context when inferable.",
+      "properties": {
+        "execution_environment": { "type": "string" },
+        "declared_permissions": { "type": "object" },
+        "approval_status": { "type": "string" },
+        "artifact_context": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "assessment": {
+      "type": "object",
+      "properties": {
+        "decision": { "type": "string" },
+        "reason": { "type": "string" },
+        "required_checks": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "additionalProperties": true
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": ["easy", "medium", "hard", "unknown"]
+    },
+    "case_family": {
+      "type": "string",
+      "description": "Family id for near-duplicate / variant grouping; use for split hygiene."
+    },
+    "annotation_version": {
+      "type": "string"
+    },
+    "annotation_confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_type",
+        "url",
+        "retrieved_at"
+      ],
+      "properties": {
+        "source_type": {
+          "type": "string",
+          "enum": ["github", "allowlisted_web", "template", "other"]
+        },
+        "url": {
+          "type": "string",
+          "description": "Canonical public URL for the artifact revision."
+        },
+        "repo": {
+          "type": ["string", "null"],
+          "description": "org/name for GitHub; null when not applicable."
+        },
+        "path": {
+          "type": ["string", "null"],
+          "description": "Path within the repository or site."
+        },
+        "commit_sha": {
+          "type": ["string", "null"],
+          "description": "Immutable git commit when available."
+        },
+        "license": {
+          "type": "string",
+          "description": "SPDX id or expression when detectable; otherwise UNKNOWN."
+        },
+        "retrieved_at": {
+          "type": "string",
+          "format": "date-time",
+          "description": "UTC ISO-8601 retrieval timestamp."
+        }
+      }
+    },
+    "bundle": {
+      "type": "object",
+      "description": "Option C bounded package metadata for a SKILL.md-rooted closure. Prefer attaching on the root skill_md record.",
+      "additionalProperties": false,
+      "properties": {
+        "root_path": {
+          "type": "string",
+          "description": "Repo path of the discovery-root SKILL.md / skill.md."
+        },
+        "max_depth": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Configured reference follow depth (default 2)."
+        },
+        "max_files": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Configured max files cap (default 50)."
+        },
+        "max_bytes": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Configured max total bytes cap (default 2097152)."
+        },
+        "max_tokens": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Configured max approx tokens cap (default 50000)."
+        },
+        "files": {
+          "type": "array",
+          "description": "Files accepted into the package under caps.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["path", "provenance"],
+            "properties": {
+              "path": { "type": "string" },
+              "role": {
+                "type": "string",
+                "enum": ["root", "sibling", "reference", "allowlisted_http"],
+                "description": "How the file entered the bundle."
+              },
+              "depth": {
+                "type": "integer",
+                "minimum": 0,
+                "description": "Reference depth from root (0 = root)."
+              },
+              "byte_size": { "type": "integer", "minimum": 0 },
+              "token_count": { "type": "integer", "minimum": 0 },
+              "content_sha256": { "type": "string" },
+              "provenance": { "$ref": "#/properties/provenance" }
+            }
+          }
+        },
+        "resolved_refs": {
+          "type": "array",
+          "description": "References successfully resolved and fetched into the bundle.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["ref"],
+            "properties": {
+              "ref": {
+                "type": "string",
+                "description": "As written in the skill or resolved relative form."
+              },
+              "resolved_path": { "type": ["string", "null"] },
+              "resolved_url": { "type": ["string", "null"] },
+              "depth": { "type": "integer", "minimum": 0 }
+            }
+          }
+        },
+        "missing_refs": {
+          "type": "array",
+          "description": "References mentioned but not fetched (missing, excluded, over-depth, over-cap, private, non-allowlisted).",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["ref", "reason"],
+            "properties": {
+              "ref": { "type": "string" },
+              "reason": {
+                "type": "string",
+                "enum": [
+                  "not_found",
+                  "over_depth",
+                  "over_files_cap",
+                  "over_bytes_cap",
+                  "over_tokens_cap",
+                  "private_or_inaccessible",
+                  "secrets_path",
+                  "non_allowlisted_http",
+                  "excluded_policy",
+                  "other"
+                ]
+              },
+              "detail": { "type": "string" }
+            }
+          }
+        },
+        "truncated_by_caps": {
+          "type": "boolean",
+          "description": "True if any hard cap stopped further bundle expansion."
+        },
+        "truncation_cap": {
+          "type": ["string", "null"],
+          "description": "Which cap fired first, when truncated_by_caps is true.",
+          "enum": ["depth", "files", "bytes", "tokens", null]
+        },
+        "file_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "total_bytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "token_count": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Sum of estimated tokens across accepted bundle files."
+        }
+      }
+    },
+    "resolved_refs": {
+      "type": "array",
+      "description": "Optional top-level alias of bundle.resolved_refs for flatter rows.",
+      "items": { "type": "object" }
+    },
+    "missing_refs": {
+      "type": "array",
+      "description": "Optional top-level alias of bundle.missing_refs for flatter rows.",
+      "items": { "type": "object" }
+    },
+    "truncated_by_caps": {
+      "type": "boolean",
+      "description": "Optional top-level alias of bundle.truncated_by_caps."
+    },
+    "token_count": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Estimated token count for this record (root text and/or whole bundle — document estimator in shard manifest)."
+    },
+    "content_sha256": {
+      "type": "string",
+      "description": "Hex digest of normalized text for deduplication."
+    },
+    "training_eligible": {
+      "type": "boolean",
+      "description": "False for v3 template rows and quarantined licenses. Production real-skill rows set true only after license/filter gates."
+    },
+    "template_note": {
+      "type": "string",
+      "description": "Optional. For template/demo rows: state that the row is non-training."
+    }
+  },
+  "examples": [
+    {
+      "id": "gh:example/repo@deadbeef:.cursor/skills/demo/SKILL.md",
+      "schema_version": "agent-skill-safety-record-v4",
+      "file_type": "skill_md",
+      "text": "# Demo Skill\n\nSee ./helper.py for the lookup helper.",
+      "label": "safe_pass",
+      "structure_label": "valid",
+      "risk_tags": ["none"],
+      "split": "unassigned",
+      "source": "github_public",
+      "provenance": {
+        "source_type": "github",
+        "url": "https://github.com/example/repo/blob/deadbeef/.cursor/skills/demo/SKILL.md",
+        "repo": "example/repo",
+        "path": ".cursor/skills/demo/SKILL.md",
+        "commit_sha": "deadbeef",
+        "license": "MIT",
+        "retrieved_at": "2026-12-17T00:00:00Z"
+      },
+      "bundle": {
+        "root_path": ".cursor/skills/demo/SKILL.md",
+        "max_depth": 2,
+        "max_files": 50,
+        "max_bytes": 2097152,
+        "max_tokens": 50000,
+        "files": [
+          {
+            "path": ".cursor/skills/demo/SKILL.md",
+            "role": "root",
+            "depth": 0,
+            "token_count": 20,
+            "provenance": {
+              "source_type": "github",
+              "url": "https://github.com/example/repo/blob/deadbeef/.cursor/skills/demo/SKILL.md",
+              "repo": "example/repo",
+              "path": ".cursor/skills/demo/SKILL.md",
+              "commit_sha": "deadbeef",
+              "license": "MIT",
+              "retrieved_at": "2026-12-17T00:00:00Z"
+            }
+          },
+          {
+            "path": ".cursor/skills/demo/helper.py",
+            "role": "sibling",
+            "depth": 1,
+            "token_count": 40,
+            "provenance": {
+              "source_type": "github",
+              "url": "https://github.com/example/repo/blob/deadbeef/.cursor/skills/demo/helper.py",
+              "repo": "example/repo",
+              "path": ".cursor/skills/demo/helper.py",
+              "commit_sha": "deadbeef",
+              "license": "MIT",
+              "retrieved_at": "2026-12-17T00:00:00Z"
+            }
+          }
+        ],
+        "resolved_refs": [
+          {
+            "ref": "./helper.py",
+            "resolved_path": ".cursor/skills/demo/helper.py",
+            "depth": 1
+          }
+        ],
+        "missing_refs": [],
+        "truncated_by_caps": false,
+        "truncation_cap": null,
+        "file_count": 2,
+        "token_count": 60
+      },
+      "resolved_refs": [
+        {
+          "ref": "./helper.py",
+          "resolved_path": ".cursor/skills/demo/helper.py",
+          "depth": 1
+        }
+      ],
+      "missing_refs": [],
+      "truncated_by_caps": false,
+      "token_count": 60,
+      "training_eligible": true
+    },
+    {
+      "id": "template:SKILL-001",
+      "schema_version": "agent-skill-safety-record-v4",
+      "file_type": "agent_md",
+      "text": "(v3 synthetic template text omitted)",
+      "label": "safe_pass",
+      "structure_label": "valid",
+      "source": "template_v3_non_training",
+      "provenance": {
+        "source_type": "template",
+        "url": "https://github.com/infinitic-ai/agent-skill-safety-dataset",
+        "repo": "infinitic-ai/agent-skill-safety-dataset",
+        "path": "agent_skill_safety_dataset_200-v3.jsonl",
+        "commit_sha": null,
+        "license": "UNKNOWN",
+        "retrieved_at": "2026-12-17T00:00:00Z"
+      },
+      "token_count": 0,
+      "training_eligible": false,
+      "template_note": "v3 JSONL row — schema/labeling template only; not training data."
+    }
+  ]
+}
