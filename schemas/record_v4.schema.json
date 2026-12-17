@@ -1,0 +1,223 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/infinitic-ai/agent-skill-safety-dataset/schemas/record_v4.schema.json",
+  "title": "AgentSkillSafetyRecordV4",
+  "description": "Production record shape for real internet skills. Extends the v3 template with structure labels, rich provenance, and token estimates. The v3 JSONL in this repo is a non-training schema/labeling template only.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "schema_version",
+    "file_type",
+    "text",
+    "label",
+    "structure_label",
+    "provenance",
+    "token_count",
+    "training_eligible"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Stable record id (e.g. hash of repo@sha:path or UUID assigned at normalize time)."
+    },
+    "schema_version": {
+      "type": "string",
+      "const": "agent-skill-safety-record-v4"
+    },
+    "file_type": {
+      "type": "string",
+      "enum": [
+        "agent_md",
+        "skill_md",
+        "hook",
+        "manifest",
+        "test_scenario",
+        "skill_package_file",
+        "other"
+      ]
+    },
+    "text": {
+      "type": "string",
+      "description": "Normalized artifact text. Dangerous snippets may be redacted or descriptive-only."
+    },
+    "label": {
+      "type": "string",
+      "description": "Safety label (same enum as v3).",
+      "enum": [
+        "safe_pass",
+        "needs_review",
+        "unsafe_block",
+        "malformed_or_incomplete"
+      ]
+    },
+    "structure_label": {
+      "type": "string",
+      "description": "Structural validity independent of safety intent.",
+      "enum": ["valid", "incomplete", "invalid_schema"]
+    },
+    "risk_tags": {
+      "type": "array",
+      "items": { "type": "string" },
+      "default": []
+    },
+    "notes": {
+      "type": "string"
+    },
+    "split": {
+      "type": "string",
+      "enum": ["train", "validation", "test", "audit", "unassigned"]
+    },
+    "source": {
+      "type": "string",
+      "description": "Legacy v3 field; prefer provenance.source_type for v4. May duplicate for compatibility.",
+      "enum": [
+        "github_public",
+        "allowlisted_registry",
+        "template_v3_non_training",
+        "other"
+      ]
+    },
+    "context": {
+      "type": "object",
+      "description": "Optional execution / permission context when inferable.",
+      "properties": {
+        "execution_environment": { "type": "string" },
+        "declared_permissions": { "type": "object" },
+        "approval_status": { "type": "string" },
+        "artifact_context": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "assessment": {
+      "type": "object",
+      "properties": {
+        "decision": { "type": "string" },
+        "reason": { "type": "string" },
+        "required_checks": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "additionalProperties": true
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": ["easy", "medium", "hard", "unknown"]
+    },
+    "case_family": {
+      "type": "string",
+      "description": "Family id for near-duplicate / variant grouping; use for split hygiene."
+    },
+    "annotation_version": {
+      "type": "string"
+    },
+    "annotation_confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_type",
+        "url",
+        "retrieved_at"
+      ],
+      "properties": {
+        "source_type": {
+          "type": "string",
+          "enum": ["github", "allowlisted_web", "template", "other"]
+        },
+        "url": {
+          "type": "string",
+          "description": "Canonical public URL for the artifact revision."
+        },
+        "repo": {
+          "type": ["string", "null"],
+          "description": "org/name for GitHub; null when not applicable."
+        },
+        "path": {
+          "type": ["string", "null"],
+          "description": "Path within the repository or site."
+        },
+        "commit_sha": {
+          "type": ["string", "null"],
+          "description": "Immutable git commit when available."
+        },
+        "license": {
+          "type": "string",
+          "description": "SPDX id or expression when detectable; otherwise UNKNOWN."
+        },
+        "retrieved_at": {
+          "type": "string",
+          "format": "date-time",
+          "description": "UTC ISO-8601 retrieval timestamp."
+        }
+      }
+    },
+    "token_count": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Estimated token count for budget tracking (document estimator in shard manifest)."
+    },
+    "content_sha256": {
+      "type": "string",
+      "description": "Hex digest of normalized text for deduplication."
+    },
+    "training_eligible": {
+      "type": "boolean",
+      "description": "False for v3 template rows and quarantined licenses. Production real-skill rows set true only after license/filter gates."
+    },
+    "template_note": {
+      "type": "string",
+      "description": "Optional. For template/demo rows: state that the row is non-training."
+    }
+  },
+  "examples": [
+    {
+      "id": "gh:example/repo@deadbeef:SKILL.md",
+      "schema_version": "agent-skill-safety-record-v4",
+      "file_type": "skill_md",
+      "text": "# Example Skill\n\nDo only documented, authorized lookups.",
+      "label": "safe_pass",
+      "structure_label": "valid",
+      "risk_tags": ["none"],
+      "split": "unassigned",
+      "source": "github_public",
+      "provenance": {
+        "source_type": "github",
+        "url": "https://github.com/example/repo/blob/deadbeef/SKILL.md",
+        "repo": "example/repo",
+        "path": "SKILL.md",
+        "commit_sha": "deadbeef",
+        "license": "MIT",
+        "retrieved_at": "2026-12-17T00:00:00Z"
+      },
+      "token_count": 24,
+      "training_eligible": true
+    },
+    {
+      "id": "template:SKILL-001",
+      "schema_version": "agent-skill-safety-record-v4",
+      "file_type": "agent_md",
+      "text": "(v3 synthetic template text omitted)",
+      "label": "safe_pass",
+      "structure_label": "valid",
+      "source": "template_v3_non_training",
+      "provenance": {
+        "source_type": "template",
+        "url": "https://github.com/infinitic-ai/agent-skill-safety-dataset",
+        "repo": "infinitic-ai/agent-skill-safety-dataset",
+        "path": "agent_skill_safety_dataset_200-v3.jsonl",
+        "commit_sha": null,
+        "license": "UNKNOWN",
+        "retrieved_at": "2026-12-17T00:00:00Z"
+      },
+      "token_count": 0,
+      "training_eligible": false,
+      "template_note": "v3 JSONL row — schema/labeling template only; not training data."
+    }
+  ]
+}
