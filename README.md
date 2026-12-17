@@ -1,26 +1,28 @@
 # Infinitic Agent Skill Safety Dataset
 
-Labeled dataset for classifying **agent skills** and related artifacts for **safety** and **structure**.
+Labeled dataset for classifying agent **`SKILL.md`** files for **safety** and **structure**.
 
 Maintained for [Infinitic AI](https://github.com/infinitic-ai).
+
+**Production target = real public `SKILL.md` / `skill.md` files only.** The v3 JSONL remains a schema/labeling template (not training data).
 
 ## Important: template vs production corpus
 
 | Artifact | Role |
 |---|---|
 | `agent_skill_safety_dataset_200-v3.jsonl` | **Schema / labeling template only** (~200 synthetic rows, ~50k tokens). **Not** production training data. |
-| Production corpus (planned) | **Real internet skills** mined from public sources (GitHub first), staged as sharded JSONL on Google Drive. Target scale: **~1B tokens**. |
+| Production corpus (planned) | **Real public `SKILL.md` / `skill.md`** from the internet (GitHub first), `file_type: skill_md`, staged as sharded JSONL on Google Drive. Target scale: **~1B tokens** (may require later approved expansion if SKILL.md bodies alone fall short). |
 
-See **[ROADMAP.md](./ROADMAP.md)** for the real-skills mining plan, pipeline stages, storage layout, and token milestones.
+See **[ROADMAP.md](./ROADMAP.md)** for the SKILL.md mining plan, pipeline stages, storage layout, and token milestones.
 
 ## What's in this repo
 
 | Path | Description |
 |---|---|
-| `ROADMAP.md` | Real-skills → ~1B token plan |
-| `docs/SOURCES.md` | Allowlisted sources, exclusions, license policy placeholder |
-| `schemas/record_v4.schema.json` | Proposed production record schema (safety + structure + provenance) |
-| `collectors/` | Discovery stubs (dry-run / tiny sample only — no mass download) |
+| `ROADMAP.md` | Public SKILL.md → ~1B token plan |
+| `docs/SOURCES.md` | Allowlisted sources (SKILL.md only), exclusions, license policy placeholder |
+| `schemas/record_v4.schema.json` | Proposed production record schema (`skill_md` + safety + structure + provenance) |
+| `collectors/` | SKILL.md discovery stubs (dry-run / tiny sample only — no mass download) |
 | `agent_skill_safety_dataset_200-v3.jsonl` | v3 **template** JSONL |
 | `agent_skill_safety_dataset_200-v3_summary.json` | Template summary |
 | `DATASET_CARD_v3.md` | Template-era purpose, scope, limitations |

@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/infinitic-ai/agent-skill-safety-dataset/schemas/record_v4.schema.json",
   "title": "AgentSkillSafetyRecordV4",
-  "description": "Production record shape for real internet skills. Extends the v3 template with structure labels, rich provenance, and token estimates. The v3 JSONL in this repo is a non-training schema/labeling template only.",
+  "description": "Production record shape for real internet skills. Infinitic v4 crawl scope is SKILL.md / skill.md only — production corpus records should use file_type skill_md. Extends the v3 template with structure labels, rich provenance, and token estimates. The v3 JSONL in this repo is a non-training schema/labeling template only.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -27,6 +27,7 @@
     },
     "file_type": {
       "type": "string",
+      "description": "Infinitic production crawl expects skill_md only (from public SKILL.md / skill.md). Other enum values remain for schema flexibility / v3 template compatibility and are not production crawl targets.",
       "enum": [
         "agent_md",
         "skill_md",

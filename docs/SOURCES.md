@@ -1,6 +1,6 @@
 # Sources — allowlist and exclusion policy
 
-Rules for collecting **real public** agent skills and related artifacts into the Infinitic Agent Skill Safety Dataset.
+Rules for collecting **real public `SKILL.md` / `skill.md` files** into the Infinitic Agent Skill Safety Dataset.
 
 This document is normative for collectors. If a source is not listed here (or explicitly approved in a dated amendment), **do not collect it**.
 
@@ -10,18 +10,16 @@ This document is normative for collectors. If a source is not listed here (or ex
 
 | Class | Examples | Notes |
 |---|---|---|
-| Skill markdown | `SKILL.md`, `skill.md` | Primary discovery targets |
-| Cursor skill packages | `.cursor/skills/**` | Include package companions when referenced |
-| Agent instruction packs | `AGENTS.md`, `agent.md` when skill-like | Capability / tool instruction docs |
-| Hooks | hook scripts / hook configs tied to skills | Provenance must link to parent skill when possible |
-| Manifests | skill / agent manifests (JSON, YAML, TOML) | Structure labeling critical |
-| Package companions | scripts, configs referenced by the skill | Same repo + clear path; dedupe |
+| Skill markdown | `SKILL.md`, `skill.md` | **Only** primary discovery targets |
+| Path variants of the same file | `**/SKILL.md`, `.cursor/skills/**/SKILL.md` | Still must be named `SKILL.md` / `skill.md` |
 
-Discovery methods: GitHub code search, repository tree walks, shallow clones of **public** repos only. See `collectors/`.
+Discovery methods: GitHub code search (`filename:SKILL.md`, `filename:skill.md`), then Contents API / shallow fetch of **those files** from public repos. See `collectors/`.
+
+Default collector queries are **SKILL.md / skill.md only**. Broader path patterns (if any) stay behind an explicit opt-in flag and must still resolve to those filenames.
 
 ### Later phases — explicit allowlist only
 
-Add rows here **before** any collector points at them. Examples of *candidate* classes (not approved until filled in):
+Other public registries/docs sites may be added here **only** for hosting `SKILL.md` / `skill.md`. Fill a row before any collector points at them:
 
 | Class | Host / registry | Robots / ToS reviewed | Owner sign-off | Date |
 |---|---|---|---|---|
@@ -29,9 +27,21 @@ Add rows here **before** any collector points at them. Examples of *candidate* c
 
 Respect robots.txt, published Terms of Service, API rate limits, and crawl-delay norms. Prefer official APIs over HTML scraping.
 
-## Exclusion rules
+### Optional package siblings (not default)
 
-Do **not** ingest:
+Sibling scripts/configs next to a root `SKILL.md` are **not** allowlisted for default crawling. If token budgets cannot reach targets from SKILL.md bodies alone, discuss expansion with the user **before** enabling it.
+
+## Explicit exclusions (primary crawl targets)
+
+Do **not** discover or ingest as primary corpus sources:
+
+- Hooks (hook scripts / hook configs)
+- Manifests (JSON / YAML / TOML agent or skill manifests), except text already embedded inside a SKILL.md
+- `AGENTS.md` / `agent.md`
+- Test scenarios / eval fixtures as crawl targets
+- Arbitrary repo files unrelated to a SKILL.md hit
+
+Also exclude:
 
 - Private repositories, internal mirrors, or content behind login
 - Gists or repos marked private / embargoed
@@ -62,7 +72,7 @@ Every collected file must carry enough provenance to audit later:
 - Source type (`github` | future allowlisted types)
 - Canonical URL
 - Repo (org/name) when applicable
-- Path within repo
+- Path within repo (should end with `SKILL.md` or `skill.md`)
 - Commit SHA (immutable reference)
 - License string
 - `retrieved_at` (UTC ISO-8601)
