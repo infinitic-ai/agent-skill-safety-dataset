@@ -52,12 +52,16 @@ v4 adds `structure_label`: `valid` | `incomplete` | `invalid_schema`, plus rich 
 python validate_agent_skill_safety_v3.py agent_skill_safety_dataset_200-v3.jsonl --expect-200-balanced
 ```
 
-## Collector stub
+## Collector stub + M0
 
 ```bash
-python collectors/github_skills_search.py --dry-run
+python3 collectors/github_skills_search.py --dry-run
 # optional tiny API sample (needs GH_TOKEN); does not write a corpus
-python collectors/github_skills_search.py --live-sample --max-hits 5
+python3 collectors/github_skills_search.py --live-sample --max-hits 5
+
+# M0 Option C smoke test (needs GH_TOKEN) — see docs/M0.md
+python3 -m collectors.run_m0 --seeds collectors/fixtures/m0_seeds.json --out-dir /tmp/m0_out
+python3 validate_v4.py /tmp/m0_out/skills_v4_shard_m0.jsonl
 ```
 
 ## Storage

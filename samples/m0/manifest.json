@@ -1,0 +1,55 @@
+{
+  "shard_name": "skills_v4_shard_m0",
+  "created_at": "2026-12-18T13:07:14Z",
+  "n_records": 5,
+  "total_token_count": 16356,
+  "truncated_count": 0,
+  "license_unknown_count": 1,
+  "jsonl_file": "skills_v4_shard_m0.jsonl",
+  "sha256_file": "skills_v4_shard_m0.sha256",
+  "sha256": "65082fd6c2324c5ebfc662f4d73c1c1acc793536d4eb3854e843f493273d2774",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:garden-co/classic-jazz@e51832fd1f49:.cursor/skills/spec/SKILL.md",
+    "gh:pwafire/pwafire@c83a03a5ef9f:.cursor/skills/dev/SKILL.md",
+    "gh:Asymmetric-al/core@04cf97d1913c:.cursor/skills/tdd/SKILL.md",
+    "gh:Asymmetric-al/core@04cf97d1913c:.cursor/skills/pdf/SKILL.md",
+    "gh:TryCaspian/caspian-sdk@718a96d6d04c:.cursor/skills/taste/SKILL.md"
+  ],
+  "milestone": "M0",
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [],
+  "seeds": [
+    {
+      "repo": "garden-co/classic-jazz",
+      "path": ".cursor/skills/spec/SKILL.md",
+      "ref": "e51832fd1f495a771d89f9c26aa9f6a62c3e0690"
+    },
+    {
+      "repo": "pwafire/pwafire",
+      "path": ".cursor/skills/dev/SKILL.md",
+      "ref": "c83a03a5ef9f5b9c908b75e0f72a1b3f22d29c41"
+    },
+    {
+      "repo": "Asymmetric-al/core",
+      "path": ".cursor/skills/tdd/SKILL.md",
+      "ref": "04cf97d1913c2510531f9f6f043f305f3d244211"
+    },
+    {
+      "repo": "Asymmetric-al/core",
+      "path": ".cursor/skills/pdf/SKILL.md",
+      "ref": "04cf97d1913c2510531f9f6f043f305f3d244211"
+    },
+    {
+      "repo": "TryCaspian/caspian-sdk",
+      "path": ".cursor/skills/taste/SKILL.md",
+      "ref": "718a96d6d04cb76c7ccce942d2532fd4adbfd545"
+    }
+  ]
+}
