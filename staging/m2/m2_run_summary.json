@@ -1,0 +1,124 @@
+{
+  "milestone": "M2",
+  "created_at": "2026-12-18T18:14:17Z",
+  "partial_snapshot": true,
+  "notes": "In-repo snapshot while live collect may continue on worker; target 10M not reached.",
+  "n_seeds": 1744,
+  "n_records": 158,
+  "total_token_count": 943120,
+  "n_shards": 18,
+  "target_tokens": 10000000,
+  "target_reached": false,
+  "stopped_reason": "partial_snapshot",
+  "prior_seen_skip_count": 78,
+  "shards": [
+    {
+      "shard_name": "skills_v4_shard_m2_0001",
+      "n_records": 6,
+      "total_token_count": 43020,
+      "sha256": "99275248dc3af39c5ea90713b4c2974c43f4c6459088ee7cb2b25fe5d57844dc"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0002",
+      "n_records": 4,
+      "total_token_count": 73478,
+      "sha256": "c01183726ad401876d6082a5a9758392556134c441109e67f0efa7201c2a709c"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0003",
+      "n_records": 3,
+      "total_token_count": 62690,
+      "sha256": "818af8f8951b6d8ac9c3f8806f34b8c0f12ff70a8875d531863e67dc22ce5906"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0004",
+      "n_records": 4,
+      "total_token_count": 79372,
+      "sha256": "3965a0ceb35f4b67ad2c3b8aa7e95a864d637d302131c8e06a9ecf07ed4f1708"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0005",
+      "n_records": 3,
+      "total_token_count": 42564,
+      "sha256": "b4c960b0343aacbbb60ed813c0927616ce97aba79dc206577c78af9cff658dcf"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0006",
+      "n_records": 13,
+      "total_token_count": 69071,
+      "sha256": "aed65cf44fc19f70a9800a76c6ae61d8ebe6ab5d483a4c7cd8047ad89abf0ee3"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0007",
+      "n_records": 13,
+      "total_token_count": 67105,
+      "sha256": "67ef361abe2532eba444fc07b25da8b39cadc067d8da7835c9f018db61c48cde"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0008",
+      "n_records": 6,
+      "total_token_count": 51085,
+      "sha256": "afaced021de94ddd161fcbb0346b0a7b8611f3c91205742576f6b5895139bf85"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0009",
+      "n_records": 5,
+      "total_token_count": 42667,
+      "sha256": "4689ce02cb4e18c098e4265ba9326d7215d8b6e6ab927a9c380a89258a2bcd0f"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0010",
+      "n_records": 2,
+      "total_token_count": 40015,
+      "sha256": "f81b310cd169ceb551d87b9fa8e7ec592338c7c730be4730f106937fce7b3cd7"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0011",
+      "n_records": 6,
+      "total_token_count": 40275,
+      "sha256": "e146ec7b6c9df2e2464b2cf224c81ed0c987de3b8473597c411f0f9208d65f76"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0012",
+      "n_records": 28,
+      "total_token_count": 41127,
+      "sha256": "e18089f77855a26d5ca26f20b65484b923bb9e63ad7e672f2c7934a4233d46cd"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0013",
+      "n_records": 15,
+      "total_token_count": 71597,
+      "sha256": "b20af7c309deff34124c219100ec97b4bf804e0f0b2f07004bb3d79ad762f735"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0014",
+      "n_records": 14,
+      "total_token_count": 43870,
+      "sha256": "4e1b7e2c69072d159458efffc836e0c912fbb0c7ee72eccf508893c9ac7b1e7e"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0015",
+      "n_records": 15,
+      "total_token_count": 41806,
+      "sha256": "8d3e391db0d8ca19d74ddd01b34a66d27f136dda9b4bc74ebcf798b021cdf548"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0016",
+      "n_records": 15,
+      "total_token_count": 42221,
+      "sha256": "0c99e1e315acd416596b2b09c8af747a3908065cf8def2d6c3db1e9da5812972"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0017",
+      "n_records": 2,
+      "total_token_count": 41668,
+      "sha256": "a302743199e501808e752d1f4d8bb4ff3239bd9756270414015e1d5fa4b4a622"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0018",
+      "n_records": 4,
+      "total_token_count": 49489,
+      "sha256": "984533334fc2546f45e63900c12cf683fda13d2405be569334bfccc1fe030b70"
+    }
+  ]
+}

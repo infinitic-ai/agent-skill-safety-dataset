@@ -1,0 +1,55 @@
+{
+  "shard_name": "skills_v4_shard_m2_0006",
+  "created_at": "2026-12-18T18:09:13Z",
+  "n_records": 13,
+  "total_token_count": 69071,
+  "truncated_count": 0,
+  "license_unknown_count": 2,
+  "jsonl_file": "skills_v4_shard_m2_0006.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0006.sha256",
+  "sha256": "aed65cf44fc19f70a9800a76c6ae61d8ebe6ab5d483a4c7cd8047ad89abf0ee3",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:majiayu000/claude-skill-registry@07cd5d8057c8:skills/data/prowler-docs/SKILL.md",
+    "gh:majiayu000/claude-skill-registry@07cd5d8057c8:skills/other/prod-python/SKILL.md",
+    "gh:majiayu000/claude-skill-registry@07cd5d8057c8:skills/productivity/skill-system-governance/SKILL.md",
+    "gh:majiayu000/claude-skill-registry@07cd5d8057c8:skills/documents/tldr-prompt-thamielis-agents/SKILL.md",
+    "gh:WellApp-ai/Well@c740217c3dd6:plugins/well/skills/connect/SKILL.md",
+    "gh:GarethManning/education-agent-skills@17b648edd3ae:skills/wellbeing-motivation-agency/belonging-classroom-culture-designer/SKILL.md",
+    "gh:majiayu000/claude-skill-registry@07cd5d8057c8:skills/devops/cliproxy-newapi-stack-majiayu000-spellbook/SKILL.md",
+    "gh:majiayu000/claude-skill-registry@07cd5d8057c8:skills/integration/linkedin-cli-dexsdevelopers-site-financeiro/SKILL.md",
+    "gh:griddynamics/rosetta@4df64f66d21e:plugins/rosetta-cursor-light/skills/planning/SKILL.md",
+    "gh:fossasia/visdom-dev@4a7ed04c5bdf:.agents/skills/api-endpoint/SKILL.md",
+    "gh:PranavNagrecha/AwesomeSalesforceSkills@450bcdeaff3e:skills/admin/billing-schedule-setup/SKILL.md",
+    "gh:ComeOnOliver/skillshub@def8531e6511:skills/aiskillstore/marketplace/zhanlincui/doc-coauthoring/SKILL.md",
+    "gh:FuntionalFrost/python-ai-lab@5aa95198e182:SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 6,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "paperclipai/paperclip",
+        "path": ".agents/skills/company-creator/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/paperclipai/paperclip/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "NeoLabHQ/context-engineering-kit",
+        "path": "skills/review-pr/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/NeoLabHQ/context-engineering-kit/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": []
+}

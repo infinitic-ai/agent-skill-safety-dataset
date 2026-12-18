@@ -1,0 +1,60 @@
+{
+  "shard_name": "skills_v4_shard_m2_0016",
+  "created_at": "2026-12-18T18:13:35Z",
+  "n_records": 15,
+  "total_token_count": 42221,
+  "truncated_count": 0,
+  "license_unknown_count": 9,
+  "jsonl_file": "skills_v4_shard_m2_0016.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0016.sha256",
+  "sha256": "0c99e1e315acd416596b2b09c8af747a3908065cf8def2d6c3db1e9da5812972",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:tushyan-parsana/cwe-wise-skills@65c32120aaa0:GENERAL/cis-cassandra41-3.5_119/SKILL.md",
+    "gh:SDF-01/GloriousAgentSkills@ab521bccf1b2:.claude/library/components/skills/career/reference-list-builder/SKILL.md",
+    "gh:AmidVoshakul/opencode-secops-blueprint@0c93058c49ee:.opencode/skills/scroll-experience/SKILL.md",
+    "gh:rhinkle/Mic-Feedback-Monitor@11b396359837:.claude/skills/prd-local/SKILL.md",
+    "gh:usmedishetty/Antigravity-ECC@307c7a638a9e:.agents/skills/fastapi-async-worker/SKILL.md",
+    "gh:recursor/INOV8.Design@f542ffe77332:systems/inov8-orthopedics/SKILL.md",
+    "gh:leviathan-meanders/leviathan-meanders@97dd2f35ad06:.opencode/skills/api-contract-review/SKILL.md",
+    "gh:Smarter-Dev/smarter-dev@5c0072f8663e:.claude/skills/skrift-forms/SKILL.md",
+    "gh:meirborowski/Lodestone@165baa7fcb26:.claude/skills/update-reference-images/SKILL.md",
+    "gh:gabrielmoreira/agent-skills-mirror@adce9037cc9b:mirrors/repos/Ryze-AI-Adgent@marketing-engineering-skills/skills/budget-scenario-planner/SKILL.md",
+    "gh:softnanolab/softnano-plugins@fa058b65686b:plugins/softnano/skills/claude/SKILL.md",
+    "gh:EnesMeyzin98/Meridian@06192ed28f13:agents/skills/decision-support/SKILL.md",
+    "gh:mustmoviemedia/website@6f02be1c6a2b:.claude/skills/remotion-upgrade/SKILL.md",
+    "gh:EngrAhmadHsn/JARVIS@ae03a0445621:.zcode/skills/accessibility-fix/SKILL.md",
+    "gh:gchittora/Pulsetrack@8f2f37fe4377:.agent/skills/audio-transcriber/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 16,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "citytexi/he-perpowers",
+        "path": "plugins/screen-spec/skills/query/SKILL.md",
+        "ref": "main"
+      },
+      "error": "root missing",
+      "details": [
+        "HTTP 404 for https://api.github.com/repos/citytexi/he-perpowers/contents/plugins/screen-spec/skills/query/SKILL.md?ref=f0707b4a07890e286c91780feb7bb218fbcbcba1: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+      ]
+    },
+    {
+      "seed": {
+        "repo": "sarthkdobriyal/hisaabi",
+        "path": ".codebuddy/skills/seo-project-setup/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/sarthkdobriyal/hisaabi/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": []
+}

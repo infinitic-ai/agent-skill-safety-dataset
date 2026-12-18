@@ -1,0 +1,38 @@
+{
+  "shard_name": "skills_v4_shard_m2_0018",
+  "created_at": "2026-12-18T18:13:54Z",
+  "n_records": 4,
+  "total_token_count": 49489,
+  "truncated_count": 0,
+  "license_unknown_count": 4,
+  "jsonl_file": "skills_v4_shard_m2_0018.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0018.sha256",
+  "sha256": "984533334fc2546f45e63900c12cf683fda13d2405be569334bfccc1fe030b70",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:cbbkrd-tech/jl-finishes@afc7f85ddcf2:.claude/skills/local-seo-execute/SKILL.md",
+    "gh:NeuralBlitz/ncx@687d1e00fc7c:ncx/.opencode/skills/data-mining-interpretation-fundamental/SKILL.md",
+    "gh:aarondevl/DungeonPuzzle@09dd962d4978:.gemini/skills/assets-prefab-open/SKILL.md",
+    "gh:luciano-stefano-meloclaps/platform-argentum@4295c2e639ed:.claude/skills/identidad-argentum/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 18,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "thiepdientu/LS-Wedding",
+        "path": ".agents/skills/testing-debugging/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/thiepdientu/LS-Wedding/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": []
+}

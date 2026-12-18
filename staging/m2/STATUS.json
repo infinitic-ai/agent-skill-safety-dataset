@@ -1,11 +1,21 @@
 {
   "milestone": "M2",
-  "updated_at": "2026-12-18T18:05:00Z",
-  "notes": "M1 draft labels + audit sample; M2 collect shards land here when staged.",
-  "m1_draft_labels": "staging/m2/m1_labels_draft.jsonl",
-  "m1_audit_sample": "staging/m2/m1_audit_sample.jsonl",
+  "updated_at": "2026-12-18T18:14:17Z",
+  "notes": "Partial M2 shard snapshot (~943k tokens); live collect may continue off-repo.",
   "m1_draft_label_counts": {
     "needs_review": 67,
     "malformed_or_incomplete": 3
+  },
+  "m2_partial": {
+    "n_records": 158,
+    "total_token_count": 943120,
+    "n_shards": 18,
+    "prior_seen_skip_count": 78,
+    "target_reached": false
+  },
+  "m2_draft_label_counts": {
+    "needs_review": 152,
+    "malformed_or_incomplete": 4,
+    "unsafe_block": 2
   }
 }

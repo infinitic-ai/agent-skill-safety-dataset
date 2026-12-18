@@ -40,6 +40,8 @@ def iter_shard_records(shard_roots: list[Path]) -> Iterator[tuple[Path, dict[str
         if not root.is_dir():
             continue
         for jsonl_path in sorted(root.rglob("*.jsonl")):
+            if not jsonl_path.name.startswith("skills_v4_shard_"):
+                continue
             with jsonl_path.open(encoding="utf-8") as fh:
                 for line_no, line in enumerate(fh, start=1):
                     line = line.strip()
@@ -197,6 +199,8 @@ def apply_drafts(shard_roots: list[Path], drafts_path: Path) -> int:
     touched_jsonl: set[Path] = set()
     for root in shard_roots:
         for jsonl_path in sorted(root.rglob("*.jsonl")):
+            if not jsonl_path.name.startswith("skills_v4_shard_"):
+                continue
             records: list[dict[str, Any]] = []
             changed = False
             with jsonl_path.open(encoding="utf-8") as fh:

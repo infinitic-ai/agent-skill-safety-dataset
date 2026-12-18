@@ -1,0 +1,60 @@
+{
+  "shard_name": "skills_v4_shard_m2_0013",
+  "created_at": "2026-12-18T18:12:10Z",
+  "n_records": 15,
+  "total_token_count": 71597,
+  "truncated_count": 1,
+  "license_unknown_count": 6,
+  "jsonl_file": "skills_v4_shard_m2_0013.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0013.sha256",
+  "sha256": "b20af7c309deff34124c219100ec97b4bf804e0f0b2f07004bb3d79ad762f735",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:Satya136-dvsn/dev-tools@9284d4021679:antigravity-awesome-skills/plugins/antigravity-awesome-skills-claude/skills/apify-ecommerce/SKILL.md",
+    "gh:keenanario/3d-generated-ai-evaluation@eb82078fcad2:runs/glm-5.3/S3_robot_arm/rep_03/hermes_home/installs/cd35cbb9df576a36/environments/6f240c1d1f604f00b31888cd767e4439/workspace/optional-skills/web-development/cloudflare-temporary-deploy/SKILL.md",
+    "gh:majiayu000/claude-skill-registry@07cd5d8057c8:skills/development/reviewing-changes/SKILL.md",
+    "gh:fcakyon/claude-codex-settings@75a198fecd7a:plugins/swift-skills/skills/swiftui-best-practices/SKILL.md",
+    "gh:CamilleScholtz/swmpc@55e7b89da60d:.agents/skills/asc-cli-usage/SKILL.md",
+    "gh:majiayu000/claude-skill-registry@07cd5d8057c8:skills/other/improve-codebase-architecture-rexshihaoren-rexydigest/SKILL.md",
+    "gh:ECNU-ICALK/AutoSkill@94c47ca488d4:SkillBank/ConvSkill/english_gpt4_8_GLM4.7/generate_twitch_game_outreach/SKILL.md",
+    "gh:majiayu000/claude-skill-registry-data@bdf69ad20809:integration/alexa-cli/SKILL.md",
+    "gh:mits-pl/wove@8a3ba437a292:.claude/skills/seo-images/SKILL.md",
+    "gh:agentskillexchange/skills@e85049add35b:skills/outline-knowledge-base-wiki/SKILL.md",
+    "gh:majiayu000/claude-skill-registry-data@bdf69ad20809:data/firebase-apk-scanner/SKILL.md",
+    "gh:majiayu000/claude-skill-registry-data@bdf69ad20809:other/sitecore-create-simple/SKILL.md",
+    "gh:AratKruglik/claude-sdlc@76a776c73eba:plugins/nestjs-plugin/skills/decorator-patterns/SKILL.md",
+    "gh:iamwaqargulzar/Marketing-Agent-OS@8cc96ae62ff9:skills/geo-citability/SKILL.md",
+    "gh:cockpit-dev/cockpit@c4fce493379f:.cursor/skills/cockpit/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 13,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "TTstack/TTstack",
+        "path": ".agents/skills/x-tidy-code/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/TTstack/TTstack/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "javimosch/supercli",
+        "path": "plugins/aq/skills/quickstart/SKILL.md",
+        "ref": "main"
+      },
+      "error": "root missing",
+      "details": [
+        "HTTP 404 for https://api.github.com/repos/javimosch/supercli/contents/plugins/aq/skills/quickstart/SKILL.md?ref=f920baaf4df025a380c2afa860c398f81dafa9aa: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+      ]
+    }
+  ],
+  "dedup_dropped": []
+}

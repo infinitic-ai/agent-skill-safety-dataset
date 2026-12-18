@@ -1,0 +1,162 @@
+{
+  "shard_name": "skills_v4_shard_m2_0012",
+  "created_at": "2026-12-18T18:11:40Z",
+  "n_records": 28,
+  "total_token_count": 41127,
+  "truncated_count": 0,
+  "license_unknown_count": 19,
+  "jsonl_file": "skills_v4_shard_m2_0012.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0012.sha256",
+  "sha256": "e18089f77855a26d5ca26f20b65484b923bb9e63ad7e672f2c7934a4233d46cd",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:abdulhayykhan/AEGIS@5f03d5dadf0f:skills/incident-postmortem/SKILL.md",
+    "gh:NeuralBlitz/ncx@687d1e00fc7c:ncx/.opencode/skills/practical-power-systems-synthesis/SKILL.md",
+    "gh:khoalvd839764-netizen/OISMS@410d07b04a0b:skills/claude-to-antigravity/SKILL.md",
+    "gh:aktonay/skillz@10babe72a45d:skills/efficiency/lean-build/SKILL.md",
+    "gh:mahdyarief/openclaude-plugins@3b5e64fc2b26:penpot-spec/skills/spec-review/SKILL.md",
+    "gh:gabrielmoreira/agent-skills-mirror@adce9037cc9b:mirrors/repos/HoangNguyen0403@agent-skills-standard/.codex/skills/common/common-telemetry/SKILL.md",
+    "gh:NeuralBlitz/ncx@687d1e00fc7c:ncx/.opencode/skills/semi-supervised-optogenetics-testing/SKILL.md",
+    "gh:limiteinductive/frontclippy@3452c774aa31:.codex/skills/frontclippy-audit/SKILL.md",
+    "gh:vincentagwu/deutsches-recht-slim@70d2f1784108:einfache-leichte-sprache-jura/skills/texte/SKILL.md",
+    "gh:StaticFlow-AI/static-flow@e34debb40f0d:skills/caddy-https-reverse-proxy/SKILL.md",
+    "gh:codehepta/net10-skills@8ab45eda4ea4:plugins/net10-core/skills/csharp-refactoring/SKILL.md",
+    "gh:yantianqi1/image-studio@8247955ca4a7:.codex/skills/comic-studio-workflow/SKILL.md",
+    "gh:RobGonWin/ancestrydna-longevity-imputator@df78ee036026:.cursor/skills/ancestry-array-ingest/SKILL.md",
+    "gh:gabrielmoreira/agent-skills-mirror@adce9037cc9b:mirrors/repos/Dokhacgiakhoa@Agent-Skills-4-Vibe-Coding-CLI/.agent/skills/typescript-advanced-types/SKILL.md",
+    "gh:NeuralBlitz/ncx@687d1e00fc7c:buggy/ncx/.opencode/skills/infinite-recommender-systems-measurement/SKILL.md",
+    "gh:NeuralBlitz/ncx@687d1e00fc7c:buggy/ncx/.opencode/skills/univariate-programming-languages-prediction/SKILL.md",
+    "gh:NeuralBlitz/Agent-Gateway@25033186c4da:agent-gateway/skills/user/climate-science-based-validation/SKILL.md",
+    "gh:speakai/speakai-mcp@b8d142b2a049:plugins/speakai-mcp-portable/skills/getting-started/SKILL.md",
+    "gh:Carmel-Labs-Inc/agentstatus-mcp-index@58f30b640f3a:plugins/vermont-libraries/skills/agentstatus-vermont-libraries/SKILL.md",
+    "gh:guitriloco/vivos@795bc54861f7:agents/agent-nectar-synthesizer/.agents/skills/team-db/SKILL.md",
+    "gh:Vibiz-ai/vibiz-saas@f4ff98c9b33e:.opencode/skills/vibiz-runtime-repair/SKILL.md",
+    "gh:WyvernCW/Monich@ae98c316fed8:installable/monich/assets/templates/web-template/design-systems/style-skills/enterprise/SKILL.md",
+    "gh:Ryanzucchi/Eldritch_Lich@821af426431f:.agents/skills/analise-consistencia-narrativa-tempo-e-eventos/SKILL.md",
+    "gh:benchflow-ai/skillsbench-trajectories@37484902dabf:xiangyi-jobs/main-with-skills-pass1/find-topk-similiar-chemicals__Yr69ojj/agent/sessions/skills/pubchem-database/SKILL.md",
+    "gh:nikegeorgian-stack/otgruzka-tovara@179b92309676:docs/agent-system/archive/skills/_agents-duplicate-shipping-and-launch/SKILL.md",
+    "gh:kreftamarcio/agent-stack@a31838c0fec5:skillscraper_bundle/extracted_skills/all_skills/5235_a37f5a602b26_azure-ai-projects-ts/SKILL.md",
+    "gh:Manoj-11-Dahal/try-Skills@957c60f2d3aa:skills/software-development/implementation-and-code-architecture/codelab-swift-and-ios-apps-api-evolution-design-blueprint/SKILL.md",
+    "gh:s7917/vehicle-rental-capstone@75fa951413d6:frontend/node_modules 5.54.06\u202fPM/@reduxjs/toolkit/skills/build-modern-redux-apps/redux-dataflow/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 12,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "YemenJPT/YemenJPT-AI-Skills",
+        "path": "skills/editorial/google-workspace-ops/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/YemenJPT/YemenJPT-AI-Skills/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "melangoth/ui-only-sheets-state-app",
+        "path": "docs/agent-skills/gcp-onboarding/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/melangoth/ui-only-sheets-state-app/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "zero-yx/static_flow",
+        "path": "skills/caddy-https-reverse-proxy/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/zero-yx/static_flow/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Itsmahnor/digikon-ai-video-director",
+        "path": "skills/editor/transitions-scene-assembly/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Itsmahnor/digikon-ai-video-director/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Jeeva0104/connector-service-mini",
+        "path": ".claude/skills/loki-mode/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Jeeva0104/connector-service-mini/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Yash000/9tattvas",
+        "path": ".claude/skills/loki-mode/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Yash000/9tattvas/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "openrind/openrind-shell",
+        "path": "openrind-desktop/.opencode/skills/openrind-desktop-orchestrator-npm-publish/SKILL.md",
+        "ref": "main"
+      },
+      "error": "root missing",
+      "details": [
+        "HTTP 404 for https://api.github.com/repos/openrind/openrind-shell/contents/openrind-desktop/.opencode/skills/openrind-desktop-orchestrator-npm-publish/SKILL.md?ref=f0ae32b046768cdadf7272a6cf81545f38aa7a02: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+      ]
+    },
+    {
+      "seed": {
+        "repo": "Hilagio/ppcos",
+        "path": "clients/trebhorecalinnen-nl/.claude/skills/budget-auditor/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Hilagio/ppcos/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "rosendolu/cursor-skills",
+        "path": ".cursor/skills/code-review/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:rosendolu/cursor-skills@bff560fdc9ca:.cursor/skills/code-review/SKILL.md",
+      "content_sha256": "d787eb469ac9f5d421296e199d94e74167b2e0ea1dc4978b5af5b86595ebcb14",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "NickVanzo/hackathon-eth-global-2026",
+        "path": ".claude/skills/swap-planner/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:NickVanzo/hackathon-eth-global-2026@2f2e9a2830ba:.claude/skills/swap-planner/SKILL.md",
+      "content_sha256": "a1c3910c788f601c7d49391489b2654edd95c759a85eea5b26433d9b6e9f3bee",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "NeuralBlitz/buggy",
+        "path": "ncx/.opencode/skills/practical-power-systems-synthesis/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:NeuralBlitz/buggy@1c1305409da9:ncx/.opencode/skills/practical-power-systems-synthesis/SKILL.md",
+      "content_sha256": "825824466e228c7571ad514b803a878f57df74a68b7bbeb26765ead9941aa4e9",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "NeuralBlitz/buggy",
+        "path": "ncx/.opencode/skills/semi-supervised-optogenetics-testing/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:NeuralBlitz/buggy@1c1305409da9:ncx/.opencode/skills/semi-supervised-optogenetics-testing/SKILL.md",
+      "content_sha256": "407b2a712eb51266c3a5ae6eedf454ca6845bd39b6561c797db3dcfc31cd4136",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}
