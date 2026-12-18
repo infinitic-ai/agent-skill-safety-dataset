@@ -92,14 +92,15 @@ Do **not** ingest:
 
 When uncertain, **skip**, log a quarantine / missing-ref reason, and do not include in training shards.
 
-## License policy (placeholder)
+## License policy (enforced in collectors)
 
 1. **Record** SPDX identifier or license expression when detectable.
 2. Store under `provenance.license` (use `UNKNOWN` when undetectable; prefer quarantine over silent omit).
 3. **Prefer OSI-permissive** licenses for redistribution / public training mirrors.
 4. Copyleft / custom / no-license: quarantine by default until redistribution policy is decided.
+5. **Collector gate:** `training_eligible` is true only when `provenance.license` is in the permissive allowlist (`MIT`, `Apache-2.0`, `BSD-2-Clause`, `BSD-3-Clause`, `ISC`, … — see `collectors/license_detect.py`) **and** safety `label` is `safe_pass`, with no secrets/fetch errors. GPL family and `UNKNOWN` are ineligible.
 
-This section is a **policy placeholder**, not legal advice.
+This section is not legal advice.
 
 ## Rate limits and politeness
 
