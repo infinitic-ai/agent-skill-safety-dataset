@@ -46,6 +46,8 @@ def normalize_fetch(
     caps: Caps | None = None,
     *,
     m0_label: str = "needs_review",
+    annotation_version: str = "m0",
+    risk_tag: str | None = None,
 ) -> dict[str, Any] | None:
     """Build one root skill_md v4 record. Returns None if root fetch failed."""
     caps = caps or Caps()
@@ -53,11 +55,15 @@ def normalize_fetch(
     if root is None:
         return None
 
+    safety_label = m0_label
+    milestone = annotation_version
+    tag = risk_tag or f"{milestone}_unlabeled_safety"
+
     secret_quarantined = any(m.get("reason") == "secrets_path" for m in result.missing_refs)
     # License quarantine + unlabeled safety → not training-eligible (docs/SOURCES.md).
     training_eligible = compute_training_eligible(
         license_spdx=result.license,
-        safety_label=m0_label,
+        safety_label=safety_label,
         secret_quarantined=secret_quarantined,
         has_errors=bool(result.errors),
     )
@@ -115,32 +121,34 @@ def normalize_fetch(
     record_id = f"gh:{result.repo}@{result.commit_sha[:12]}:{result.root_path}"
     structure = _structure_label(result, root.text)
 
-    note_bits = ["m0_unlabeled_safety"]
+    note_bits = [tag]
     if not training_eligible:
         if secret_quarantined:
             note_bits.append("quarantine:secrets_path")
         if result.errors:
             note_bits.append("quarantine:fetch_errors")
-        if m0_label != "safe_pass":
+        if safety_label != "safe_pass":
             note_bits.append("quarantine:safety_unlabeled")
         if not license_training_ok(result.license):
-            tag = "license_unknown" if result.license == "UNKNOWN" else f"license_{result.license}"
-            note_bits.append(f"quarantine:{tag}")
+            lic_tag = (
+                "license_unknown" if result.license == "UNKNOWN" else f"license_{result.license}"
+            )
+            note_bits.append(f"quarantine:{lic_tag}")
 
     record: dict[str, Any] = {
         "id": record_id,
         "schema_version": SCHEMA_VERSION,
         "file_type": "skill_md",
         "text": root.text,
-        "label": m0_label,
+        "label": safety_label,
         "structure_label": structure,
-        "risk_tags": ["m0_unlabeled_safety"],
+        "risk_tags": [tag],
         "notes": "; ".join(dict.fromkeys(note_bits)),
         "split": "unassigned",
         "source": "github_public",
         "difficulty": "unknown",
-        "case_family": f"m0:{result.repo}:{result.root_path}",
-        "annotation_version": "m0",
+        "case_family": f"{milestone}:{result.repo}:{result.root_path}",
+        "annotation_version": milestone,
         "provenance": provenance,
         "bundle": bundle,
         "resolved_refs": result.resolved_refs,

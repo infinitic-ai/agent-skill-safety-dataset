@@ -4,3 +4,12 @@ __pycache__/
 .venv/
 venv/
 /tmp/
+
+# Local collector outputs (prefer /tmp or staging/ for handoff)
+/collectors/out/
+/m0_out/
+/m1_out/
+*.local.jsonl
+
+# Regenerated discovery seeds (optional; commit when pinning a batch)
+# collectors/fixtures/m1_seeds.json

@@ -79,29 +79,87 @@ class FetchResult:
 
 
 class GitHubClient:
-    def __init__(self, token: str | None = None, *, require_token: bool = False) -> None:
+    def __init__(
+        self,
+        token: str | None = None,
+        *,
+        require_token: bool = False,
+        max_retries: int = 8,
+        user_agent: str = "infinitic-m0-option-c-fetch",
+    ) -> None:
         self.token = token or os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
         if require_token and not self.token:
             raise RuntimeError("GH_TOKEN or GITHUB_TOKEN required for Option C fetch")
+        self.max_retries = max_retries
+        self.user_agent = user_agent
 
     def _headers(self) -> dict[str, str]:
         headers = {
             "Accept": "application/vnd.github+json",
             "X-GitHub-Api-Version": "2022-11-28",
-            "User-Agent": "infinitic-m0-option-c-fetch",
+            "User-Agent": self.user_agent,
         }
         if self.token:
             headers["Authorization"] = f"Bearer {self.token}"
         return headers
 
+    @staticmethod
+    def _retry_after_seconds(exc: urllib.error.HTTPError, attempt: int) -> float:
+        """Backoff for 403/429 using Retry-After / X-RateLimit-Reset when present."""
+        retry_after = exc.headers.get("Retry-After") if exc.headers else None
+        if retry_after:
+            try:
+                return max(1.0, float(retry_after))
+            except ValueError:
+                pass
+        reset = exc.headers.get("X-RateLimit-Reset") if exc.headers else None
+        if reset:
+            try:
+                import time as _time
+
+                delay = int(reset) - int(_time.time())
+                if delay > 0:
+                    return float(min(delay + 1, 120))
+            except ValueError:
+                pass
+        # Exponential backoff capped at 2 minutes
+        return float(min(2 ** attempt, 120))
+
     def get_json(self, url: str) -> Any:
-        req = urllib.request.Request(url, headers=self._headers(), method="GET")
-        try:
-            with urllib.request.urlopen(req, timeout=60) as resp:
-                return json.loads(resp.read().decode("utf-8"))
-        except urllib.error.HTTPError as exc:
-            body = exc.read().decode("utf-8", errors="replace")[:300]
-            raise RuntimeError(f"HTTP {exc.code} for {url}: {body}") from exc
+        import time
+
+        last_err: Exception | None = None
+        for attempt in range(1, self.max_retries + 1):
+            req = urllib.request.Request(url, headers=self._headers(), method="GET")
+            try:
+                with urllib.request.urlopen(req, timeout=60) as resp:
+                    return json.loads(resp.read().decode("utf-8"))
+            except urllib.error.HTTPError as exc:
+                body = exc.read().decode("utf-8", errors="replace")[:300]
+                last_err = RuntimeError(f"HTTP {exc.code} for {url}: {body}")
+                if exc.code in (403, 429) and attempt < self.max_retries:
+                    delay = self._retry_after_seconds(exc, attempt)
+                    print(
+                        f"  rate-limit/backoff HTTP {exc.code}; sleeping {delay:.0f}s "
+                        f"(attempt {attempt}/{self.max_retries})",
+                        flush=True,
+                    )
+                    time.sleep(delay)
+                    continue
+                raise last_err from exc
+            except urllib.error.URLError as exc:
+                last_err = RuntimeError(f"network error for {url}: {exc}")
+                if attempt < self.max_retries:
+                    delay = float(min(2 ** attempt, 60))
+                    print(
+                        f"  network backoff; sleeping {delay:.0f}s "
+                        f"(attempt {attempt}/{self.max_retries})",
+                        flush=True,
+                    )
+                    time.sleep(delay)
+                    continue
+                raise last_err from exc
+        raise last_err or RuntimeError(f"failed GET {url}")
 
     def resolve_commit(self, repo: str, ref: str) -> str:
         # If already looks like a full sha

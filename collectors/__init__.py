@@ -1,4 +1,4 @@
-"""Infinitic collectors — M0 SKILL.md Option C tooling."""
+"""Infinitic collectors — M0/M1 SKILL.md Option C tooling."""
 
 __all__ = [
     "filters",
