@@ -1,0 +1,64 @@
+{
+  "shard_name": "skills_v4_shard_m2_0061",
+  "created_at": "2026-12-18T18:36:32Z",
+  "n_records": 22,
+  "total_token_count": 42942,
+  "truncated_count": 0,
+  "license_unknown_count": 4,
+  "jsonl_file": "skills_v4_shard_m2_0061.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0061.sha256",
+  "sha256": "14a13f6201798fd4edd87f3035a8f247b0c2fad4bc460a160d2a722060badcda",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:saltandsilicon/game-theorist@3c5128d9ea3c:.cursor/skills/live/SKILL.md",
+    "gh:wangqiqi/cursor-ai-rules@5db7c8019689:.cursor/skills/xlsx/SKILL.md",
+    "gh:wangqiqi/cursor-ai-rules@5db7c8019689:.cursor/skills/pptx/SKILL.md",
+    "gh:wangqiqi/cursor-ai-rules@5db7c8019689:.cursor/skills/docx/SKILL.md",
+    "gh:Niko96-dotcom/cursor-goal@bc5bdd1e2e6b:.cursor/skills/goal/SKILL.md",
+    "gh:saltandsilicon/game-theorist@3c5128d9ea3c:.cursor/skills/shape/SKILL.md",
+    "gh:VB10/flight_booking@bd72e3c3eecb:.cursor/skills/theme/SKILL.md",
+    "gh:saltandsilicon/game-theorist@3c5128d9ea3c:.cursor/skills/bolder/SKILL.md",
+    "gh:pavel-mazhuga/portfolio@0d0fee598d8e:.cursor/skills/caveman/SKILL.md",
+    "gh:wangqiqi/cursor-ai-rules@5db7c8019689:.cursor/skills/master/SKILL.md",
+    "gh:aborroy/aiup-alfresco@67164ed60cbd:.cursor/skills/surf/SKILL.md",
+    "gh:dfirtnt/Huntable-CTI-Studio@cccf0ab6b3be:.cursor/skills/rs/SKILL.md",
+    "gh:aborroy/aiup-alfresco@67164ed60cbd:.cursor/skills/audit/SKILL.md",
+    "gh:SurefireStudios/tldr@652771ecc883:.cursor/skills/tldr/SKILL.md",
+    "gh:dfirtnt/Huntable-CTI-Studio@cccf0ab6b3be:.cursor/skills/lgl/SKILL.md",
+    "gh:dfirtnt/Huntable-CTI-Studio@cccf0ab6b3be:.cursor/skills/mdu/SKILL.md",
+    "gh:rsaz/keyhop@ec5b283e83d4:.cursor/skills/gitv/SKILL.md",
+    "gh:Comfy-Org/docs@2a50707e4eba:.cursor/skills/docs-i18n-translate/SKILL.md",
+    "gh:JesusFilm/core@f8832d3c5dc2:.cursor/skills/review-pr/SKILL.md",
+    "gh:tw31122007/BCHS-Unblocked-Games@e2ea1c96e22e:.cursor/skills/santa-method/SKILL.md",
+    "gh:bubbleptr/pace@47749e753ead:.cursor/skills/verify-pace/SKILL.md",
+    "gh:giang6283623/minimal-vibe-coding-kit@e36eee672f27:.cursor/skills/swap-control-center/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 61,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "Asymmetric-al/core",
+        "path": ".cursor/skills/ui-sdk-expert-review/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Asymmetric-al/core/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "KRISACHAN/ying-practice",
+        "path": ".cursor/skills/architecture-audit/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/KRISACHAN/ying-practice/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": []
+}

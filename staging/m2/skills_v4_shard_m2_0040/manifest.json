@@ -1,0 +1,60 @@
+{
+  "shard_name": "skills_v4_shard_m2_0040",
+  "created_at": "2026-12-18T18:26:41Z",
+  "n_records": 15,
+  "total_token_count": 42872,
+  "truncated_count": 0,
+  "license_unknown_count": 8,
+  "jsonl_file": "skills_v4_shard_m2_0040.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0040.sha256",
+  "sha256": "10548349b3a12047d0ba0c5068f2f29cf130de15e7a6b1695aa0e3a027628921",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:sultan9723/AegisNex@87c15fb51772:.agents/skills/ci-pipeline/SKILL.md",
+    "gh:Matrixx0070/sudo-skills@6bc5cc2f77b1:docs/skills/ai-eval-harness/SKILL.md",
+    "gh:monang404/lunawave@93802f38c6aa:.agent/skills/error-debugging-multi-agent-review/SKILL.md",
+    "gh:kobishi0401/Yuruicamp@cf89a85a1fc7:.agents/skills/frontend-spec/SKILL.md",
+    "gh:sheevu/ai-agents-skills@958dd316b2ea:skills/gemini-cli-copywriting/SKILL.md",
+    "gh:Sierra-8866/Sierra-Deploy@622303566a01:.agent/.agent/skills/agent-clickhouse-io/SKILL.md",
+    "gh:rocketonthemoon/weft@c40ada072d2b:plugins/weft/skills/animation-principles/SKILL.md",
+    "gh:RajanAMistry/construct@c1ce36519f3e:skills/shared/product-discovery/SKILL.md",
+    "gh:generic-automation-and-it/smooth-ai-stockanalysis@96db301f1107:.agents/skills/agile-github-task-from-diff/SKILL.md",
+    "gh:shivamchopra7/claude-skill-directory@4eef67c9d815:skills/ai-ml/agent-sona-learning-optimizer/SKILL.md",
+    "gh:FreeForCharity/FFC-EX-aariasblueelephant.org@41ebc44a8634:.agent/skills/seo-cannibalization-detector/SKILL.md",
+    "gh:Arlyncito/senkaimon-reborn@05e12798ca11:.agents_backup/skills/wycheproof/SKILL.md",
+    "gh:Mr-Nobody-Anonymous/All-skills@19a7ca6e2556:awesome_skills/engineering/health-economist/SKILL.md",
+    "gh:KingKaonix/minis-skills@c76b80078a85:skills/free-a-share-real-time-data/SKILL.md",
+    "gh:Kyurotto/pulse_studio@81cf9d24562c:.codebuddy/skills/hunt-cache-poison/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 40,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "burhantoprakman/demo-site-template",
+        "path": ".claude/skills/design-system/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/burhantoprakman/demo-site-template/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "MatthewSteeples/my-first-static-blazor-app",
+        "path": ".claude/skills/openspec-explore/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:MatthewSteeples/my-first-static-blazor-app@3325e9c15397:.claude/skills/openspec-explore/SKILL.md",
+      "content_sha256": "e373678f5849044063865dce01d18986cf8bbe876e38bdef84d25bd65c3b5d4a",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

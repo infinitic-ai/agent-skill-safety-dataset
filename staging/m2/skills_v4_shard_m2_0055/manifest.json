@@ -1,0 +1,155 @@
+{
+  "shard_name": "skills_v4_shard_m2_0055",
+  "created_at": "2026-12-18T18:34:47Z",
+  "n_records": 17,
+  "total_token_count": 47393,
+  "truncated_count": 0,
+  "license_unknown_count": 2,
+  "jsonl_file": "skills_v4_shard_m2_0055.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0055.sha256",
+  "sha256": "ea37361831d44e8341bcf9f0ca6b3b203fc3c796ce76ca30d37ecf9b80349e44",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:pwafire/pwafire@c83a03a5ef9f:.cursor/skills/dev/SKILL.md",
+    "gh:sybrew/troy@d240baed30e8:.cursor/skills/wrap/SKILL.md",
+    "gh:AdobeDocs/ff-services-docs@2f910d998568:.cursor/skills/gc/SKILL.md",
+    "gh:flyxl/datazen@fbef5c8ed1f8:.cursor/skills/wapp/SKILL.md",
+    "gh:AdobeDocs/ff-services-docs@2f910d998568:.cursor/skills/gcam/SKILL.md",
+    "gh:radiumcoders/23rd.dev@0f6902a2375d:.cursor/skills/23rd/SKILL.md",
+    "gh:ixugo/goddd@2e92c924697c:.cursor/skills/goddd/SKILL.md",
+    "gh:manusco/resonance@4205184d3581:.cursor/skills/seo/SKILL.md",
+    "gh:manusco/resonance@4205184d3581:.cursor/skills/plan/SKILL.md",
+    "gh:manusco/resonance@4205184d3581:.cursor/skills/init/SKILL.md",
+    "gh:manusco/resonance@4205184d3581:.cursor/skills/ship/SKILL.md",
+    "gh:manusco/resonance@4205184d3581:.cursor/skills/goal/SKILL.md",
+    "gh:manusco/resonance@4205184d3581:.cursor/skills/build/SKILL.md",
+    "gh:manusco/resonance@4205184d3581:.cursor/skills/audit/SKILL.md",
+    "gh:manusco/resonance@4205184d3581:.cursor/skills/debug/SKILL.md",
+    "gh:rogie/figui3@59d856b5088c:.cursor/skills/a11y/SKILL.md",
+    "gh:aladicf/better-web-ui@af21dcfa71d8:.cursor/skills/a11y/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 55,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "Asymmetric-al/core",
+        "path": ".cursor/skills/how/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Asymmetric-al/core/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Asymmetric-al/core",
+        "path": ".cursor/skills/tdd/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Asymmetric-al/core/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Asymmetric-al/core",
+        "path": ".cursor/skills/why/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Asymmetric-al/core/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Asymmetric-al/core",
+        "path": ".cursor/skills/pdf/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Asymmetric-al/core/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Asymmetric-al/core",
+        "path": ".cursor/skills/bro/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Asymmetric-al/core/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Asymmetric-al/core",
+        "path": ".cursor/skills/reui/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Asymmetric-al/core/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Asymmetric-al/core",
+        "path": ".cursor/skills/arena/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Asymmetric-al/core/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Asymmetric-al/core",
+        "path": ".cursor/skills/swarm/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Asymmetric-al/core/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Asymmetric-al/core",
+        "path": ".cursor/skills/tiptap/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Asymmetric-al/core/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Nucleify/Nucleify",
+        "path": ".cursor/skills/do/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Nucleify/Nucleify/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Nucleify/Nucleify",
+        "path": ".cursor/skills/plan/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Nucleify/Nucleify/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Nucleify/Nucleify",
+        "path": ".cursor/skills/push/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Nucleify/Nucleify/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "project-kessel/insights-rbac",
+        "path": ".cursor/skills/zed/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/project-kessel/insights-rbac/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "project-kessel/insights-rbac",
+        "path": ".cursor/skills/gabi/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/project-kessel/insights-rbac/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": []
+}

@@ -1,0 +1,77 @@
+{
+  "shard_name": "skills_v4_shard_m2_0072",
+  "created_at": "2026-12-18T19:11:16Z",
+  "n_records": 6,
+  "total_token_count": 41389,
+  "truncated_count": 0,
+  "license_unknown_count": 1,
+  "jsonl_file": "skills_v4_shard_m2_0072.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0072.sha256",
+  "sha256": "a0011079ee1aa5a5345022d1e675657f739413d7d55f2388dcfc18255f5849db",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:charlieviettq/awesome-agent-skill@c567ae426d55:.cursor/skills/asgard-ai-platform/grad-servqual/SKILL.md",
+    "gh:charlieviettq/awesome-agent-skill@c567ae426d55:.cursor/skills/asgard-ai-platform/algo-ad-bidding/SKILL.md",
+    "gh:castbox/guru-trellis@40364cae77c4:.cursor/skills/trellis-check/SKILL.md",
+    "gh:matrixjoeq/momentum@433fa064132c:.cursor/skills/momentum-live-trading/SKILL.md",
+    "gh:charlieviettq/awesome-agent-skill@c567ae426d55:.cursor/skills/knowledge-work/bio-research/nextflow-development/SKILL.md",
+    "gh:stozo04/OpenLoop@1264b62fe82d:.cursor/skills/crashlytics-triage/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 72,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "juvenal/openrender",
+        "path": ".cursor/skills/speckit-implement/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/juvenal/openrender/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "webiumsk/satflux",
+        "path": ".cursor/skills/satflux/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/webiumsk/satflux/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Fabric-Pro/fabric-oss",
+        "path": ".cursor/skills/ci-cd-pipeline/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Fabric-Pro/fabric-oss/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "ma1orek/replay",
+        "path": ".cursor/skills/xlsx/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:ma1orek/replay@32ef5b0307e2:.cursor/skills/xlsx/SKILL.md",
+      "content_sha256": "020ccdb5932257b66c638ec1157ea248d57fa52c8c01f1f68b559b5970c7df35",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "regionstockholm/intehrgrator",
+        "path": ".cursor/skills/wizard/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:regionstockholm/intehrgrator@f5bdc73cf643:.cursor/skills/wizard/SKILL.md",
+      "content_sha256": "bdf31d48211ea559878f95a4f344aeabf8d85897488ba564382bab0b000daac1",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

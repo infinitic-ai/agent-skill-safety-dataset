@@ -1,0 +1,112 @@
+{
+  "shard_name": "skills_v4_shard_m2_0084",
+  "created_at": "2026-12-18T19:17:50Z",
+  "n_records": 19,
+  "total_token_count": 54783,
+  "truncated_count": 0,
+  "license_unknown_count": 6,
+  "jsonl_file": "skills_v4_shard_m2_0084.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0084.sha256",
+  "sha256": "e91bd2e796e630ca2b3a3a963e72e7e62ba7e4bfee588516252e049970fdaa9c",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:charlieviettq/awesome-agent-skill@c567ae426d55:.cursor/skills/asgard-ai-platform/grad-narrative/SKILL.md",
+    "gh:Rabneba/lost-cathedral@ac94a72e89e3:.cursor/skills/genex-threejs-embed-auth/SKILL.md",
+    "gh:charlieviettq/awesome-agent-skill@c567ae426d55:.cursor/skills/voltagent/quality-engineering/debugger/SKILL.md",
+    "gh:lgzarturo/springboot-course@44d1af67e709:.cursor/skills/android/SKILL.md",
+    "gh:Off-Camber/open-frame@1d07870431a3:.cursor/skills/open-frame/SKILL.md",
+    "gh:range-et/slate@1a0e37ac225f:.cursor/skills/audit/SKILL.md",
+    "gh:lgzarturo/springboot-course@44d1af67e709:.cursor/skills/security-crypto/SKILL.md",
+    "gh:LeandroAlves45/Analytics-Platform@de63aa012072:.cursor/skills/testing/SKILL.md",
+    "gh:technanimals/geekmidas-skills@bc7a1be46f69:.cursor/skills/gkm-events/SKILL.md",
+    "gh:arrzdev/abalone@946b737cdde9:.cursor/skills/core/ci-cd/SKILL.md",
+    "gh:Conganh97/agentic@c520ac0adfbb:.cursor/skills/sa/SKILL.md",
+    "gh:JaviCeRodriguez/javier-portfolio@4dc72ac79b4f:.cursor/skills/javier-writing-style/SKILL.md",
+    "gh:ripgraphics/authorsinfo@6a48c4cd1223:.cursor/skills/mongodb-expert/SKILL.md",
+    "gh:leonvanbokhorst/iracing-adaptive-coach@68c737089c2e:.cursor/skills/update-summaries/SKILL.md",
+    "gh:oimiragieo/gotcontext-frontend-developer@42ac0cbb6d57:.cursor/skills/threejs-geometry/SKILL.md",
+    "gh:mikemikula/AI-Coding-Summit-2026@872b8b99f4a6:.cursor/skills/docker-dev-setup/SKILL.md",
+    "gh:grantl1274/ECC_@9e266d68b918:.cursor/skills/ito-trade-planner/SKILL.md",
+    "gh:rafalszoltysik/Squimbo@778aa3f1e8aa:.cursor/skills/friends-prisma-db/SKILL.md",
+    "gh:claudiodearaujo/therapist-platform@a63fe3401db2:.cursor/skills/remotion-best-practices/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 84,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "200iqlabs/shared-skills",
+        "path": ".cursor/skills/openspec-verify-change/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/200iqlabs/shared-skills/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "sumitaich1998/slavex",
+        "path": ".cursor/skills/cough/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/sumitaich1998/slavex/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "chouswei/MemNet",
+        "path": ".cursor/skills/memnet-codebase-snap/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/chouswei/MemNet/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "sumitaich1998/slavex",
+        "path": ".cursor/skills/sumo-squat/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/sumitaich1998/slavex/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "sumitaich1998/slavex",
+        "path": ".cursor/skills/ballet-plie/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/sumitaich1998/slavex/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "sumitaich1998/slavex",
+        "path": ".cursor/skills/button-shirt/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/sumitaich1998/slavex/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "sumitaich1998/slavex",
+        "path": ".cursor/skills/knock-on-door/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/sumitaich1998/slavex/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "wise-claw/wise-tui",
+        "path": ".cursor/skills/trellis-brainstorm/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:wise-claw/wise-tui@43a1aba05e7f:.cursor/skills/trellis-brainstorm/SKILL.md",
+      "content_sha256": "056f7cab72748d2402717b38d8e61abacf1e91b9e0fac9d077f4522e82233667",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

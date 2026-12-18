@@ -1,0 +1,51 @@
+{
+  "shard_name": "skills_v4_shard_m2_0091",
+  "created_at": "2026-12-18T19:23:23Z",
+  "n_records": 9,
+  "total_token_count": 79166,
+  "truncated_count": 1,
+  "license_unknown_count": 2,
+  "jsonl_file": "skills_v4_shard_m2_0091.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0091.sha256",
+  "sha256": "0f082b1c3e4b8ac697b473d4031d1816e3d78ca5a194a9d2290e8e67d0a533f8",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:RafalW3bCraft/DealPilotAI@7dad9ef3fa20:.cursor/skills/safety-guard/SKILL.md",
+    "gh:vinayakkulkarni/v-intl@d048b4f58b1e:.cursor/skills/vue-best-practices/SKILL.md",
+    "gh:rh-ai-quickstart/private-coding-assistant@a08ccbd6742c:.cursor/skills/provision-rosa-aws/SKILL.md",
+    "gh:3o14/pine-design-system@77d870941ed1:.cursor/skills/create-component/SKILL.md",
+    "gh:imjasonh/playground@501809444fb5:.cursor/skills/how/SKILL.md",
+    "gh:matrixjoeq/momentum@433fa064132c:.cursor/skills/momentum-data-ops/SKILL.md",
+    "gh:frodi-karlsson/onesie@7d346e1a336c:.cursor/skills/onesie-gate/SKILL.md",
+    "gh:eltonaguiar/findtorontoevents_antigravity.ca-archive-2026-05-23@33edcfc15b61:.cursor/skills/fix-nav-menu/SKILL.md",
+    "gh:fiveages-sim/FaSim-Isaac@0b1bd2496b46:.cursor/skills/fasim-sdg-onboarding/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 91,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "wtthornton/HomeIQ",
+        "path": ".cursor/skills/tapps-init/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/wtthornton/HomeIQ/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "deschutesdesigngroupllc/perscom-app",
+        "path": ".cursor/skills/debug-using-debugbar/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/deschutesdesigngroupllc/perscom-app/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": []
+}

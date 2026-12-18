@@ -1,0 +1,118 @@
+{
+  "shard_name": "skills_v4_shard_m2_0033",
+  "created_at": "2026-12-18T18:22:59Z",
+  "n_records": 21,
+  "total_token_count": 44970,
+  "truncated_count": 0,
+  "license_unknown_count": 6,
+  "jsonl_file": "skills_v4_shard_m2_0033.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0033.sha256",
+  "sha256": "fc65eda0a2467a6fa62125ae1e14efef266956c650b3e2de7924b533f97b54cf",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:nikolaygekht/ballistic.calculator.app.avalonia@95475922d02e:.claude/skills/ballistic-calculator/SKILL.md",
+    "gh:FtShare-Lab/FtShare-skill@ad4d684bc548:ftshare-market-data/sub-skills/daec-history-prices/SKILL.md",
+    "gh:ranbot-ai/awesome-skills@b665d2b2980d:skills/cal-automation/SKILL.md",
+    "gh:afri-bit/candb-studio@9cd63b3e3381:.claude/skills/openspec-explore/SKILL.md",
+    "gh:InternScience/DrClaw@4f96df0d9df0:drclaw/agent_hub/templates/pharmacy/skills/drug-interaction-checker/SKILL.md",
+    "gh:Mesteriis/Engineering-Bible-AI@601385334ddd:skills/esphome/SKILL.md",
+    "gh:relocate-with-us/relocate-with-us.github.io@329437a996ed:.cursor/skills/site-deploy/SKILL.md",
+    "gh:matteobortolazzo/cenci@29adf74c1531:flow/skills/stack-angular/SKILL.md",
+    "gh:kunhai-88/skills@2742b5f77703:brand-guidelines/SKILL.md",
+    "gh:ChromiteCr/Skills@2dce8176e3b0:skills/coding-helper/launch-summary-panel/SKILL.md",
+    "gh:komputa-io/komputa-practice@cd5695046379:skills/practice-help/SKILL.md",
+    "gh:RantAI-dev/RantAIClaw@269a14fa25fa:src/skills/bundled/research_assistant/SKILL.md",
+    "gh:gstrainovic/zid@2d6c399cce3a:.claude/skills/pdf-view/SKILL.md",
+    "gh:carla-simulator/carla-agentic-tools@12a2087c3d6a:skills/ue58/calibrate-carla-ue58-camera-profile/SKILL.md",
+    "gh:aha-iii/laji@a03e6949873b:packs/experts/daily-doc-writer/skills/doc-outline-review/SKILL.md",
+    "gh:tools-only/X-Skills@efb931b2e3f5:content-creation/2224-editor-optimization_5342a688/skill.md",
+    "gh:FullFran/nyxterm@7ab1073e37bd:.agents/skills/multiplexing/SKILL.md",
+    "gh:OXOYO/skill_universe@b0f5372c8531:skills/acai-space/SKILL.md",
+    "gh:iamShimanto/devpeak@3173e6741653:.grok/skills/onboarding-flow/SKILL.md",
+    "gh:shivamchopra7/claude-skill-directory@4eef67c9d815:skills/data/universal-design/SKILL.md",
+    "gh:jsirish/workflow-skills@982aa8bc6984:skills/server-sync/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 33,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "MerciFacteur/Merci-facteur-API",
+        "path": "skills/mf-annuler-envoi/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/MerciFacteur/Merci-facteur-API/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "kursku/skills",
+        "path": "packs/kit-510-ptbr/09-redes-sociais/viral-content-formula/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/kursku/skills/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "DracoUnion/dankoe-skills",
+        "path": "bpas-content-deepening-framework/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/DracoUnion/dankoe-skills/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "aupowell22-code/Claudecode-",
+        "path": "skills/lovable/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/aupowell22-code/Claudecode-/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Lord1Egypt/awesome-skill-forge",
+        "path": "community/clawhub/l/locale-dates/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Lord1Egypt/awesome-skill-forge/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "itsmeshafat/saasitude",
+        "path": "agent/skills/grilling/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:itsmeshafat/saasitude@0c36f9b6ca74:agent/skills/grilling/SKILL.md",
+      "content_sha256": "cc0ca8c71f908cb9a4e6b6b9e31328943d778aaaf5ee4f9fca1a886763bb6864",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "whd4/expert-ai-skills",
+        "path": "skills/workflow-automation/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:whd4/expert-ai-skills@b5580fb21c3b:skills/workflow-automation/SKILL.md",
+      "content_sha256": "5448de475e395890d5a7dbdfba791bbe574be1903bd5e477c701f40e877e0867",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "danstrem2/clawdbot-skill-master-pack",
+        "path": "skills/workflow-automation/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:danstrem2/clawdbot-skill-master-pack@91d2f76e4cbc:skills/workflow-automation/SKILL.md",
+      "content_sha256": "5448de475e395890d5a7dbdfba791bbe574be1903bd5e477c701f40e877e0867",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

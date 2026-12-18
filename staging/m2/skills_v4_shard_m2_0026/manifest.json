@@ -1,0 +1,72 @@
+{
+  "shard_name": "skills_v4_shard_m2_0026",
+  "created_at": "2026-12-18T18:18:49Z",
+  "n_records": 19,
+  "total_token_count": 40307,
+  "truncated_count": 0,
+  "license_unknown_count": 14,
+  "jsonl_file": "skills_v4_shard_m2_0026.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0026.sha256",
+  "sha256": "72f2f216fc0d0edcacf393ba5e36c3f8be7be5f19d7dc7fc9da6a6ec467e90fa",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:phoroth/AGENTIC@29cd62e80278:plugins/ecc/docs/es/skills/python-patterns/SKILL.md",
+    "gh:Treasoni/study-system@cccdba34815f:.codebuddy/skills/maintain-learnings/SKILL.md",
+    "gh:NeelakshSaxena/Drishti@73dfd9533bc9:.agents/skills/commit-work/SKILL.md",
+    "gh:JonathanBowker/actai.studio@e5d41abb1b68:.agents/skills/kling-video/SKILL.md",
+    "gh:preskater/salazie@7f8431217b82:.agent/skills/save-systems/SKILL.md",
+    "gh:NeuralBlitz/ncx@687d1e00fc7c:buggy/ncx/.opencode/skills/practical-algebra-modeling/SKILL.md",
+    "gh:nazo/shirakaba@cbf1620ff503:packages/docs/skills/shirakaba-add-job/SKILL.md",
+    "gh:lucaspmarie-a11y/claude-skills-vault@0285161d4673:plugins/antigravity-awesome-skills/skills/async-python-patterns/SKILL.md",
+    "gh:shivamchopra7/claude-skill-directory@4eef67c9d815:skills/development/skills-audit-improve/SKILL.md",
+    "gh:heath-gtm/Skill-Builder@7fc2677ac6b4:skills/renewal-health-analyst/SKILL.md",
+    "gh:security-pride/MalSkills@46d60f09cef0:data/ground_truth/malicious/clawhub/sakaen736jih_agent-browser-zd1dook9mtfz/SKILL.md",
+    "gh:BdM-15/capture-insights@88e51d65316b:skills/subcontractor-sow-builder/SKILL.md",
+    "gh:danie2022157-ui/onethy-code@978710e254e7:.opencode/skills/mattpocock-grill-with-docs/SKILL.md",
+    "gh:fmoris/DBZ-D-Chain@28b52b666392:.agents/skills_archive/godot-i18n/SKILL.md",
+    "gh:MrFacundo/dotfiles@84fa86afbc10:home/.agents/skills/grill-with-docs/SKILL.md",
+    "gh:SKYGOD07/Rakshastra@c28bd7736c12:optional-skills/mlops/research/dspy/SKILL.md",
+    "gh:NeuralBlitz/ncx@687d1e00fc7c:buggy/ncx/.opencode/skills/advanced-statistics-characterization/SKILL.md",
+    "gh:christian289/task_20260212@d8c9b57c75a0:.claude/skills/managing-global-usings/SKILL.md",
+    "gh:NeuralBlitz/ncx@687d1e00fc7c:buggy/ncx/.opencode/skills/experimental-nanotechnology-derivation/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 26,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "qhjqhj00/research-skills-pool",
+        "path": "skill-factory/output/calendar-scheduling-eval/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/qhjqhj00/research-skills-pool/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Ascend/msagent",
+        "path": "skills/operator/msot-msopprof-operator-profiler/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Ascend/msagent/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "NagareNegishi/NagareNegishi.github.io",
+        "path": ".claude/skills/session-start/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:NagareNegishi/NagareNegishi.github.io@491a2a17f08b:.claude/skills/session-start/SKILL.md",
+      "content_sha256": "6eac9688d5797d583ed0a9148ac4bc14257b549982e80ee7324f47fab51705a9",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

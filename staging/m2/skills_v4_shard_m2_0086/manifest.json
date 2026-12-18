@@ -1,0 +1,196 @@
+{
+  "shard_name": "skills_v4_shard_m2_0086",
+  "created_at": "2026-12-18T19:19:06Z",
+  "n_records": 17,
+  "total_token_count": 40520,
+  "truncated_count": 0,
+  "license_unknown_count": 14,
+  "jsonl_file": "skills_v4_shard_m2_0086.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0086.sha256",
+  "sha256": "f09634b3fe477c8645c94d50caf169c8e6820898ed3153011dbe7e28485f63b0",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:R4F405/Orc-attack@b5a688d57eec:.cursor/skills/timeline-track-remove/SKILL.md",
+    "gh:arrobabeto/z-management@bcb3a7558a0c:.cursor/skills/update-blog/SKILL.md",
+    "gh:soli92/soli-projects@c7f59cbc5762:.cursor/skills/content-share-protocol/SKILL.md",
+    "gh:dev-captain007/sara-fyp@50c4ca1f0970:.cursor/skills/unit-testing/SKILL.md",
+    "gh:nop33/jimbro@20e816afd618:.cursor/skills/verify-jimbro/SKILL.md",
+    "gh:ryamiller-amergis/Apex@3d11d65afe6e:.cursor/skills/adr-assistant/SKILL.md",
+    "gh:nearform/leapsome_patty_todo@c39ee007ab12:.cursor/skills/nf-brd-assistant/SKILL.md",
+    "gh:Userrnaame/absensi-sekolah@2298165ca384:.cursor/skills/tasteforge-video/SKILL.md",
+    "gh:thai06052003/Tool-Kit-for-AI-Agent@58bf5a1663ae:.cursor/skills/memory-forensics/SKILL.md",
+    "gh:itzTedx/ZironTap@e9b69df9774a:.cursor/skills/coding-standards/SKILL.md",
+    "gh:YYFF925/SkillManager@736e79656a97:.cursor/skills/hindsight-memory/SKILL.md",
+    "gh:Pancakeshake/Zombera@25a893edf39c:.cursor/skills/splines-set-knot/SKILL.md",
+    "gh:thai06052003/Tool-Kit-for-AI-Agent@58bf5a1663ae:.cursor/skills/my-pull-requests/SKILL.md",
+    "gh:mwalikokelvo/AnF@4e9e9a9c415b:.cursor/skills/ecc/swift-actor-persistence/SKILL.md",
+    "gh:GioeleBucci/Arctic26@07b2f8098e14:.cursor/skills/change-a-contract/SKILL.md",
+    "gh:faizanarshad/rubber_duck@412617bb36f9:.cursor/skills/rubberduck-feature-builder-pro/SKILL.md",
+    "gh:JanosMozer/inference-pipeline@e0a43cd30a87:.cursor/skills/inference-host/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 86,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "jaepil-choi/finmem-agent",
+        "path": ".cursor/skills/langgraph-tutor/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/jaepil-choi/finmem-agent/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "vuthayak/HoopProphet",
+        "path": ".cursor/skills/gsd-join-discord/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/vuthayak/HoopProphet/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "tikivn/agent-skills",
+        "path": ".cursor/skills/spec-driven-development/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/tikivn/agent-skills/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "malism2/dot",
+        "path": ".cursor/skills/hand-drawn/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/malism2/dot/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "axsh/arctic-tern",
+        "path": ".cursor/skills/execute-all-after-spec/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:axsh/arctic-tern@8d2a1931d6e5:.cursor/skills/execute-all-after-spec/SKILL.md",
+      "content_sha256": "665a1e6d8bb340cd46cacb1216f735b72d84fd76dc9679e01f88519d3f5087fd",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "ThejanaJayalath/Niolla-PM-system",
+        "path": ".cursor/skills/python-testing/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:ThejanaJayalath/Niolla-PM-system@e4be639ea6ff:.cursor/skills/python-testing/SKILL.md",
+      "content_sha256": "76549eacc2215542b89745383fc47bebcbacd89e51352cc1b8b1b489b728db40",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "sergiomc12/tarea1",
+        "path": ".cursor/skills/python-testing/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:sergiomc12/tarea1@de9b86b4734d:.cursor/skills/python-testing/SKILL.md",
+      "content_sha256": "76549eacc2215542b89745383fc47bebcbacd89e51352cc1b8b1b489b728db40",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Gustavosareto/gerenciador-de-quadras",
+        "path": ".cursor/skills/gsd-join-discord/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Gustavosareto/gerenciador-de-quadras@98c463f2d7e9:.cursor/skills/gsd-join-discord/SKILL.md",
+      "content_sha256": "f64252add6cb576da89d0a6c27b3d81af82cdcb49dbbaee37cecdebe5ba9cedf",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "angelinawwu/goodreads-wrapped",
+        "path": ".cursor/skills/animation-vocabulary/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:angelinawwu/goodreads-wrapped@2309718df496:.cursor/skills/animation-vocabulary/SKILL.md",
+      "content_sha256": "aa16e84c5ec7582458e0b81b2e35234f638f4dac605c0bbf72cc0c6753c7cec3",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "appsucu/menu_povir_u_sebe",
+        "path": ".cursor/skills/openspec-update-change/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:appsucu/menu_povir_u_sebe@686aa42f669e:.cursor/skills/openspec-update-change/SKILL.md",
+      "content_sha256": "961f92dc6a5eef02fa190eab03457d046dfb2561e01e614c22f680f0979d21ac",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "emphilip/open-jidoka",
+        "path": ".cursor/skills/openspec-update-change/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:emphilip/open-jidoka@2504d691f4db:.cursor/skills/openspec-update-change/SKILL.md",
+      "content_sha256": "961f92dc6a5eef02fa190eab03457d046dfb2561e01e614c22f680f0979d21ac",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "appsucu/yanakozachenkobrandguide",
+        "path": ".cursor/skills/openspec-update-change/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:appsucu/yanakozachenkobrandguide@54b60f4c7db2:.cursor/skills/openspec-update-change/SKILL.md",
+      "content_sha256": "961f92dc6a5eef02fa190eab03457d046dfb2561e01e614c22f680f0979d21ac",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "ProdanP/TaktFinances",
+        "path": ".cursor/skills/openspec-update-change/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:ProdanP/TaktFinances@b4a667373098:.cursor/skills/openspec-update-change/SKILL.md",
+      "content_sha256": "961f92dc6a5eef02fa190eab03457d046dfb2561e01e614c22f680f0979d21ac",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "soloamente/still",
+        "path": ".cursor/skills/spec-driven-development/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:soloamente/still@25fca6be88a0:.cursor/skills/spec-driven-development/SKILL.md",
+      "content_sha256": "16041b4b6149c0e99d7323f8c1e2104ddca2819bf46f78c402a8f0458938e344",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Avistian/nba",
+        "path": ".cursor/skills/spec-driven-development/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Avistian/nba@c16f4787ad08:.cursor/skills/spec-driven-development/SKILL.md",
+      "content_sha256": "16041b4b6149c0e99d7323f8c1e2104ddca2819bf46f78c402a8f0458938e344",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Sherlock3rd/Workbench",
+        "path": ".cursor/skills/game-early-experience-breakdown/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Sherlock3rd/Workbench@965f29d07d28:.cursor/skills/game-early-experience-breakdown/SKILL.md",
+      "content_sha256": "d7415a34941a6319e63c47d7098b9ac0f618ad587cf8ddf7cd66894726310e04",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

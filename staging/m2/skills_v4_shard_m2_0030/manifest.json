@@ -1,0 +1,79 @@
+{
+  "shard_name": "skills_v4_shard_m2_0030",
+  "created_at": "2026-12-18T18:20:33Z",
+  "n_records": 14,
+  "total_token_count": 40117,
+  "truncated_count": 0,
+  "license_unknown_count": 3,
+  "jsonl_file": "skills_v4_shard_m2_0030.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0030.sha256",
+  "sha256": "ed0c1a01cc7f72ec34fcec9165ec4983acc115a6a5969968a531417d43ee4902",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:mujacica/tade@b9a0184137d9:.claude/skills/add-judge/SKILL.md",
+    "gh:I-Synergy/AI@1384efbac062:.ai/skills/book-to-skill/SKILL.md",
+    "gh:kfangw/research-ops@a26577a1db08:skills/research-portfolio/SKILL.md",
+    "gh:mmdmcy/fluttAIrbar@d1252f833ccc:plugins/pstack/skills/how/SKILL.md",
+    "gh:DavidCho1999/archaiflow-skills@5ce7a70e2441:bundles/envelope-performance/skills/design-parapet/SKILL.md",
+    "gh:hancrafted/markdown-harness@a10f6760a312:skills/setup-local-e2e-repo/SKILL.md",
+    "gh:flyfishlxy/agent-flyfish@0609b7f8fb0f:skills/mainagent/code-review/SKILL.md",
+    "gh:kbarbel640-del/skills@e7e336ac628c:skills/cyberengage/rememberall/SKILL.md",
+    "gh:junior-aguiar-eng/ForgeLex@80de4a5bac28:.claude/skills/revisar/SKILL.md",
+    "gh:wises-tech/Damar@a995de898c10:apps/desktop/skills/spark-environment-setup/SKILL.md",
+    "gh:AvinKakkar/Job-Hunt-Simplified@ff0680903a3e:.antigravitycli/skills/job-scrape/SKILL.md",
+    "gh:levalencia/agent-god-mode@fa638b97a18f:organized-skills/seo-opportunity-finder/SKILL.md",
+    "gh:alexandervashurin/semaphore@7ec906ef5aad:.claude/skills/gstack/office-hours/SKILL.md",
+    "gh:afikbae/paper2video@2051ac140107:.claude/skills/voiceover/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 30,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "Lord1Egypt/awesome-skill-forge",
+        "path": "community/clawhub/v/viral-content-score/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Lord1Egypt/awesome-skill-forge/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "reblocke/sodium_change",
+        "path": ".agents/skills/docs-sync/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:reblocke/sodium_change@6c11ca2f282c:.agents/skills/docs-sync/SKILL.md",
+      "content_sha256": "8350c109c68a863aba950950bda1d29829f570b56ceb1b26436af2a415cbfa71",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "reblocke/VBG_interpreter",
+        "path": ".agents/skills/docs-sync/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:reblocke/VBG_interpreter@bc315c072a78:.agents/skills/docs-sync/SKILL.md",
+      "content_sha256": "8350c109c68a863aba950950bda1d29829f570b56ceb1b26436af2a415cbfa71",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "recoil-labs/recoil-link",
+        "path": ".agents/skills/build-docker-image/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:recoil-labs/recoil-link@d529be5ca6a8:.agents/skills/build-docker-image/SKILL.md",
+      "content_sha256": "dd6e4d5cac353804d8b422ffe43bef62349e1afbabd7b375d7886f2ee7da590b",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

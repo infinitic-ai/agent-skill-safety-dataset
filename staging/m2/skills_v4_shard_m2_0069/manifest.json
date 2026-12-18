@@ -1,0 +1,102 @@
+{
+  "shard_name": "skills_v4_shard_m2_0069",
+  "created_at": "2026-12-18T19:09:23Z",
+  "n_records": 19,
+  "total_token_count": 40968,
+  "truncated_count": 0,
+  "license_unknown_count": 7,
+  "jsonl_file": "skills_v4_shard_m2_0069.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0069.sha256",
+  "sha256": "0d97a14f49ccdc210e69f5bd0ce01abc31236d4ef9fa158b5ab34b3907749f82",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:cleberrandreazza/telinha-do-botecao@36362526c29e:.cursor/skills/telinha-motion/SKILL.md",
+    "gh:SebastienGt/LivingMargin-Google-Deepmind-Hackathon@f41ff3a0cfec:.cursor/skills/copilotkit-integrations/SKILL.md",
+    "gh:Ryukijano/agent-skills@47836e7e9e6d:.cursor/skills/explainable-ai/SKILL.md",
+    "gh:sinelanguage/cursor-config-ios@bee408168eef:.cursor/skills/privacy-manifest/SKILL.md",
+    "gh:thai06052003/Tool-Kit-for-AI-Agent@58bf5a1663ae:.cursor/skills/click-path-audit/SKILL.md",
+    "gh:Tresnanda/kybern@54df6bb71dd6:.cursor/skills/wizard/SKILL.md",
+    "gh:cacr92/WeReply@6a2debd152a2:.cursor/skills/xlsx/SKILL.md",
+    "gh:jiten-singh-shahi/salesforce-claude-code@790786b49bfb:.cursor/skills/sf-governor-limits/SKILL.md",
+    "gh:karuhun-developer/ecommerce@9102b23dc33f:.cursor/skills/tweakflux-theme-generator/SKILL.md",
+    "gh:charlieviettq/awesome-agent-skill@c567ae426d55:.cursor/skills/asgard-ai-platform/hum-rhetoric/SKILL.md",
+    "gh:charlieviettq/awesome-agent-skill@c567ae426d55:.cursor/skills/asgard-ai-platform/algo-rec-hybrid/SKILL.md",
+    "gh:breatheco-de/apiv2@08c037e1c10d:.cursor/skills/bc-monitoring-create-new-report/SKILL.md",
+    "gh:Sirius-Back/Giga_Mario@78129afa73be:.cursor/skills/removebatch/SKILL.md",
+    "gh:ma1orek/replay@32ef5b0307e2:.cursor/skills/tailwind-v4-shadcn/SKILL.md",
+    "gh:iescaida/ukele-app@feaec9b263f6:.cursor/skills/sdd-verify/SKILL.md",
+    "gh:HunterMcGrew/PRISM@4fded26b36af:.cursor/skills/prism-metrics/SKILL.md",
+    "gh:huikit0806/game@b69322d5e49e:.cursor/skills/rpg/SKILL.md",
+    "gh:que-passa/ShaderNoice@4fac87bbd200:.cursor/skills/review-project/SKILL.md",
+    "gh:spnarkhede/shubham360@912f99d0ce57:.cursor/skills/cloud-architect/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 69,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "sumitaich1998/slavex",
+        "path": ".cursor/skills/reach-out/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/sumitaich1998/slavex/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "netsynergyinovate-cmyk/noc-system",
+        "path": ".cursor/skills/ngodingpakeai/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/netsynergyinovate-cmyk/noc-system/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "sandraschi/plexmcp",
+        "path": ".cursor/skills/mcp-server-developer/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:sandraschi/plexmcp@6afacdfa6858:.cursor/skills/mcp-server-developer/SKILL.md",
+      "content_sha256": "cfcf152fc92f3c3af252bacfe5f3387d62b42aa851f347cd78d0a76fb87489ab",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "sandraschi/handbrakemcp",
+        "path": ".cursor/skills/mcp-server-developer/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:sandraschi/handbrakemcp@964f78671ced:.cursor/skills/mcp-server-developer/SKILL.md",
+      "content_sha256": "cfcf152fc92f3c3af252bacfe5f3387d62b42aa851f347cd78d0a76fb87489ab",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "sandraschi/veogen",
+        "path": ".cursor/skills/mcp-server-developer/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:sandraschi/veogen@a3db17997664:.cursor/skills/mcp-server-developer/SKILL.md",
+      "content_sha256": "cfcf152fc92f3c3af252bacfe5f3387d62b42aa851f347cd78d0a76fb87489ab",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "sandraschi/gtfs-mcp",
+        "path": ".cursor/skills/mcp-server-developer/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:sandraschi/gtfs-mcp@ba94a045524a:.cursor/skills/mcp-server-developer/SKILL.md",
+      "content_sha256": "cfcf152fc92f3c3af252bacfe5f3387d62b42aa851f347cd78d0a76fb87489ab",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

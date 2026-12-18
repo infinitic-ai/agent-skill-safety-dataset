@@ -1,0 +1,120 @@
+{
+  "shard_name": "skills_v4_shard_m2_0035",
+  "created_at": "2026-12-18T18:24:52Z",
+  "n_records": 23,
+  "total_token_count": 42124,
+  "truncated_count": 0,
+  "license_unknown_count": 14,
+  "jsonl_file": "skills_v4_shard_m2_0035.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0035.sha256",
+  "sha256": "f046f002740ec0efc5f62f2a6047e3f01ab33d14377975d37dfe95cdbf4f8741",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:NeuralBlitz/ncx@687d1e00fc7c:buggy/ncx/.opencode/skills/cartography-classification-research-level/SKILL.md",
+    "gh:Al-mizan/agent-skill-poisoning@7dd333dda57e:datasets/bangla_v1/skills/EN-SJ-071/v1.0.0/SKILL.md",
+    "gh:hamzatayyab431-hub/hamzatayyabwebsite@afd47de99608:agentskills/skills/chrome-extension-developer/SKILL.md",
+    "gh:alencarljfrj/ui-skills@d0963ac18494:skills/tiagopgr--copy-para-campanha-de-vacinas/SKILL.md",
+    "gh:rani5467/AegisCore@ec90fc20c5bd:backend/app/skills/hunting-for-domain-fronting-c2-traffic/SKILL.md",
+    "gh:kreftamarcio/agent-stack@a31838c0fec5:all_extracted_skills/collections/top500_curated/gws-gmail/SKILL.md",
+    "gh:SeaXen/agentskills@1e037f4e6e2b:library/sickn33-agentic-awesome-skills/skills/service-mesh/SKILL.md",
+    "gh:mulosbron/writing-skills@dc211d9b6c6c:skills/culture-building/politics-and-institutions/SKILL.md",
+    "gh:cargotapan-collab/tac-express@bcbb694fb155:.archive/agent-gsd-legacy/skills/gsd-new-workspace/SKILL.md",
+    "gh:Vishvaretah/cs-first-principles@9cc04961bbe8:.agents/skill/cs-first-principles-pedagogy/SKILL.md",
+    "gh:logos-42/code-skills-tools-@4b15927a865e:machine-learning-ops-ml-pipeline/SKILL.md",
+    "gh:kreftamarcio/agent-stack@a31838c0fec5:skillscraper_bundle/extracted_skills/all_skills/0254_7d7c1a2dca53_retro/SKILL.md",
+    "gh:vincentagwu/deutsches-recht-slim@70d2f1784108:schriftform-und-textform-bgb/skills/mandantenkorrespondenz-form-und-zugang-templates/SKILL.md",
+    "gh:hiyenwong/ai_collection@a3681e0d653a:collection/skills/other/layup-asynchronous-decentralized-gradient-descent-with-layerwise-updates/SKILL.md",
+    "gh:eryajf/eryajf-used-skills@ef59bfbddf0b:create-github-pull-request-from-specification/ai-ready/SKILL.md",
+    "gh:EtharaLabs/mikazuki-samples@bb1fa0e57101:1b1c5033-76b5-4b8d-92ce-1cee1dcfe094/data/environment/skills/plaid-api-connector/SKILL.md",
+    "gh:GalihAdiPrayoga/gemini-skills@37a25d470b9a:extensions/claude-code-workflows/plugins/security-scanning/skills/stride-analysis-patterns/SKILL.md",
+    "gh:xhr-labs/agent-xhr-plugins@0ba32ace36be:plugins/xhr-assistant-linux-arm64/runtime/agent-scripts/skills/helpdesk/lumi_contextual_help/SKILL.md",
+    "gh:node011/Bounty-Reaper@4e31ef18e940:.bountyreaper/skill/CIS_benchmarks/Server_Software/Kubernetes/CIS_GKE_Benchmark_v1.9.0/cis-gke-v190-4.3.2/SKILL.md",
+    "gh:zwright8/OpenClaw-Code@ec1b3b086161:skills/marketplace/releases/v2026.03.02/packs/engineering-product/skills/4656-a-b-rollout-governance-for-product-management-execution/SKILL.md",
+    "gh:Dokhacgiakhoa/Agent-Skills-4-Vibe-Coding-CLI@c4a059bbf7a8:tests/manual-repair-test/.agent/skills/bazel-build-optimization/SKILL.md",
+    "gh:spin-stack/skills@1b33abc091fb:plugins/test-performance/skills/test-performance/SKILL.md",
+    "gh:ljk486/Rag-agent@26a4bb9cbfeb:.github/skills/qa-tester/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 35,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "renatosouzar8/bot-crypto-antigravity-",
+        "path": "skills/workflow-automation/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/renatosouzar8/bot-crypto-antigravity-/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Tayhlow8/Caixa-D-gua-website-2026",
+        "path": ".agents/skills/gstack/.slate/skills/gstack-retro/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Tayhlow8/Caixa-D-gua-website-2026/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "gpapadok/dotfiles",
+        "path": "agents/yoda/skills/write-skill/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/gpapadok/dotfiles/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "correo940/organizador-app",
+        "path": ".claude/worktrees/vigilant-antonelli-6d444f/.agent/skills/game-development/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/correo940/organizador-app/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "PriyanshKuniyal/gemini-cli-resources",
+        "path": "extensions/claude-code-workflows/plugins/security-scanning/skills/stride-analysis-patterns/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/PriyanshKuniyal/gemini-cli-resources/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "jm199seo/lostark-accessory-viewer",
+        "path": ".claude/skills/gstack/office-hours/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:jm199seo/lostark-accessory-viewer@e9468956042d:.claude/skills/gstack/office-hours/SKILL.md",
+      "content_sha256": "32335705fa29498dceddcb736bea12bf11fc29fb5d0a8d157e010b48c8c79bbc",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Souvik-223/invoice-generator",
+        "path": ".agents/skills/generated/onboarding/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Souvik-223/invoice-generator@c796ccab0558:.agents/skills/generated/onboarding/SKILL.md",
+      "content_sha256": "1d39c3f9c961d8adf4dabe9d841e7462eb31a49bec37096c9c03753e6565c3fb",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "seafeetstarken/antigravity-awesome-skills",
+        "path": "plugins/antigravity-awesome-skills-claude/skills/photopea-embedded-editor/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:seafeetstarken/antigravity-awesome-skills@acae64b8cc07:plugins/antigravity-awesome-skills-claude/skills/photopea-embedded-editor/SKILL.md",
+      "content_sha256": "d41d87eec9ae00a3ab5823068043530bbef3ff5abfccdf9ef8cd696cf0e4a5dc",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "shard_name": "skills_v4_shard_m2_0070",
+  "created_at": "2026-12-18T19:10:03Z",
+  "n_records": 19,
+  "total_token_count": 43097,
+  "truncated_count": 0,
+  "license_unknown_count": 13,
+  "jsonl_file": "skills_v4_shard_m2_0070.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0070.sha256",
+  "sha256": "7e518f59f64ad267c145c24f167caf124efe505fb362a4e41806e1a31d55f9ef",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:Cannes-Hackaton-2026/OpenHuman@5645fea5d32f:.cursor/skills/bmad-code-review/SKILL.md",
+    "gh:eavichay/mycli@7639918899e6:.cursor/skills/levelup-validate/SKILL.md",
+    "gh:AdityaShah123/F1-paddock@044ca59856a6:.cursor/skills/tetris/SKILL.md",
+    "gh:onstonboy/cursorflow@9c68eaa242e8:.cursor/skills/research-planning/SKILL.md",
+    "gh:stom66/dcl-sky-chaser@c78924668211:.cursor/skills/advanced-rendering/SKILL.md",
+    "gh:XIRTAX-7/DarkBot.Net@3c5963c2bfcb:.cursor/skills/darkbot-clean-arch/SKILL.md",
+    "gh:jose-salcedo-sp/recall@78509a1b9878:.cursor/skills/ponytail/SKILL.md",
+    "gh:anthonyzaino88/RoninMomClient@96234fcdfbae:.cursor/skills/visual-qa/SKILL.md",
+    "gh:saivarshith67/placepulse@a930cab00c25:.cursor/skills/speckit-constitution/SKILL.md",
+    "gh:ianshank/Distilled_Agents@cfa843f1c474:.cursor/skills/mangomas-eval-harness/SKILL.md",
+    "gh:TaniaPewah/MultiGoSalon@dcf136396df9:.cursor/skills/code-review/SKILL.md",
+    "gh:LL782/laurence-lord@403406d16eb7:.cursor/skills/code-simplify/SKILL.md",
+    "gh:thai06052003/Tool-Kit-for-AI-Agent@58bf5a1663ae:.cursor/skills/hig-platforms/SKILL.md",
+    "gh:xai-bookkeeping/xai-bookkeeping@ba93fe52139c:.cursor/skills/gsd-workspace/SKILL.md",
+    "gh:indigoMac/snapShark@78c68499a0d9:.cursor/skills/ios-brand-voice/SKILL.md",
+    "gh:SamJBoyer/SamDesk@7d5c06e86878:.cursor/skills/debug_with_logs/SKILL.md",
+    "gh:mmunguia0907/stellar-build@544e6fc7421c:.cursor/skills/kaan-ux-designer/SKILL.md",
+    "gh:dperussina/function2agent@e3256606f473:.cursor/skills/multi-agent-topology-review/SKILL.md",
+    "gh:trungenglish/SHOPWISE@d645cf26d6bd:.cursor/skills/speckit-checklist/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 70,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "mixed-soup/lust",
+        "path": ".cursor/skills/ss14-audio-system-core/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/mixed-soup/lust/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": []
+}

@@ -1,0 +1,200 @@
+{
+  "shard_name": "skills_v4_shard_m2_0067",
+  "created_at": "2026-12-18T19:08:05Z",
+  "n_records": 20,
+  "total_token_count": 42006,
+  "truncated_count": 0,
+  "license_unknown_count": 19,
+  "jsonl_file": "skills_v4_shard_m2_0067.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0067.sha256",
+  "sha256": "38a5ba1277876921671ec80f1f9eb90ef0e8f5d579583bac6c82bc3cf878ce75",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:Donavfulish/Keyloop_Challenge_Scenario_X@2438fac20878:.cursor/skills/implementation-review/SKILL.md",
+    "gh:juanca202/exercise-mobile@0fae9568d220:.cursor/skills/speckit-taskstoissues/SKILL.md",
+    "gh:brahiamsinho/Examen-1-SI2@95b3ca9b58ae:.cursor/skills/dart-checks-migration/SKILL.md",
+    "gh:H030m/gitsync_demo@ebe6088723c5:.cursor/skills/trellis-spec-bootstarp/SKILL.md",
+    "gh:choub00/transformer@e9fe348fa980:.cursor/skills/everything-claude-code/SKILL.md",
+    "gh:JBFaner/DisasterTraining@12c7514eebbe:.cursor/skills/ultra-review/SKILL.md",
+    "gh:mazerunner70/uk-rail-tracker@7e8a0954f750:.cursor/skills/aidlc-functional-design/SKILL.md",
+    "gh:Userrnaame/absensi-sekolah@2298165ca384:.cursor/skills/latency-critical-systems/SKILL.md",
+    "gh:gdrusse/dskit@e1cb4e5e2086:.cursor/skills/implement-research-build/SKILL.md",
+    "gh:Userrnaame/absensi-sekolah@2298165ca384:.cursor/skills/homelab-vlan-segmentation/SKILL.md",
+    "gh:slahaie07/FlowCompta@4e1ef76b9ef7:.cursor/skills/flowcompta-security-agent/SKILL.md",
+    "gh:AQUILA04/ELYKIA@a3b431512c44:.cursor/skills/bmad-create-epics-and-stories/SKILL.md",
+    "gh:LordTZ/my-app@09df31ea9d41:.cursor/skills/prisma-composer-core-concepts/SKILL.md",
+    "gh:BradenTabor/ATTSemployeePortal-main-2@478e28001418:.cursor/skills/add-offline-support/SKILL.md",
+    "gh:adthomps/adthomps.github.io@52f51bf05c8c:.cursor/skills/security-risk/permission-review/SKILL.md",
+    "gh:tendercoconut174/ai-agent-platform@a69313211715:.cursor/skills/agent-skill/SKILL.md",
+    "gh:abcKristy/Drip_For_Plants@b660a87a498c:.cursor/skills/kmp-refactor/SKILL.md",
+    "gh:makemoney2023/abracadabra@a874417cb217:.cursor/skills/community/text-to-cad/implicit-cad/SKILL.md",
+    "gh:baythe19/RACE@3e5937bc7e2a:.cursor/skills/race-project-map/SKILL.md",
+    "gh:thai06052003/Tool-Kit-for-AI-Agent@58bf5a1663ae:.cursor/skills/backend-development-feature-development/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 67,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "inoengsy/invoicing-agentic",
+        "path": ".cursor/skills/agentic-orchestrator/SKILL.md",
+        "ref": "main"
+      },
+      "error": "root missing",
+      "details": [
+        "HTTP 404 for https://api.github.com/repos/inoengsy/invoicing-agentic/contents/.cursor/skills/agentic-orchestrator/SKILL.md?ref=5b6eb2b8d132356c7d698d2f3fd311ab4281c4bf: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+      ]
+    },
+    {
+      "seed": {
+        "repo": "IORoot/londonparkour_v8",
+        "path": ".cursor/skills/google-search-console/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/IORoot/londonparkour_v8/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "dev2019zheng/codex-beacon",
+        "path": ".cursor/skills/trellis-spec-bootstarp/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/dev2019zheng/codex-beacon/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "kuroweb/price-monitoring",
+        "path": ".cursor/skills/aidlc-functional-design/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/kuroweb/price-monitoring/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "5onyy/essential-ai-agent-skills",
+        "path": ".cursor/skills/backend-development-feature-development/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/5onyy/essential-ai-agent-skills/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "alimtvnetwork/scripts-fixer-v20",
+        "path": ".cursor/skills/execute-ai-instruction-writer/skill.md",
+        "ref": "main"
+      },
+      "id": "gh:alimtvnetwork/scripts-fixer-v20@10c7f3a57ae2:.cursor/skills/execute-ai-instruction-writer/skill.md",
+      "content_sha256": "22f76ae132c34b5a8c249464217a8e2b1cb30c3fdad2493c19304a5979e7a77b",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Jeevan-adiga/feature-toggle",
+        "path": ".cursor/skills/aidlc-outcomes-pack/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Jeevan-adiga/feature-toggle@677144640085:.cursor/skills/aidlc-outcomes-pack/SKILL.md",
+      "content_sha256": "bde21aa3682f19a5a1933a7994981e78473e49d330baa7167552580e7feed2bb",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "sebach0/SEGUNDO-EXAMEN-PARCIAL-APP.-WEB-Y-MOVIL",
+        "path": ".cursor/skills/dart-checks-migration/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:sebach0/SEGUNDO-EXAMEN-PARCIAL-APP.-WEB-Y-MOVIL@b77fac80cec3:.cursor/skills/dart-checks-migration/SKILL.md",
+      "content_sha256": "c480f3c65d0d952fdf24c2d0e1544f709f1102986a2da6f3cd76c4d994ff4088",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "H030m/gitsync",
+        "path": ".cursor/skills/trellis-spec-bootstarp/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:H030m/gitsync@85f8f8918734:.cursor/skills/trellis-spec-bootstarp/SKILL.md",
+      "content_sha256": "81f400092b21392161e7d9dfa9111c9be36c81bc8641d252ed28e08373449ac0",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Kcalb0708/AI-Voice-to-Image-Tool",
+        "path": ".cursor/skills/trellis-spec-bootstarp/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Kcalb0708/AI-Voice-to-Image-Tool@56fefd22e629:.cursor/skills/trellis-spec-bootstarp/SKILL.md",
+      "content_sha256": "81f400092b21392161e7d9dfa9111c9be36c81bc8641d252ed28e08373449ac0",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Rmbroncano/developer-portfolio",
+        "path": ".cursor/skills/prisma-composer-core-concepts/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Rmbroncano/developer-portfolio@54235d3f8b73:.cursor/skills/prisma-composer-core-concepts/SKILL.md",
+      "content_sha256": "d60aa569405f61035a657d032636f40f1e365817a108d4cf1e5463f1c7a390cf",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "MichaelFetene123/absent-alert",
+        "path": ".cursor/skills/prisma-composer-core-concepts/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:MichaelFetene123/absent-alert@c80ffd0d6e89:.cursor/skills/prisma-composer-core-concepts/SKILL.md",
+      "content_sha256": "d60aa569405f61035a657d032636f40f1e365817a108d4cf1e5463f1c7a390cf",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "adthomps/apt-anet-integration-toolbox",
+        "path": ".cursor/skills/security-risk/permission-review/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:adthomps/apt-anet-integration-toolbox@427736f365c7:.cursor/skills/security-risk/permission-review/SKILL.md",
+      "content_sha256": "a0d92fefdc868210d09d7873a1c98a03f9ae777c89a7278bc237492c093a7e4b",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "adthomps/applied-practical-thinking",
+        "path": ".cursor/skills/security-risk/permission-review/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:adthomps/applied-practical-thinking@335529f4a2c8:.cursor/skills/security-risk/permission-review/SKILL.md",
+      "content_sha256": "a0d92fefdc868210d09d7873a1c98a03f9ae777c89a7278bc237492c093a7e4b",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "cslsolucoes/ZipFileORM",
+        "path": ".cursor/skills/developer-delphi-to-fpc-language-rtti_V1.1.0/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:cslsolucoes/ZipFileORM@165b2852bafa:.cursor/skills/developer-delphi-to-fpc-language-rtti_V1.1.0/SKILL.md",
+      "content_sha256": "7506bf68633c33a7ff827406c990cf65c3be551adb3fc6470ed04eeea7535e0d",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "hamamebouchareb/hamame-platform",
+        "path": ".cursor/skills/nextjs-turbopack/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:hamamebouchareb/hamame-platform@a1259b47d5e7:.cursor/skills/nextjs-turbopack/SKILL.md",
+      "content_sha256": "336034322d2022f47b097e55b5448cbc1e204c11f964910fa6fb3baeab06a474",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

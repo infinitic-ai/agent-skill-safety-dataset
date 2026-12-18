@@ -1,0 +1,68 @@
+{
+  "shard_name": "skills_v4_shard_m2_0065",
+  "created_at": "2026-12-18T18:38:49Z",
+  "n_records": 18,
+  "total_token_count": 40699,
+  "truncated_count": 0,
+  "license_unknown_count": 15,
+  "jsonl_file": "skills_v4_shard_m2_0065.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0065.sha256",
+  "sha256": "a139a7ca929ca820b0261e26b687e1791083220ffdfba75dfe79fd6f5395fde0",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:BamoJ/wf-starter-fed-v1@6919fb054837:.cursor/skills/webflow-page-transitions/SKILL.md",
+    "gh:thai06052003/Tool-Kit-for-AI-Agent@58bf5a1663ae:.cursor/skills/breakdown-plan/SKILL.md",
+    "gh:Pancakeshake/Zombera@25a893edf39c:.cursor/skills/package-remove/SKILL.md",
+    "gh:akashdas99/undoubt-next@5fedafffdcde:.cursor/skills/ui-design-brain/SKILL.md",
+    "gh:WilliamGomes41/Metis-DS@43c3ec2fa408:.cursor/skills/emil-design-eng/SKILL.md",
+    "gh:Artavazd-Khachatryan/DriveLicenseTest@09f8c4291531:.cursor/skills/logical-commits/SKILL.md",
+    "gh:JustinRoderick/skills@b0b231147ccb:.cursor/skills/remotion-render/SKILL.md",
+    "gh:wan88888/qaskills-tests@b537bcd51cc4:.cursor/skills/seo-unlighthouse/SKILL.md",
+    "gh:huikit0806/game@b69322d5e49e:.cursor/skills/godot-ui-control/SKILL.md",
+    "gh:Ryukijano/agent-skills@47836e7e9e6d:.cursor/skills/ai-for-forensics/SKILL.md",
+    "gh:AdityaArote/TABLZ@655801766405:.cursor/skills/gsd-new-milestone/SKILL.md",
+    "gh:Ryukijano/agent-skills@47836e7e9e6d:.cursor/skills/data-visualization/SKILL.md",
+    "gh:soloamente/still@25fca6be88a0:.cursor/skills/using-agent-skills/SKILL.md",
+    "gh:oimiragieo/gotcontext-frontend-developer@42ac0cbb6d57:.cursor/skills/mengto-webgl-landing-steering/SKILL.md",
+    "gh:oimiragieo/gotcontext-frontend-developer@42ac0cbb6d57:.cursor/skills/mengto-dither-laser-dark-mode/SKILL.md",
+    "gh:pertrai1/open-forge@c2f1d66fe8b8:.cursor/skills/openspec-new-change/SKILL.md",
+    "gh:Pancakeshake/Zombera@25a893edf39c:.cursor/skills/timeline-marker-add/SKILL.md",
+    "gh:tetianna/ai-assisted-qa-automation-2@92ceda12af34:.cursor/skills/exploratory-charter/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 65,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "WB2002/nestjs_backend_boilerplate",
+        "path": ".cursor/skills/add-dependency/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/WB2002/nestjs_backend_boilerplate/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "gengirish/dropflow",
+        "path": ".cursor/skills/shipping-carriers/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/gengirish/dropflow/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "alimtvnetwork/pathhelper",
+        "path": ".cursor/skills/execute-ai-instruction-writer/skill.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/alimtvnetwork/pathhelper/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": []
+}

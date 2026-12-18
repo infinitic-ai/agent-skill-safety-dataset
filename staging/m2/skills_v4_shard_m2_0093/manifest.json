@@ -1,0 +1,176 @@
+{
+  "shard_name": "skills_v4_shard_m2_0093",
+  "created_at": "2026-12-18T19:24:29Z",
+  "n_records": 23,
+  "total_token_count": 64681,
+  "truncated_count": 1,
+  "license_unknown_count": 8,
+  "jsonl_file": "skills_v4_shard_m2_0093.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0093.sha256",
+  "sha256": "711a21053fa552445cca4f2fdab3d0237285b516dc5d499f29cd9982d998a659",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:julerex/lerux@65f71cf7dfe7:.cursor/skills/verify-html-modes/SKILL.md",
+    "gh:jessemull/100-letters-project-authorizer@7d3c5bbf32d8:.cursor/skills/testing/SKILL.md",
+    "gh:fabianferno/caas@8cefceedfd02:.cursor/skills/0g-inft/SKILL.md",
+    "gh:akshatdodhiya/founder-ai-assistant@8cc0da557917:.cursor/skills/implement/SKILL.md",
+    "gh:gman-robotics/agent-bootstrap@f8db1fdfebbd:.cursor/skills/verify-hub/SKILL.md",
+    "gh:Catalyst-Forge-LLC/craftassay@71e9fef80aee:.cursor/skills/craftassay/SKILL.md",
+    "gh:powerbackus/powerback@05cd563af3fc:.cursor/skills/powerback-ga-instrumentation/SKILL.md",
+    "gh:fhcst/fastapi-mongo-project-tmpl@957fcb4da8f6:.cursor/skills/spectra-debug/SKILL.md",
+    "gh:pmcr-o/pmcro-agent@17f087013e6a:.cursor/skills/pmcro/reflect/SKILL.md",
+    "gh:cyon1c/kicad-assistant@6d2c567a16b8:.cursor/skills/schematic-draw/SKILL.md",
+    "gh:bcharleson/cursor-for-gtm-demo@9814d0d3e4c0:.cursor/skills/cold-email-deliverability/SKILL.md",
+    "gh:novenointento/ProyectoMusical@4c7bacfdae73:.cursor/skills/project-kickoff/SKILL.md",
+    "gh:grantl1274/ECC_@9e266d68b918:.cursor/skills/golang-patterns/SKILL.md",
+    "gh:PatrykQuantumNomad/rag-architecture-patterns@a89286bb0c2a:.cursor/skills/gsd-resume-work/SKILL.md",
+    "gh:vladdd183-org/hyper-porto@c15ad2718a95:.cursor/skills/review-porto/SKILL.md",
+    "gh:makemoney2023/schema@87487f960ea6:.cursor/skills/ui-ux-pro-max/SKILL.md",
+    "gh:Robin1224/draft-utility@a6621e6df6e7:.cursor/skills/gsd-audit-uat/SKILL.md",
+    "gh:coti-io/pod-dapp-ports@79e957aca665:.cursor/skills/pod-sablier-payroll-port/SKILL.md",
+    "gh:donpork/twinkle@3231ed549a3a:.cursor/skills/dom-grid-webgl-alignment/SKILL.md",
+    "gh:vladimirca2000/rasppios@c59960e01f0f:.cursor/skills/rasppios-etapa/SKILL.md",
+    "gh:Themis128/cloudless.gr@5fdbd0840907:.cursor/skills/cloudflare-workers-deploy/SKILL.md",
+    "gh:tilucasoli/Glyph-UI@f2bc51165fb4:.cursor/skills/dart-concurrency-isolates/SKILL.md",
+    "gh:KuschiKuschbert/recipelibrary@0ebd85a28b94:.cursor/skills/kitchen-library/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 93,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "sumitaich1998/slavex",
+        "path": ".cursor/skills/staple-papers/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/sumitaich1998/slavex/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "kgz/CanvasWorld-Website",
+        "path": ".cursor/skills/ai-prose-filter/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/kgz/CanvasWorld-Website/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "cemini23/world-cup-bot",
+        "path": ".cursor/skills/auto-mode-redteam-precheck/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:cemini23/world-cup-bot@56d9f31fa1f4:.cursor/skills/auto-mode-redteam-precheck/SKILL.md",
+      "content_sha256": "81521ff4fc827cce2c02e1aafd14ed43d41158a516972910ed0fdcfa47459a59",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "yonidavidson/quarry",
+        "path": ".cursor/skills/genex-ai-sfx/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:yonidavidson/quarry@65bb38e0f2a3:.cursor/skills/genex-ai-sfx/SKILL.md",
+      "content_sha256": "0391d01d6aab433db3439ed78b636e72789123fbfe2c26ff79f7174a738dccdd",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "belentani7/belentani-forge",
+        "path": ".cursor/skills/frontend-architect/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:belentani7/belentani-forge@55779a00d51e:.cursor/skills/frontend-architect/SKILL.md",
+      "content_sha256": "6458e55e7bfcf4d20f27e791dd090d7be33847d9ba38db8d35e6c0632b65c11f",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "belentani7/belentani-webgl-engine",
+        "path": ".cursor/skills/frontend-architect/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:belentani7/belentani-webgl-engine@3f6081ef201f:.cursor/skills/frontend-architect/SKILL.md",
+      "content_sha256": "6458e55e7bfcf4d20f27e791dd090d7be33847d9ba38db8d35e6c0632b65c11f",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "BlakeItOut/agents-running-a-data-mesh-demo",
+        "path": ".cursor/skills/interrogate/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:BlakeItOut/agents-running-a-data-mesh-demo@a89d559e5432:.cursor/skills/interrogate/SKILL.md",
+      "content_sha256": "ce9d4c1390657924f58daa8174abdc605d07cd134a736cd86e392a0309a405fb",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "belentani7/belentani-forge",
+        "path": ".cursor/skills/repository-convergence/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:belentani7/belentani-forge@55779a00d51e:.cursor/skills/repository-convergence/SKILL.md",
+      "content_sha256": "10352a6aa2da0fe07f0705990c377bbdae6cac3b4958507148fd270d4c6e2c89",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "belentani7/belentani-webgl-engine",
+        "path": ".cursor/skills/repository-convergence/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:belentani7/belentani-webgl-engine@3f6081ef201f:.cursor/skills/repository-convergence/SKILL.md",
+      "content_sha256": "10352a6aa2da0fe07f0705990c377bbdae6cac3b4958507148fd270d4c6e2c89",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "makemoney2023/queenlynch",
+        "path": ".cursor/skills/ui-ux-pro-max/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:makemoney2023/queenlynch@3b77e8052cf1:.cursor/skills/ui-ux-pro-max/SKILL.md",
+      "content_sha256": "44376840999b815bde53b6a0aeec51a78389cea24847323e90d00986da211b98",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "makemoney2023/strongfoam",
+        "path": ".cursor/skills/ui-ux-pro-max/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:makemoney2023/strongfoam@cdce1a5858e1:.cursor/skills/ui-ux-pro-max/SKILL.md",
+      "content_sha256": "44376840999b815bde53b6a0aeec51a78389cea24847323e90d00986da211b98",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "makemoney2023/wilkandwilk",
+        "path": ".cursor/skills/ui-ux-pro-max/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:makemoney2023/wilkandwilk@c65132451642:.cursor/skills/ui-ux-pro-max/SKILL.md",
+      "content_sha256": "44376840999b815bde53b6a0aeec51a78389cea24847323e90d00986da211b98",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "jo-ltk/joseph-co-cleaning-website",
+        "path": ".cursor/skills/ui-ux-pro-max/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:jo-ltk/joseph-co-cleaning-website@dcb3c3b9cf1b:.cursor/skills/ui-ux-pro-max/SKILL.md",
+      "content_sha256": "44376840999b815bde53b6a0aeec51a78389cea24847323e90d00986da211b98",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

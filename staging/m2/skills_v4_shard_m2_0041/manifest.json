@@ -1,0 +1,43 @@
+{
+  "shard_name": "skills_v4_shard_m2_0041",
+  "created_at": "2026-12-18T18:27:00Z",
+  "n_records": 9,
+  "total_token_count": 42631,
+  "truncated_count": 0,
+  "license_unknown_count": 7,
+  "jsonl_file": "skills_v4_shard_m2_0041.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0041.sha256",
+  "sha256": "d57bb8bdfb66e760a007018f61cf03eb7452de3c1df93753d84aa3532eba6894",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:NeuralBlitz/ncx@687d1e00fc7c:buggy/ncx/.opencode/skills/nonparametric-black-holes-validation/SKILL.md",
+    "gh:vishwastiwari01/portfolio@4e89b5cb6946:ai-dev-factory-v2/agents/orchestrator/SKILL.md",
+    "gh:tottenjordan/me-skittles@9b9d51394066:claude/testing-handbook-skills/skills/cargo-fuzz/SKILL.md",
+    "gh:authrain-cloud-abdullahformuli/telnyx-ai@aa9e3d2b31b4:skills/telnyx-numbers-config-javascript/SKILL.md",
+    "gh:atreyakamat/VistaraBI@7a1395f89869:vistarabi-landing/.gemini/skills/sam-e2e/SKILL.md",
+    "gh:wonecosystem/2300-skills@78829df7586e:packs/kit-510-ptbr/09-redes-sociais/viral-content-formula/SKILL.md",
+    "gh:NeuralBlitz/ncx@687d1e00fc7c:buggy/ncx/.opencode/skills/practical-mathematical-physics-estimation/SKILL.md",
+    "gh:tangchunwu/skill-hub@6bb8dc313b43:skills/custom/engineering/dotnet-patterns/SKILL.md",
+    "gh:kosif199022-jpg/kosif-atlas@99bb108dff16:skills/3130-confidence/13420-migrate-eppo/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 41,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "neilsanghrajka/drip",
+        "path": "agent/codex-agent/.agents/skills/builder/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/neilsanghrajka/drip/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": []
+}

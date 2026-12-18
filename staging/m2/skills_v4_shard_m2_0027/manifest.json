@@ -1,0 +1,54 @@
+{
+  "shard_name": "skills_v4_shard_m2_0027",
+  "created_at": "2026-12-18T18:19:03Z",
+  "n_records": 4,
+  "total_token_count": 45671,
+  "truncated_count": 1,
+  "license_unknown_count": 3,
+  "jsonl_file": "skills_v4_shard_m2_0027.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0027.sha256",
+  "sha256": "e9e42f86b91a054d52e54c9a7507281da6605605fdc3f85e795b032bc38e0efd",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:thcjp/hermes-skills@c2717e57d026:packaged-skills/skillhub/powerpoint-pptx/SKILL.md",
+    "gh:DoctorWhoParaibano/video-motion-skills@34ac8ce4a9b8:skills/edicao-premiere/edit-motion-render/SKILL.md",
+    "gh:shivamchopra7/claude-skill-directory@4eef67c9d815:skills/development/commands-manager-henmessi-plugin-dev/SKILL.md",
+    "gh:sbarteau2022/MetaSuperIntelligenceLabs-GlobalHack-A-thon-SoloDevTrack@3a2ceca9f113:CapabilityTreeSitter/03-AgenticRuntime/bailian-cli/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 27,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "GeorgeQLe/agentic-skills",
+        "path": "packs/devtool/claude/devtool-user-map/archive/v0.2/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/GeorgeQLe/agentic-skills/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "epci971/claude-epci",
+        "path": "archive/4.9/skills/factory/component-advisor/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/epci971/claude-epci/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "datacosmos-br/agents",
+        "path": "skills/project-wide/security/mcp-dependency-review/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/datacosmos-br/agents/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": []
+}

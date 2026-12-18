@@ -1,0 +1,65 @@
+{
+  "shard_name": "skills_v4_shard_m2_0046",
+  "created_at": "2026-12-18T18:28:56Z",
+  "n_records": 7,
+  "total_token_count": 41788,
+  "truncated_count": 0,
+  "license_unknown_count": 2,
+  "jsonl_file": "skills_v4_shard_m2_0046.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0046.sha256",
+  "sha256": "7901c307359cc6966dce77156bc30c3e3c31875687adfdafe15fd7b74c0aca0c",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:mattermost/mattermost-ai-marketplace@c58fe0ecd19f:plugins/prfaq-prototype/skills/prfaq-source-resolver/SKILL.md",
+    "gh:tools-only/X-Skills@efb931b2e3f5:productivity/659-description-skill_feaaa708/skill.md",
+    "gh:zilligm/openproject-mcp@d87c49a661da:skills/project-planning/SKILL.md",
+    "gh:TheHalfmoon/commandMed@51f73ec05750:.agents/skills/ponytail/SKILL.md",
+    "gh:equationzhao/gpx-route-repair@bfb329561803:skills/gpx-route-repair/SKILL.md",
+    "gh:sagittaras/agentic-workflow@f0753a14b894:skills/open-pr/SKILL.md",
+    "gh:pingqLIN/UniText@340f22d323ed:runtime/skills/canvas-design/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 46,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "andrmaz/cortex",
+        "path": ".agents/skills/pr/SKILL.md",
+        "ref": "main"
+      },
+      "error": "root missing",
+      "details": [
+        "HTTP 404 for https://api.github.com/repos/andrmaz/cortex/contents/.agents/skills/pr/SKILL.md?ref=29fc0bf04f1971597d4f6e6e2ceab702339348ba: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+      ]
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "lucaspmarie-a11y/claude-skills-vault",
+        "path": "skills/composio-skills/linkup-automation/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:lucaspmarie-a11y/claude-skills-vault@0285161d4673:skills/composio-skills/linkup-automation/SKILL.md",
+      "content_sha256": "162b01270e8fd6925db182e5b85512af25d3a40b4fd7e6e5aa3c6e4f9306240f",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "q2805187159/Anvil",
+        "path": "skills/composio-skills/linkup-automation/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:q2805187159/Anvil@6ffadc67c977:skills/composio-skills/linkup-automation/SKILL.md",
+      "content_sha256": "162b01270e8fd6925db182e5b85512af25d3a40b4fd7e6e5aa3c6e4f9306240f",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

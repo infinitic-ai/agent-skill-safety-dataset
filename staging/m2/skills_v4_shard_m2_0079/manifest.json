@@ -1,0 +1,176 @@
+{
+  "shard_name": "skills_v4_shard_m2_0079",
+  "created_at": "2026-12-18T19:15:49Z",
+  "n_records": 33,
+  "total_token_count": 44524,
+  "truncated_count": 0,
+  "license_unknown_count": 27,
+  "jsonl_file": "skills_v4_shard_m2_0079.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0079.sha256",
+  "sha256": "ab3804223c3307dd92c28af169550ff1cdd496813de6c8cf62783f60ad61a650",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:markheydon/import-to-planner@89cb76fba0ea:.cursor/skills/speckit-git-feature/SKILL.md",
+    "gh:justinfleek/ComfyUI-Lattice-Compositor@27e12bca9ae9:.cursor/skills/deterministic-coder/SKILL.md",
+    "gh:relocpe/kino-roulette@d90145f87e6c:.cursor/skills/kino-crew/SKILL.md",
+    "gh:ZeroTokenClaw/bid-document-image-skills@a20292e5b4e5:.cursor/skills/bid-sequence-diagram/SKILL.md",
+    "gh:sinelanguage/cursor-config-nextjs@0951d4bcd9d0:.cursor/skills/hybrid-spa/SKILL.md",
+    "gh:vanalm/FFmpegWrapper@8fc1d811f103:.cursor/skills/build-local/SKILL.md",
+    "gh:exclusiveLogin/quantum_ai_benchmark@8d61161867cc:.cursor/skills/bench-judge/SKILL.md",
+    "gh:axsh/tokotachi@fea233bcb11c:.cursor/skills/execute-all-after-spec/SKILL.md",
+    "gh:NishchayAnand/relevant-client@f1e1aadbdc84:.cursor/skills/dsa-new-post/SKILL.md",
+    "gh:kotobazavr/figma-to-code@b1bbc00f853b:.cursor/skills/run-pipeline/SKILL.md",
+    "gh:luovicter-collab/market_report@c62fb5784a1a:.cursor/skills/spec-driven-development/SKILL.md",
+    "gh:ivedha-tech/ivedha-cursor-demo@0aed62d8137d:.cursor/skills/shop-react-ui/SKILL.md",
+    "gh:MOODMNKY-LLC/POKE-MNKY-v2@2593c83d26d3:.cursor/skills/canvas-design/SKILL.md",
+    "gh:Tournicotte/museum-kiosk@86581ff6d301:.cursor/skills/security-check/SKILL.md",
+    "gh:fayyozbek/logistics-mvp@c3734203840c:.cursor/skills/demo-readiness/SKILL.md",
+    "gh:Sherlock3rd/early_stage@7d79191d8336:.cursor/skills/game-early-experience-breakdown/SKILL.md",
+    "gh:bhattner143/Isaac_sim_robotics@6db950e76103:.cursor/skills/notes-all-index/SKILL.md",
+    "gh:CoolCo-Tickets/coolco-landingv2@25d6f0805e28:.cursor/skills/nx-best-practices/SKILL.md",
+    "gh:Pancakeshake/Zombera@25a893edf39c:.cursor/skills/console-clear-logs/SKILL.md",
+    "gh:EmperorOwl/codecrafters-shell-go@fc79fddb1258:.cursor/skills/codecrafters-stage/SKILL.md",
+    "gh:synqing/SpectraSynq_K1_Firmware@024389b44772:.cursor/skills/thinking-circle-of-competence/SKILL.md",
+    "gh:CSN-ctrl/Octa@a10ed21210db:.cursor/skills/community-marketing/SKILL.md",
+    "gh:zifeiyu666/sendthesong@74369ae27911:.cursor/skills/nexty-server-action/SKILL.md",
+    "gh:SamPlaysKeys/Harem-Vote@194cff56b276:.cursor/skills/create-agent-skills/SKILL.md",
+    "gh:cherrera0001/tiendadeportivacchc.cl@6c88095f72c5:.cursor/skills/monday-avances-cchc/SKILL.md",
+    "gh:nguyenhuy601/Atrium@a1d9d2a4e7fe:.cursor/skills/deployment-analysis/SKILL.md",
+    "gh:usamanasar38/usama-nasar@9a278fb00986:.cursor/skills/animation-vocabulary/SKILL.md",
+    "gh:arcaerdogar/house-management-system@f9b40c75bc89:.cursor/skills/housemate-rotational/SKILL.md",
+    "gh:metinduraktr-44/claude-otonom-sistem@164827940265:.cursor/skills/zero-trust-architect/SKILL.md",
+    "gh:SunTea43/Hermes@ec53c66420e0:.cursor/skills/parallel-development/SKILL.md",
+    "gh:Ryukijano/agent-skills@47836e7e9e6d:.cursor/skills/mot-browser-research/SKILL.md",
+    "gh:gengirish/social-media-agency@20ad7a55d296:.cursor/skills/marketing-skills-library/pages/brand/home/SKILL.md",
+    "gh:mwalikokelvo/AnF@4e9e9a9c415b:.cursor/skills/marketingskills/marketing-ideas/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 79,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "Rocktown-Labs/rivercitymd",
+        "path": ".cursor/skills/convex-agents/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Rocktown-Labs/rivercitymd/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "sharedcookbook/cookbook-mobile",
+        "path": ".cursor/skills/sync-api-client/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/sharedcookbook/cookbook-mobile/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "jaepil-choi/etf_lp_am",
+        "path": ".cursor/skills/langgraph-tutor/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/jaepil-choi/etf_lp_am/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Aterlupus/apicius",
+        "path": ".cursor/skills/10x-bootstrapper/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Aterlupus/apicius/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "loganware05/bitcoin-data-collector",
+        "path": ".cursor/skills/testing-validation/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/loganware05/bitcoin-data-collector/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "c9katayama/portfolio-copilot-seminar",
+        "path": ".cursor/skills/draft-pull-request/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/c9katayama/portfolio-copilot-seminar/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "vl7sha/mag-work",
+        "path": ".cursor/skills/academic-researcher/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/vl7sha/mag-work/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "Feliperomerot13/AFISEC-SALUD",
+        "path": ".cursor/skills/aidlc-bugfix/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Feliperomerot13/AFISEC-SALUD@8ae80e5b2648:.cursor/skills/aidlc-bugfix/SKILL.md",
+      "content_sha256": "a307efc6f73019cb4caf0e13d7b9e03cfb6e4a664deb2e2f80ea8b366020464a",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "saifisvibinn/rouby",
+        "path": ".cursor/skills/executing-plans/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:saifisvibinn/rouby@07c3d8697bac:.cursor/skills/executing-plans/SKILL.md",
+      "content_sha256": "f38e8f2ddcf079f65493adc713c1fed78421dfaf5f4dbf6b3a6b2b1d95466e71",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "andreihicatilooo-droid/CER24BER",
+        "path": ".cursor/skills/ml-best-practices/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:andreihicatilooo-droid/CER24BER@1d5ceadcfdb6:.cursor/skills/ml-best-practices/SKILL.md",
+      "content_sha256": "ae010fd52e6b29f9c18302c4bdb36ce444bfc5581a52a0e036ae1f0b6ab44473",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "mminichino/reservations-cpp-experiment",
+        "path": ".cursor/skills/couchbase-mcp-setup/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:mminichino/reservations-cpp-experiment@98de2343f8e6:.cursor/skills/couchbase-mcp-setup/SKILL.md",
+      "content_sha256": "643fca8964116acd5e8027630cec2bc110bdd7d3a17f6e58c303f55e1bc9295d",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "mminichino/couchbase-log-search-demo",
+        "path": ".cursor/skills/couchbase-mcp-setup/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:mminichino/couchbase-log-search-demo@dd2048bd738b:.cursor/skills/couchbase-mcp-setup/SKILL.md",
+      "content_sha256": "643fca8964116acd5e8027630cec2bc110bdd7d3a17f6e58c303f55e1bc9295d",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gabrieldutrads/sistema-igreja",
+        "path": ".cursor/skills/tech-stack-evaluator/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gabrieldutrads/sistema-igreja@5b9ca4462190:.cursor/skills/tech-stack-evaluator/SKILL.md",
+      "content_sha256": "4bc1f2b465bc3bd4a41137a366f597b467c139c553c15965da84232c62ab9790",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

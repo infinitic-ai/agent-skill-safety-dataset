@@ -1,0 +1,49 @@
+{
+  "shard_name": "skills_v4_shard_m2_0063",
+  "created_at": "2026-12-18T18:37:16Z",
+  "n_records": 7,
+  "total_token_count": 40787,
+  "truncated_count": 0,
+  "license_unknown_count": 0,
+  "jsonl_file": "skills_v4_shard_m2_0063.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0063.sha256",
+  "sha256": "16e422bedf3cc1a4c3bb758f8d29ae7ddce1f921a3e4ea5a436b6d55bcbb57f2",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:grantl1274/ECC_@9e266d68b918:.cursor/skills/videodb/SKILL.md",
+    "gh:sabique-islam/shadowfax@ece5bfd7ed55:.cursor/skills/pricing/SKILL.md",
+    "gh:EnkratFlow/exocortex-template@acef3756a350:.cursor/skills/shortterm/SKILL.md",
+    "gh:mheci/Orbis@5988a1f81350:.cursor/skills/architect/SKILL.md",
+    "gh:Dobeu-tech-eco/dts2-marketplace@d9a988424cf2:.cursor/skills/dt-check-in/SKILL.md",
+    "gh:orieken/saturday-monorepo@6d08da9cf209:.cursor/skills/deliver-atdd/SKILL.md",
+    "gh:alfreddagenais/alfred-agent-devkit@6916e1999c66:.cursor/skills/style-alfred/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 63,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "DanielDxD/lllang",
+        "path": ".cursor/skills/lllang-llm/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/DanielDxD/lllang/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "sumitaich1998/slavex",
+        "path": ".cursor/skills/tie-necktie/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/sumitaich1998/slavex/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": []
+}

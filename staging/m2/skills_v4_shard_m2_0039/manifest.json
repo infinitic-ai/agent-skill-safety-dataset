@@ -1,0 +1,78 @@
+{
+  "shard_name": "skills_v4_shard_m2_0039",
+  "created_at": "2026-12-18T18:26:07Z",
+  "n_records": 17,
+  "total_token_count": 40324,
+  "truncated_count": 0,
+  "license_unknown_count": 5,
+  "jsonl_file": "skills_v4_shard_m2_0039.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0039.sha256",
+  "sha256": "3ed3dc0755a618113d4a2d2f0b81d4fa8b651b901361e293022fba11d4dff6bd",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:Horonomos-laps/Yana-AI@ef588ab29148:core/skills/configuring-tls-1-3-for-secure-communications/SKILL.md",
+    "gh:aurainfosec/cloud-review-automation-poc@4ef0c25f4606:skills/ec2/SKILL.md",
+    "gh:schattenspiegel/skill-foundry-skills@05541cfa4c04:skills/sqlglot-python/SKILL.md",
+    "gh:Nelson-Lamounier/tucaken-signal@c89631e40809:packages/claude-skill/SKILL.md",
+    "gh:hackernoon/cuttlefish-agent-skills@9df2c7a21ed5:plugins/qa-testing/skills/browserbash-browser-automation/SKILL.md",
+    "gh:Hareeshwar-N-K/lexaflow-alexa-plus-mcp@a4872149b70a:skills/lexaflow-orchestrator/SKILL.md",
+    "gh:JhonMA82/api-starter@360eb274cc59:.opencode/skills/comet-verify/SKILL.md",
+    "gh:tushyan-parsana/cwe-wise-skills@65c32120aaa0:GENERAL/mapbox-automation_142/SKILL.md",
+    "gh:nurdism/QPAP@792519f82c3e:skills/batch-report/SKILL.md",
+    "gh:OnourImpram/claude-code-for-social-scientists@796895e9510b:.claude/skills/social-science-literature-triage/SKILL.md",
+    "gh:Masaru124/premium-plots@d6f5d4548924:.agents/skills/seo-sxo/SKILL.md",
+    "gh:Windmar-Home/skills-hub@1b4d883522af:sales-pipeline-tracker/SKILL.md",
+    "gh:shivamchopra7/claude-skill-directory@4eef67c9d815:skills/data/hydrological-modeller/SKILL.md",
+    "gh:Affan0786isOP/DevForge@1a23ae664db1:.agent/skills/RankForge/SKILL.md",
+    "gh:zeravrix/All-What-You-Need@7dd65d7757f4:catalog/skills/expo-tailwind-setup/SKILL.md",
+    "gh:q2392044156/procurement-agent-harness@1f61963fee9b:skills/procurement/approval-summary/SKILL.md",
+    "gh:tushyan-parsana/cwe-wise-skills@65c32120aaa0:GENERAL/cis-gcp-foundations-2.11_119/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 39,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "aktion-hip/vgz-module",
+        "path": ".claude/skills/openspec-explore/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/aktion-hip/vgz-module/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "carmonalab/ECODA_paper",
+        "path": ".agents/skills/pubmed_database/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/carmonalab/ECODA_paper/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "asdman384/exp-spsh",
+        "path": ".claude/skills/openspec-explore/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/asdman384/exp-spsh/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "MiloszKrajewski/K4os.Orleans.NATS",
+        "path": ".claude/skills/openspec-explore/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:MiloszKrajewski/K4os.Orleans.NATS@e2c2fe343b93:.claude/skills/openspec-explore/SKILL.md",
+      "content_sha256": "e373678f5849044063865dce01d18986cf8bbe876e38bdef84d25bd65c3b5d4a",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "shard_name": "skills_v4_shard_m2_0029",
+  "created_at": "2026-12-18T18:20:07Z",
+  "n_records": 14,
+  "total_token_count": 40466,
+  "truncated_count": 0,
+  "license_unknown_count": 4,
+  "jsonl_file": "skills_v4_shard_m2_0029.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0029.sha256",
+  "sha256": "a2c2ff84cdd81ddcbfc643b4ed4377e14a6c008d8dc2d7ead6d55abd0284d374",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:bytesagain/ai-skills@aba92922e3f0:debugger/SKILL.md",
+    "gh:bobmatnyc/claude-mpm-skills@718070a7d622:toolchains/javascript/frameworks/svelte5-runes-static/SKILL.md",
+    "gh:x402agent/SolanaOS@eee76da8b249:.agents/skills/honcho-integration/SKILL.md",
+    "gh:WenJunDuan/Rlues@aef90f1e5c84:vibeCoding/athena/core/package/skills/augment/SKILL.md",
+    "gh:majiayu000/claude-skill-registry-data@bdf69ad20809:development/using-webctl-oaustegard-claude-skills-2/SKILL.md",
+    "gh:DavidCho1999/archaiflow-skills@5ce7a70e2441:skills/drawing-checklist/SKILL.md",
+    "gh:timmo001/skills@85a889497515:check-skill-updates/SKILL.md",
+    "gh:AxelMrak/ai@a848d1e90abc:skills/workflow-automation/SKILL.md",
+    "gh:motherduckdb/agent-skills@894b2f1542f4:plugins/motherduck-skills-antigravity/skills/motherduck-duckdb-sql/SKILL.md",
+    "gh:dvy1987/agent-loom@54960e6b7398:.agents/skills/venture-exploration/SKILL.md",
+    "gh:bitwikiorg/skills.md@66c3e1d569df:sources/openai/one_on_one_template/SKILL.md",
+    "gh:lithqube/klubhub@0d7c287c5935:.agents/skills/ui-refine-loop/SKILL.md",
+    "gh:BumpyClock/agent-templates@9997b10b9695:skills/engineering/code-review/SKILL.md",
+    "gh:cryptus-neoxys/whipet@4599906d528b:agent/skills/grilling/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 29,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "artubss/SKILLS-CLAUDE-CODE",
+        "path": "skills/skills/railway/railway-docs/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/artubss/SKILLS-CLAUDE-CODE/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "sinhoneyy/master-skills",
+        "path": "plugins/master-skills-integrations/skills/code-reviewer/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/sinhoneyy/master-skills/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": []
+}

@@ -1,0 +1,124 @@
+{
+  "shard_name": "skills_v4_shard_m2_0051",
+  "created_at": "2026-12-18T18:32:27Z",
+  "n_records": 23,
+  "total_token_count": 47658,
+  "truncated_count": 0,
+  "license_unknown_count": 7,
+  "jsonl_file": "skills_v4_shard_m2_0051.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0051.sha256",
+  "sha256": "9e7e07d3cef6bd7a0f52dcbdc948724413235dab8006333ef1897aaecf8ea490",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:ziri22/agency-roster@bc5384b2eb92:skills/business/agent-figma-specialist/SKILL.md",
+    "gh:Keykor/ship-it@a7b2e72b7458:skills/ship/SKILL.md",
+    "gh:luissbroggio/civel-adv-os-marketplace@a12bcbf6202b:civel-adv-os/skills/embargos-de-declaracao/SKILL.md",
+    "gh:TommiL90/td-shell@e81d148167d4:skills/testing/SKILL.md",
+    "gh:worldware-studios/i18n-skills@ca8afff4aa24:templates/skill/SKILL.md",
+    "gh:ashish7802/awesome-api-skills@4aa926e3fde6:ui-ux-skills/01-design-principles/editorial-contrast-pairing/SKILL.md",
+    "gh:ahmedhanye/devtools@a1a5f415038b:.agents/skills/explain/SKILL.md",
+    "gh:catman626/cannbot-skills@6b8a9ee9794d:runtime/runtime_migration/SKILL.md",
+    "gh:zendev-lab/ulota@7ba8ed261efc:.agents/skills/spark-agent-knowledge/SKILL.md",
+    "gh:nexckycort/personal-os@632c7f3f8aa2:skills/application-manager/SKILL.md",
+    "gh:gabrielmoreira/agent-skills-mirror@adce9037cc9b:mirrors/repos/Heyvhuang@copybook-skills/plugins/copybook-zh/skills/copybook/SKILL.md",
+    "gh:zekhoi/claude@446570555a10:registry/skills/release-notes/SKILL.md",
+    "gh:callstackincubator/apex-software-factory@4115986d1b72:.agents/skills/deliver/SKILL.md",
+    "gh:5throck/co-hr@0311981540dc:.hermes/skills/hr-metrics-analysis/SKILL.md",
+    "gh:yashvisal/school-agent@25d888c65428:.claude/skills/agentation/SKILL.md",
+    "gh:ckdan19/LabNotebook-Summarizer@7208f62bdf5e:.claude/skills/digest-index/SKILL.md",
+    "gh:shivamchopra7/claude-skill-directory@4eef67c9d815:skills/workflow/automating-tmux-windows/SKILL.md",
+    "gh:alexanderop/commonplace-wiki@04c84876da4f:.agents/skills/principle-evidence-first/SKILL.md",
+    "gh:Iowa51/ChartSparkOG@7f16f81a371f:.agent/skills/awesome/create-pr/SKILL.md",
+    "gh:NeuralBlitz/ncx@687d1e00fc7c:buggy/ncx/.opencode/skills/finite-stellar-astronomy-design/SKILL.md",
+    "gh:family3253/scixz-medical-research-controller@de96836caa68:bundled-skills/literature-dialogue-builder/SKILL.md",
+    "gh:draco-china/skills@af910866f806:skills/design-taste-frontend/subskills/index/SKILL.md",
+    "gh:gabrielmoreira/agent-skills-mirror@adce9037cc9b:mirrors/repos/sickn33@agentic-awesome-skills/plugins/aasb-aas-devops-cloud/skills/aws-serverless/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 51,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "BugNotFoundX/uv-skill",
+        "path": "SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/BugNotFoundX/uv-skill/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Ronak1167/aura-vega-tv",
+        "path": ".agents/skills/convex-backend/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Ronak1167/aura-vega-tv/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "abpaul/phxstack",
+        "path": "skills/apple-prisma-guide-swiftdata/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/abpaul/phxstack/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "gabry2734/getGabriele",
+        "path": ".opencode/skills/seo-page/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/gabry2734/getGabriele/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "xadjibayev88/inbox-agent",
+        "path": ".claude/skills/video-image/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/xadjibayev88/inbox-agent/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Schalkez/voxagent",
+        "path": ".claude/.claude/skills/web-design-guidelines/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Schalkez/voxagent/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "ndestates/ndestates-website",
+        "path": ".grok/skills/mysql-database-expert/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/ndestates/ndestates-website/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "kk20300113-png/my-claude-skills",
+        "path": "plan-ceo-review/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/kk20300113-png/my-claude-skills/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "tianhao909/AI-Research-SKILLs-cn",
+        "path": "10-optimization/hqq/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:tianhao909/AI-Research-SKILLs-cn@520bdf387426:10-optimization/hqq/SKILL.md",
+      "content_sha256": "4feba64227f6db505044663cd5432bf9c0599c5c8984d94d3b2d1598711a1f80",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

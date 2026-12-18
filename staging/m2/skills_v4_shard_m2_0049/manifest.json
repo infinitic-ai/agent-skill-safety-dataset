@@ -1,0 +1,109 @@
+{
+  "shard_name": "skills_v4_shard_m2_0049",
+  "created_at": "2026-12-18T18:31:27Z",
+  "n_records": 14,
+  "total_token_count": 52450,
+  "truncated_count": 0,
+  "license_unknown_count": 5,
+  "jsonl_file": "skills_v4_shard_m2_0049.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0049.sha256",
+  "sha256": "f4f06a87088c2124b1e241b20b17caadd9ef5bbd17f6214ed702d56a8de13927",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:posit-dev/positron@53c20deddd52:.claude/skills/author-e2e-tests/SKILL.md",
+    "gh:pulumi-labs/pulumi-anthropic@6b21718f79ec:test/skill-replacement/renamed/SKILL.md",
+    "gh:bx2o/rea@0e4b9447c8d7:docs/archive-second-versions/extracted-snapshots/stremiium-agent-os.full-backup/.stremiium/skills/hoangnguyen0403-android-notifications/android-notifications/SKILL.md",
+    "gh:KlausLoeffelmann/PublicDemos@735de13d7d0f:.github/skills/WarpClock-ThemeAuthoring/SKILL.md",
+    "gh:domehahn/skpm@5c88f5ffba1c:.github/skills/cncf-guida-kcsp-reviewer/SKILL.md",
+    "gh:TruMedia-Creative/live-events-dashboard@ba021c0846a5:.github/skills/react18-enzyme-to-rtl/SKILL.md",
+    "gh:javiarmesto/aldc-workshop-starters@33a9cefda508:04-brownfield-starter/.github/skills/bc-setup-wizard-generator/SKILL.md",
+    "gh:thebrownproject/looped@303ba60fe3cf:docs/repos/pi-mono/packages/coding-agent/test/fixtures/skills/unknown-field/SKILL.md",
+    "gh:matlab/matlab-agentic-toolkit@e718df05f59d:skills-catalog/rf-and-mixed-signal/matlab-analyze-pcb-pdn/SKILL.md",
+    "gh:majiayu000/claude-skill-registry@07cd5d8057c8:skills/integration/feishu-perm-flexasaurusrex-openpaw/SKILL.md",
+    "gh:majiayu000/claude-skill-registry@07cd5d8057c8:skills/testing/story-done-hongyuanc-codex-game-studios/SKILL.md",
+    "gh:majiayu000/claude-skill-registry@07cd5d8057c8:skills/development/unknown-dembrandt-dembrandt-skills-27/SKILL.md",
+    "gh:majiayu000/claude-skill-registry@07cd5d8057c8:skills/ai-llm/blockrun-yehia-alhaddad-mobile-app-engineeri/SKILL.md",
+    "gh:Codecademy/gamut@134c1d537c9f:packages/gamut/agent-tools/skills/gamut-accessibility/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 49,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "Metalica155/bbox-work",
+        "path": "bbox-app/.github/skills/fluxui-development/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Metalica155/bbox-work/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "domehahn/SkillForge",
+        "path": ".github/skills/cncf-guida-kcsp-reviewer/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:domehahn/SkillForge@58ba81c8ef35:.github/skills/cncf-guida-kcsp-reviewer/SKILL.md",
+      "content_sha256": "6235ab67827e0acc6968132b7e382f5a22c12e3559925e57266ede414dc32117",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "domehahn/skrun",
+        "path": ".github/skills/cncf-guida-kcsp-reviewer/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:domehahn/skrun@54c3f1094255:.github/skills/cncf-guida-kcsp-reviewer/SKILL.md",
+      "content_sha256": "6235ab67827e0acc6968132b7e382f5a22c12e3559925e57266ede414dc32117",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "domehahn/skgate",
+        "path": ".github/skills/cncf-guida-kcsp-reviewer/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:domehahn/skgate@7d8658851104:.github/skills/cncf-guida-kcsp-reviewer/SKILL.md",
+      "content_sha256": "6235ab67827e0acc6968132b7e382f5a22c12e3559925e57266ede414dc32117",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "domehahn/skcr",
+        "path": ".github/skills/cncf-guida-kcsp-reviewer/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:domehahn/skcr@b63189eaa987:.github/skills/cncf-guida-kcsp-reviewer/SKILL.md",
+      "content_sha256": "6235ab67827e0acc6968132b7e382f5a22c12e3559925e57266ede414dc32117",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "ArryoRuma/gunter",
+        "path": ".github/skills/react18-enzyme-to-rtl/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:ArryoRuma/gunter@dab8454773ad:.github/skills/react18-enzyme-to-rtl/SKILL.md",
+      "content_sha256": "8cb6ab2ff600c4486a80040f0e4bf67b34401baf41d414497acea3872510bbe3",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "ArryoRuma/TKs-Coffee-Ranker",
+        "path": ".github/skills/react18-enzyme-to-rtl/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:ArryoRuma/TKs-Coffee-Ranker@5c25dff52ac1:.github/skills/react18-enzyme-to-rtl/SKILL.md",
+      "content_sha256": "8cb6ab2ff600c4486a80040f0e4bf67b34401baf41d414497acea3872510bbe3",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

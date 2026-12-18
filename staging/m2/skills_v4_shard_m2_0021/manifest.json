@@ -1,0 +1,68 @@
+{
+  "shard_name": "skills_v4_shard_m2_0021",
+  "created_at": "2026-12-18T18:15:03Z",
+  "n_records": 10,
+  "total_token_count": 40674,
+  "truncated_count": 0,
+  "license_unknown_count": 2,
+  "jsonl_file": "skills_v4_shard_m2_0021.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0021.sha256",
+  "sha256": "359e28740ede58c692ce6ed53b9905cadb3582b16fb37edc9a2d3f506a51864a",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:ibragimov-oasis/vibe-coder@bdd9f958d7bb:vc-kit/content/COMBINED/COMBINED/skills/skills-antigravity/source-antigravity-awesome-skills/plugins/antigravity-bundle-data-engineering/skills/airflow-dag-patterns/SKILL.md",
+    "gh:marcoemrich/agentic_coding_lab@f297714d28a3:experiments/runs/2026-10-01_12-11-12_claim-office-rust-example-mapping_exact-ptdd-v1-pi_gpt-6-sol-codex/.pi/skills/test-list/SKILL.md",
+    "gh:cwowhappy/portfolio-management@ce062bff7c07:backend/src/test/resources/test-skills/tushare_data/SKILL.md",
+    "gh:Suriya-Kodehode/Angular@25c97277902c:.github/skills/console-service/SKILL.md",
+    "gh:anbeime/skill@e40c7136ad10:skills/openmontage/.agents/skills/flux-best-practices/SKILL.md",
+    "gh:majiayu000/claude-skill-registry@07cd5d8057c8:skills/development/verification-before-completion-mvschwarz-openrig/SKILL.md",
+    "gh:infinition/LaRuche@0bbf06ca800b:laruche/skills/github-repo-management/SKILL.md",
+    "gh:sethmblack/paks-skills@a97079093e4f:constraint-innovation/SKILL.md",
+    "gh:makifbaysal/tasktrooper@de3837163169:catalog/agents/system-architect/skills/migration-and-contract-review/SKILL.md",
+    "gh:NBnet/btm@5277589c31ea:.agents/skills/x-tidy-code/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 21,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "micsapp/micstec-skills",
+        "path": "claude-code/plugins-plus-skills/plugins/testing/chaos-engineering-toolkit/skills/running-chaos-tests/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/micsapp/micstec-skills/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "cas-bigdatalab/piflow",
+        "path": "workspace/skills/QC3_NumericDataThresholdCheck/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/cas-bigdatalab/piflow/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Asymmetric-al/core",
+        "path": ".cursor/skills/vercel-optimize/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Asymmetric-al/core/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "rust-util-collections/ruc",
+        "path": ".agents/skills/x-tidy-code/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/rust-util-collections/ruc/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": []
+}

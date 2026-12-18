@@ -1,0 +1,65 @@
+{
+  "shard_name": "skills_v4_shard_m2_0038",
+  "created_at": "2026-12-18T18:25:35Z",
+  "n_records": 9,
+  "total_token_count": 67606,
+  "truncated_count": 0,
+  "license_unknown_count": 2,
+  "jsonl_file": "skills_v4_shard_m2_0038.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0038.sha256",
+  "sha256": "597dec47d441415acb1167e4fc9bf6a8013507022ae0a7eb162807d23192b7cd",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:shurutech/goated-skills-pack@a4b005430405:skills/verify-deploy/SKILL.md",
+    "gh:lza6/Armor-piercing-system-prompts@d69096e239f2:06-\u524d\u7aef\u4e0e\u8bbe\u8ba1/ui-styling/SKILL.md",
+    "gh:Snowflake-AI-Research/ArcticSwarm@5f364e2001a7:arcticswarm/skills/vision-guidance/SKILL.md",
+    "gh:netanel-abergel/pa-skills@ca4344f33175:skills/commitment-tracker/SKILL.md",
+    "gh:manu14357/zskills@d342cd81bcf9:skills/composio-skills/linkup-automation/SKILL.md",
+    "gh:YuShenLiu06/PCHSystem@166108f8b999:.claude/skills/beautify-github-readme/SKILL.md",
+    "gh:Realjustawall/Perfect-AI@a2d554c6efcc:skills/ztf-bs-code-preview-landing/SKILL.md",
+    "gh:dotxdaemon/blog@dfafe54b55d7:SKILL.md",
+    "gh:xornivore/skills@5c43ddd7c499:skills/cyclotic/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 38,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "genmedia-labs/skills",
+        "path": "runcomfy-cli/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:genmedia-labs/skills@c163a9fd3ab3:runcomfy-cli/SKILL.md",
+      "content_sha256": "f4c822d0972a78d8840a48cff0583319d156ab7a373a4053a2a0c26c7bb339a3",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "doany-ai/skills",
+        "path": "runcomfy-cli/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:doany-ai/skills@bab3a2415e0f:runcomfy-cli/SKILL.md",
+      "content_sha256": "f4c822d0972a78d8840a48cff0583319d156ab7a373a4053a2a0c26c7bb339a3",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gencraft-labs/skills",
+        "path": "runcomfy-cli/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gencraft-labs/skills@5d625f59c710:runcomfy-cli/SKILL.md",
+      "content_sha256": "f4c822d0972a78d8840a48cff0583319d156ab7a373a4053a2a0c26c7bb339a3",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

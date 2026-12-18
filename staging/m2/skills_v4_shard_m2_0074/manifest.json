@@ -1,0 +1,107 @@
+{
+  "shard_name": "skills_v4_shard_m2_0074",
+  "created_at": "2026-12-18T19:12:18Z",
+  "n_records": 10,
+  "total_token_count": 59036,
+  "truncated_count": 0,
+  "license_unknown_count": 2,
+  "jsonl_file": "skills_v4_shard_m2_0074.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0074.sha256",
+  "sha256": "a793f405a6614eccfa99d60d65fa52e5cd957441b282a8e0e8107b1753272e66",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:dsuth10/Legends-of-Learning-4@7ccfe7d6443f:.cursor/skills/speckit-checklist/SKILL.md",
+    "gh:grantl1274/ECC_@9e266d68b918:.cursor/skills/motion-foundations/SKILL.md",
+    "gh:smilyutin/ui_api_bank@fc64c6f65f9b:.cursor/skills/appium-mobile-bank/SKILL.md",
+    "gh:memclutter/memos@299078a76ff9:.cursor/skills/sys.project.release/SKILL.md",
+    "gh:mminichino/couchbase-traces@0d978d6ea081:.cursor/skills/couchbase-mcp-setup/SKILL.md",
+    "gh:imlria/udmurt-learning-app@ea2afa1b67bb:.cursor/skills/architect/SKILL.md",
+    "gh:Liouinz/whatsapp-bot@e1d9b25277cd:.cursor/skills/tech-stack-evaluator/SKILL.md",
+    "gh:SongshGeo/SongshGeo-as-Scholar@5e957d8233a2:.cursor/skills/sync-pubs-from-zotero/SKILL.md",
+    "gh:eswarkrishna/FinancialPlanner@f5f8f706c1e7:.cursor/skills/sdd-commit-and-review/SKILL.md",
+    "gh:ksopyla/agent-patterns-lab@eecfdf5667ef:.cursor/skills/agent-patterns-advisor/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 74,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "alimtvnetwork/pathhelper",
+        "path": ".cursor/skills/release-management/skill.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/alimtvnetwork/pathhelper/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "raghavamohan/AnalyticMadhyasthDarshan",
+        "path": ".cursor/skills/transcribe-recording/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/raghavamohan/AnalyticMadhyasthDarshan/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "mhnowak/przetwarzanie_tekstu",
+        "path": ".cursor/skills/zajecia-nlp/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/mhnowak/przetwarzanie_tekstu/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Punker-Corporation/Nineveh-Station",
+        "path": ".cursor/skills/ss14-audio-system-core/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Punker-Corporation/Nineveh-Station/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "craftercms/ai-assistant-plugin",
+        "path": ".cursor/skills/crafterq-studio-plugin/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/craftercms/ai-assistant-plugin/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "stom66/dcl-bowling",
+        "path": ".cursor/skills/advanced-rendering/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:stom66/dcl-bowling@ea50aea947d4:.cursor/skills/advanced-rendering/SKILL.md",
+      "content_sha256": "492c6653ba4ba44b323c3a0022d181ec48446a504c8416083632c82031bf68a8",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "stom66/dcl-pickup-pop",
+        "path": ".cursor/skills/advanced-rendering/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:stom66/dcl-pickup-pop@37e3851a44c4:.cursor/skills/advanced-rendering/SKILL.md",
+      "content_sha256": "492c6653ba4ba44b323c3a0022d181ec48446a504c8416083632c82031bf68a8",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "LewisBz/PyMes-Portuaria-Backend",
+        "path": ".cursor/skills/speckit-constitution/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:LewisBz/PyMes-Portuaria-Backend@c5e79ba15c58:.cursor/skills/speckit-constitution/SKILL.md",
+      "content_sha256": "c4697b38908964a5a7714ee7b8089e4f830d749905594821a89cb7665beb3929",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

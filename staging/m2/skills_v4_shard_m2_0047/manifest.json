@@ -1,0 +1,165 @@
+{
+  "shard_name": "skills_v4_shard_m2_0047",
+  "created_at": "2026-12-18T18:30:03Z",
+  "n_records": 18,
+  "total_token_count": 42262,
+  "truncated_count": 0,
+  "license_unknown_count": 12,
+  "jsonl_file": "skills_v4_shard_m2_0047.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0047.sha256",
+  "sha256": "eef45204a911888f6217ae165db0bdc4a04fd752d022390ecf60f742c5b26316",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:2016judea/brick-mortar-skills@103e138d7b0c:skills/mac-launchd/SKILL.md",
+    "gh:riaf/relqis@6fe4ca00d352:.codex/skills/feature-planner/SKILL.md",
+    "gh:dgesteves/sigil@defb9529af00:site/fixtures/catalog/skills/demo/oauth-pkce/SKILL.md",
+    "gh:manav859/Bhawana-foundation@27fbcc45c7ce:skills/bhawna-design-sync/SKILL.md",
+    "gh:skbsasikumar-rgb/n8n-rayn-workflows@df4e8896d82d:.codex/skills/gsd-add-todo/SKILL.md",
+    "gh:Automatiza-Sistemas/universidade-automatiza-legado@a6a48fd4d7dc:.claude/skills/csharp-xunit/SKILL.md",
+    "gh:elliewlh2094/codex-robotics-skills@bcf6b41f8dd2:.agents/skills/docker-ros2-development/SKILL.md",
+    "gh:yarou1025/personal-lifeos@d51f423ff4f8:profile/skills/life-assistant/SKILL.md",
+    "gh:kisibongtoi772/advance_rag_research@612f193643c8:.agents/skills/pubmed_database/SKILL.md",
+    "gh:NeuralBlitz/ncx@687d1e00fc7c:ncx/.opencode/skills/fluid-mechanics-optimization-advanced/SKILL.md",
+    "gh:kartikkamboj380-star/Agent-skills-5100-skills-@e7dbfa59717c:skills/coding/parallel-debugging/SKILL.md",
+    "gh:JamesMitofsky/tag-archive@cb4c4f956d8a:.claude/skills/event-source-text/SKILL.md",
+    "gh:MaarkssDN/Birthub-360@6bac264e994d:.agents/skills/wcag-color-contrast/SKILL.md",
+    "gh:openmove/engineering-design-playbook@86ac3b373aa4:.claude/skills/design-docs-template/rfc-hygiene/SKILL.md",
+    "gh:snoodleboot-io/prompticorn@37c86449a433:prompticorn/skills/compliance-assessment/minimal/SKILL.md",
+    "gh:hamzatayyab431-hub/hamzatayyabwebsite@afd47de99608:agentskills/skills/debugging-strategies/SKILL.md",
+    "gh:restierecon/tbv@8212abf969c7:features/engineering-library/skills/git-workflow-and-versioning/SKILL.md",
+    "gh:aAtila/skills@3fc748b6c3f7:engineering/apply-review/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 47,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "Maros112358/scepticagent",
+        "path": ".claude/skills/scepticagent-prompts/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Maros112358/scepticagent/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "aldirafa/Kindroid.Library",
+        "path": ".claude/skills/beautify-github-readme/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/aldirafa/Kindroid.Library/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "ethanfritzt/.dotfiles",
+        "path": "pi/.pi/agent/skills/schedule/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/ethanfritzt/.dotfiles/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Mrityunjoy240/ASPIRE",
+        "path": ".opencode/skills/android-dev/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Mrityunjoy240/ASPIRE/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "omarisamazing/renderandrank.com",
+        "path": ".kilocode/skills/firecrawl-seo-audit/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/omarisamazing/renderandrank.com/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "dfpexpo-collab/ui",
+        "path": ".claude/skills/od-frame-glitch-title/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/dfpexpo-collab/ui/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "GeorgeQLe/agentic-skills",
+        "path": "packs/business-research/codex/competitive-analysis/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/GeorgeQLe/agentic-skills/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "tuorjp/aula03-prog-web",
+        "path": ".agent/skills/seo-cannibalization-detector/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/tuorjp/aula03-prog-web/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "tuorjp/users-flutter-speckit",
+        "path": ".agent/skills/seo-cannibalization-detector/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/tuorjp/users-flutter-speckit/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "tuorjp/app_aula_02",
+        "path": ".agent/skills/seo-cannibalization-detector/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/tuorjp/app_aula_02/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "DrHush47/SplitAndMerge",
+        "path": ".agents/skills/pubmed_database/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:DrHush47/SplitAndMerge@ef629162dbb7:.agents/skills/pubmed_database/SKILL.md",
+      "content_sha256": "f1f4a89fb2b7be808db1352405a09858f049d5b5c2c12aec44cffcdac844d4e8",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "saurabhchandanshive05/Aurax-frontend-app",
+        "path": ".claude/skills/beautify-github-readme/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:saurabhchandanshive05/Aurax-frontend-app@454ce5b269e9:.claude/skills/beautify-github-readme/SKILL.md",
+      "content_sha256": "f3854a1ff509d26f44e5e6a7547a3670e1d2733987d6b300ddcc68c1a17aa14b",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "wlscksdjs-bit/skills",
+        "path": "skills/composio-skills/linkup-automation/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:wlscksdjs-bit/skills@e56b95bd2c7f:skills/composio-skills/linkup-automation/SKILL.md",
+      "content_sha256": "162b01270e8fd6925db182e5b85512af25d3a40b4fd7e6e5aa3c6e4f9306240f",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "httpSnooow/flutter-extensible-calculator",
+        "path": ".agent/skills/seo-cannibalization-detector/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:httpSnooow/flutter-extensible-calculator@8b15a480623c:.agent/skills/seo-cannibalization-detector/SKILL.md",
+      "content_sha256": "095919e8a13d284e869fb926b85561867fe3a0b33c8e939d8d4021b6adcd17d2",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

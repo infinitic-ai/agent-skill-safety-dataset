@@ -1,0 +1,173 @@
+{
+  "shard_name": "skills_v4_shard_m2_0064",
+  "created_at": "2026-12-18T18:38:08Z",
+  "n_records": 17,
+  "total_token_count": 68474,
+  "truncated_count": 1,
+  "license_unknown_count": 7,
+  "jsonl_file": "skills_v4_shard_m2_0064.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0064.sha256",
+  "sha256": "19558149b49f57d3cb6ea5dffb474eb32e7ae2314b8f2c915b6a5620fba53112",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:alfreddagenais/alfred-agent-devkit@6916e1999c66:.cursor/skills/bump-version/SKILL.md",
+    "gh:abracadaniel92/lenovo-homelab@b77366b0330d:.cursor/skills/prepare-pull-request/SKILL.md",
+    "gh:grantl1274/ECC_@9e266d68b918:.cursor/skills/kotlin-testing/SKILL.md",
+    "gh:drgaciw/rlm-base-dev-fork@1a20fd98d13f:.cursor/skills/doc-consistency/SKILL.md",
+    "gh:Jahataa/jaha-eye@3a405d686451:.cursor/skills/nextjs-turbopack/SKILL.md",
+    "gh:bharathvbcr/gusset@4bf426aeaa18:.cursor/skills/waylode-insights/SKILL.md",
+    "gh:Julian0444/omnicursor@3920a8203644:.cursor/skills/onex-using-git-worktrees/SKILL.md",
+    "gh:guglxni/cognaium-project@2b11db66d68b:.cursor/skills/aidlc-outcomes-pack/SKILL.md",
+    "gh:angelomarques/potencia-architecture@8252efcce6a6:.cursor/skills/qa-bypass/SKILL.md",
+    "gh:cslsolucoes/SkillsORM@436c8c325e0f:.cursor/skills/developer-delphi-to-fpc-language-rtti_V1.1.0/SKILL.md",
+    "gh:soli92/soli-projects@c7f59cbc5762:.cursor/skills/help-router-protocol/SKILL.md",
+    "gh:twilwa/THE-REVENGER@3a2c3d2f4768:.cursor/skills/openspec-apply-change/SKILL.md",
+    "gh:AdityaArote/TABLZ@655801766405:.cursor/skills/gsd-manager/SKILL.md",
+    "gh:gabrieltan0506-prog/mvstudiopro@5d57d09bb13a:.cursor/skills/manhua-viral-hits/SKILL.md",
+    "gh:markheydon/letoryn-m365@65f08d8e0b35:.cursor/skills/speckit-git-initialize/SKILL.md",
+    "gh:Spawn2018/OmniRoute@064a32c33f39:.cursor/skills/refaktor-pass/SKILL.md",
+    "gh:pavelvdo/universal-xml-exchange2@0d4a47f77a20:.cursor/skills/1c-extensions/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 64,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "IgorGanapolsky/Random-Timer",
+        "path": ".cursor/skills/ai-operating-model-lite/SKILL.md",
+        "ref": "main"
+      },
+      "error": "root missing",
+      "details": [
+        "HTTP 404 for https://api.github.com/repos/IgorGanapolsky/Random-Timer/contents/.cursor/skills/ai-operating-model-lite/SKILL.md?ref=4acc09d42d12f9de4fbc200cca955b8fe3e75a7f: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+      ]
+    },
+    {
+      "seed": {
+        "repo": "fareedst/hoverboard",
+        "path": ".cursor/skills/plan-close-out/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/fareedst/hoverboard/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "zhyg/ai-data-eng-guide",
+        "path": ".cursor/skills/gen-topic/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/zhyg/ai-data-eng-guide/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "mitraxsou/office-presence",
+        "path": ".cursor/skills/no-em-dash/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/mitraxsou/office-presence/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "42team-ru/teampilot",
+        "path": ".cursor/skills/trellis-spec-bootstarp/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/42team-ru/teampilot/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "harpreetkwatra/Envision-AI-SDLC-Boilerplate",
+        "path": ".cursor/skills/build-mockup/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/harpreetkwatra/Envision-AI-SDLC-Boilerplate/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "naubergois/naubervsyas",
+        "path": ".cursor/skills/brand-profile/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/naubergois/naubervsyas/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "manusco/x-scraper",
+        "path": ".cursor/skills/seo/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:manusco/x-scraper@ebdefeda2989:.cursor/skills/seo/SKILL.md",
+      "content_sha256": "6b785acec2b4e456e6b6bad21a19b241c66b3a61c9b31edad58c2aa7addf87a7",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "manusco/x-scraper",
+        "path": ".cursor/skills/init/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:manusco/x-scraper@ebdefeda2989:.cursor/skills/init/SKILL.md",
+      "content_sha256": "db790b4cb72c3d37cd55bd81cfc33cb177f7df4f398dfce80697e0a61ab247d0",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "manusco/x-scraper",
+        "path": ".cursor/skills/ship/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:manusco/x-scraper@ebdefeda2989:.cursor/skills/ship/SKILL.md",
+      "content_sha256": "e427b16608b397b300a3a836cefebd674ad7f166086e3c8779d14f74fafa85b0",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "manusco/x-scraper",
+        "path": ".cursor/skills/goal/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:manusco/x-scraper@ebdefeda2989:.cursor/skills/goal/SKILL.md",
+      "content_sha256": "ac4079ac44d6f9cf9e20aebc181d6e6ef5050c8a91ee01deca53ab93ddfcdd80",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "manusco/x-scraper",
+        "path": ".cursor/skills/audit/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:manusco/x-scraper@ebdefeda2989:.cursor/skills/audit/SKILL.md",
+      "content_sha256": "6e3ada7db08b61e5acb4a034bdb3c9f930a8465d5ce21691a649e1bc57814b8d",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "manusco/x-scraper",
+        "path": ".cursor/skills/debug/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:manusco/x-scraper@ebdefeda2989:.cursor/skills/debug/SKILL.md",
+      "content_sha256": "1c7e4c197776ab163d4c1133c1e9d2e51d9f63841a8dc6a505b295984f6c1cfb",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "manusco/x-scraper",
+        "path": ".cursor/skills/studio/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:manusco/x-scraper@ebdefeda2989:.cursor/skills/studio/SKILL.md",
+      "content_sha256": "57bd69a78bc4b3f28ec39f8d6173f4bafd6f166d9ff2b77293bac955316ea6bb",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

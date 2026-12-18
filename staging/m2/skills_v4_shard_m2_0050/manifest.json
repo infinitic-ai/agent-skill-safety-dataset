@@ -1,0 +1,43 @@
+{
+  "shard_name": "skills_v4_shard_m2_0050",
+  "created_at": "2026-12-18T18:31:40Z",
+  "n_records": 7,
+  "total_token_count": 62809,
+  "truncated_count": 1,
+  "license_unknown_count": 1,
+  "jsonl_file": "skills_v4_shard_m2_0050.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0050.sha256",
+  "sha256": "7daa9de14724d7001e0af98e4d5e926f56999776388cb3f94cf8eee1847ae631",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:ThomasMoreAI/legal-skills-open@2896ce4c0ca1:de/regulatory/skills/bmwsb-stadtentwicklung-und-foerderprogramme/SKILL.md",
+    "gh:majiayu000/claude-skill-registry-data@bdf69ad20809:marketing/seo-ecommerce-edheltzel-do-skills/SKILL.md",
+    "gh:MaximeRivest/sciencemadereadable@9c67579864c9:app/web/agents/science-search/SKILL.md",
+    "gh:Shan2L/torchtrace-skill@ffd3f25fbaf9:SKILL.md",
+    "gh:webdados/wp-template-rebase@4242bc596fb0:SKILL.md",
+    "gh:Intense-Visions/harness-engineering@d45a1d565c72:agents/skills/claude-code/harness-audit-harness-strength/SKILL.md",
+    "gh:ofoxai/skills@8285cfa4be06:skills/shorts-reels/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 50,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "qcmuu/AI-Research-Skills",
+        "path": "10-optimization/hqq/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:qcmuu/AI-Research-Skills@7678a703ba53:10-optimization/hqq/SKILL.md",
+      "content_sha256": "4feba64227f6db505044663cd5432bf9c0599c5c8984d94d3b2d1598711a1f80",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

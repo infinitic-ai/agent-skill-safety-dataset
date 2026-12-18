@@ -1,0 +1,140 @@
+{
+  "shard_name": "skills_v4_shard_m2_0034",
+  "created_at": "2026-12-18T18:23:54Z",
+  "n_records": 19,
+  "total_token_count": 86251,
+  "truncated_count": 1,
+  "license_unknown_count": 8,
+  "jsonl_file": "skills_v4_shard_m2_0034.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0034.sha256",
+  "sha256": "500e91744c3684b22f063ddc07f24ac9fb8a956d937416a30425193735d5119d",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:hoko-team/hk-cockpit@ae5d6c9090bb:skills/hk-livrable/SKILL.md",
+    "gh:shivamchopra7/claude-skill-directory@4eef67c9d815:skills/domains/bio-annotation/SKILL.md",
+    "gh:Babitdor/SysMLv2-CodeGeneration_AgenticWorkflow@7d8fab83067b:agents/skills/use-case-diagram/SKILL.md",
+    "gh:Rekt-Cat/CatKit@6b19c7279d87:plugins/catkit/skills/settings/SKILL.md",
+    "gh:hfadhlullah/Tanya@9a86d3028fd4:.claude/skills/apply/SKILL.md",
+    "gh:devclone20/icloneos@ddf54cd87efd:iclone/skills/fable-orchestrator/SKILL.md",
+    "gh:salimipuria-blip/IMSPSK@befe8d903d56:psk/data/skills/geo-tourism-content-iran/SKILL.md",
+    "gh:JantonioFC/skillsbank@ca2a323c65f3:plugins/antigravity-awesome-skills-claude/skills/photopea-embedded-editor/SKILL.md",
+    "gh:sebastianmkk/ARTIFEX@a20c11ee92cc:skills/cyberstrike/references/CIS_benchmarks/Cloud_Providers/AWS/cis-aws-database-services-benchmark-v2/cis-aws-database-3.8/SKILL.md",
+    "gh:NeuralBlitz/ncx@687d1e00fc7c:buggy/ncx/.opencode/skills/multivariate-cosmology-debugging/SKILL.md",
+    "gh:Sandeeprdy1729/skill_galaxy@991d5af7a87f:skills/product/product-specialized-skill-92/SKILL.md",
+    "gh:VeVarunSharma/sodapop@78f0c5892a11:internal/skills/builtin/sodapop-verification/SKILL.md",
+    "gh:KAYANSTOR/kayan-skill@1069f89af551:upstream-addons/claude-seo/skills/seo-content/SKILL.md",
+    "gh:Souvik-223/agent-skills-agentic-tools@4b9435510e49:.agents/skills/generated/onboarding/SKILL.md",
+    "gh:guccid0nut/PKV@90bfb9b93bbd:.agents/skills/observability-and-instrumentation/SKILL.md",
+    "gh:preetbansal99/my-workflow@3653fb5e92ab:web/.agents/skills/lenis-smooth-scroll/SKILL.md",
+    "gh:silenceminds/TeamOfOne@9e91813bb8ab:12-social-community-monitoring/producthunt-comments-analyst/SKILL.md",
+    "gh:gabrielmoreira/agent-skills-mirror@adce9037cc9b:mirrors/repos/sickn33@antigravity-awesome-skills/plugins/agentic-awesome-skills/skills/aomi-transact/SKILL.md",
+    "gh:inehemiasm/AiAssistant@99ea75b681fd:skills/display-glasses-with-jetpack-compose-glimmer/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 34,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "danstrem2/antigravity-master-pack",
+        "path": "skills/workflow-automation/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/danstrem2/antigravity-master-pack/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "TimeLine-DELO/TimeLine",
+        "path": "Documentation/Skill/Progressive-Enhancement/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/TimeLine-DELO/TimeLine/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "ecoDriverltd/FoundryAgentsExperiment",
+        "path": ".agents/skills/create-blazor-project/skill.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/ecoDriverltd/FoundryAgentsExperiment/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "Trompetilla/Skills",
+        "path": "skills/cyberengage/rememberall/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Trompetilla/Skills@a4277979986e:skills/cyberengage/rememberall/SKILL.md",
+      "content_sha256": "fdb548ee1726bdbb877b0ab4f9cb8679d34aa4019f32e518714f8e5037000792",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "MrCull/terminal-soundscape",
+        "path": "agent/skills/grilling/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:MrCull/terminal-soundscape@863993a6da98:agent/skills/grilling/SKILL.md",
+      "content_sha256": "cc0ca8c71f908cb9a4e6b6b9e31328943d778aaaf5ee4f9fca1a886763bb6864",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Dhruvkoshta/calorie-tracker",
+        "path": "agent/skills/grilling/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Dhruvkoshta/calorie-tracker@e52229b6c5f6:agent/skills/grilling/SKILL.md",
+      "content_sha256": "cc0ca8c71f908cb9a4e6b6b9e31328943d778aaaf5ee4f9fca1a886763bb6864",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "thanhtrc3/LapTrinhManMayTinhRemoteSchoolLibraryManagement",
+        "path": "agent/skills/grilling/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:thanhtrc3/LapTrinhManMayTinhRemoteSchoolLibraryManagement@5b69e1024e91:agent/skills/grilling/SKILL.md",
+      "content_sha256": "cc0ca8c71f908cb9a4e6b6b9e31328943d778aaaf5ee4f9fca1a886763bb6864",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "zzsoszz/ai-software-factory",
+        "path": ".agents/skills/ui-refine-loop/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:zzsoszz/ai-software-factory@e4e7cc4e4ca4:.agents/skills/ui-refine-loop/SKILL.md",
+      "content_sha256": "98e75073c6fac588664559578cee1f5d6deb3efecd89cb165efab395b27e9bee",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "rkumar261/studio-cast",
+        "path": ".claude/skills/gstack/office-hours/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:rkumar261/studio-cast@828a1225363e:.claude/skills/gstack/office-hours/SKILL.md",
+      "content_sha256": "32335705fa29498dceddcb736bea12bf11fc29fb5d0a8d157e010b48c8c79bbc",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "poriyafj-cod/MegaSkillClaude",
+        "path": "psk/data/skills/geo-tourism-content-iran/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:poriyafj-cod/MegaSkillClaude@57bb22007a91:psk/data/skills/geo-tourism-content-iran/SKILL.md",
+      "content_sha256": "7badad2650e3a69608dd99a904bfd53210759c8166315180c181f122521c154b",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

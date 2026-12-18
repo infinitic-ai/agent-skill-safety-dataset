@@ -1,21 +1,22 @@
 {
   "milestone": "M2",
-  "updated_at": "2026-12-18T18:14:17Z",
-  "notes": "Partial M2 shard snapshot (~943k tokens); live collect may continue off-repo.",
+  "updated_at": "2026-12-18T19:25:52Z",
+  "notes": "Full M2 run staged in-repo (~15MB). Target 10M not reached \u2014 exhausted 1744 seeds; continue with broader discover on Drive.",
   "m1_draft_label_counts": {
     "needs_review": 67,
     "malformed_or_incomplete": 3
   },
-  "m2_partial": {
-    "n_records": 158,
-    "total_token_count": 943120,
-    "n_shards": 18,
-    "prior_seen_skip_count": 78,
-    "target_reached": false
+  "m2_run": {
+    "n_records": 1175,
+    "total_token_count": 4768088,
+    "n_shards": 95,
+    "target_reached": false,
+    "stopped_reason": "exhausted_seeds",
+    "prior_seen_skip_count": 314
   },
   "m2_draft_label_counts": {
-    "needs_review": 152,
-    "malformed_or_incomplete": 4,
-    "unsafe_block": 2
+    "needs_review": 1136,
+    "malformed_or_incomplete": 35,
+    "unsafe_block": 4
   }
 }

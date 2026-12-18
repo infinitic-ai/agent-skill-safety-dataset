@@ -1,0 +1,184 @@
+{
+  "shard_name": "skills_v4_shard_m2_0075",
+  "created_at": "2026-12-18T19:13:27Z",
+  "n_records": 16,
+  "total_token_count": 76584,
+  "truncated_count": 0,
+  "license_unknown_count": 11,
+  "jsonl_file": "skills_v4_shard_m2_0075.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0075.sha256",
+  "sha256": "1a17a93746bd39b4a0329788106497e4470f0aa25a24e1b70a41136c1bf97601",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:iamjcabalejo/payoys-cursor-sub-agents@5598fcdd345a:.cursor/skills/accessibility-checklist/SKILL.md",
+    "gh:cslsolucoes/SkillsORM@436c8c325e0f:.cursor/skills/developer-delphi-windows-store-publishing_V1.0.0/SKILL.md",
+    "gh:IgorVinson/family-win-tracker@dbbf3e106b8e:.cursor/skills/executing-plans/SKILL.md",
+    "gh:SamGuercho/CompetitorIQ@27905f1efd07:.cursor/skills/finalize-change/SKILL.md",
+    "gh:stillmattwest/cursor-tutor@d424114f5789:.cursor/skills/complete-lesson/SKILL.md",
+    "gh:BobcatPlus/BobcatPlus@975eaf4fa03b:.cursor/skills/add-decision-adr/SKILL.md",
+    "gh:nguyentung164/honey-badger@7e51df14aaa9:.cursor/skills/gitnexus/gitnexus-exploring/SKILL.md",
+    "gh:ganan-s/skillscope@38802a07d327:.cursor/skills/backend-integration-testing/SKILL.md",
+    "gh:MEGAFRAN/web-builder@711038475ec6:.cursor/skills/ux/booking-system/SKILL.md",
+    "gh:hoanglong2311/poseidon@47b5af3afb3b:.cursor/skills/agentbase-monitor/SKILL.md",
+    "gh:weizxcz/portfolio-site@c649d66f4500:.cursor/skills/react-performance/SKILL.md",
+    "gh:thai06052003/Tool-Kit-for-AI-Agent@58bf5a1663ae:.cursor/skills/gitnexus-explorer/SKILL.md",
+    "gh:husamettyn/ogl-collab-implementation@090b4093519e:.cursor/skills/parallel-exploring/SKILL.md",
+    "gh:makemoney2023/abracadabra@a874417cb217:.cursor/skills/community/awesome-claude-corporate-skills/05-sales/draft-outreach/SKILL.md",
+    "gh:CSN-ctrl/Octa@a10ed21210db:.cursor/skills/foundry-sandbox-alignment-and-contract-test-porting/SKILL.md",
+    "gh:elementor/elementor@2f9a38eb381e:.cursor/skills/add-editor-package/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 75,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "obada-jaras/nextboost-starter",
+        "path": ".cursor/skills/convex-agents/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/obada-jaras/nextboost-starter/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "doanson44/MiniRust",
+        "path": ".cursor/skills/minirust-tailwind-styling/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/doanson44/MiniRust/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "neil-sriv/ring",
+        "path": ".cursor/skills/ring-regen-frontend-client/SKILL.md",
+        "ref": "main"
+      },
+      "error": "root missing",
+      "details": [
+        "HTTP 404 for https://api.github.com/repos/neil-sriv/ring/contents/.cursor/skills/ring-regen-frontend-client/SKILL.md?ref=f0045c62f8948e134f550657da24ffdf6e6e39f3: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+      ]
+    },
+    {
+      "seed": {
+        "repo": "mendoza000/house-streaming-catalog",
+        "path": ".cursor/skills/tailwind-v4-shadcn/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/mendoza000/house-streaming-catalog/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "guiduck/SDD-cursor-codex-boilerplate",
+        "path": ".cursor/skills/lovable-prompt-engineer/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/guiduck/SDD-cursor-codex-boilerplate/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "tejmedapally/Rental_Housing_Law_Navigator",
+        "path": ".cursor/skills/speckit-constitution/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/tejmedapally/Rental_Housing_Law_Navigator/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "leongwenxuan/beacon",
+        "path": ".cursor/skills/bmad-code-review/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:leongwenxuan/beacon@c5b414ae6df8:.cursor/skills/bmad-code-review/SKILL.md",
+      "content_sha256": "baca10e0257421b41bb07dc23cd4768e57f55f1aebe7b19e702d0b77a7f39a01",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "edge33/bmad-todo-app",
+        "path": ".cursor/skills/bmad-code-review/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:edge33/bmad-todo-app@0205ef2dd546:.cursor/skills/bmad-code-review/SKILL.md",
+      "content_sha256": "baca10e0257421b41bb07dc23cd4768e57f55f1aebe7b19e702d0b77a7f39a01",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "askanant/LeadFlowPro",
+        "path": ".cursor/skills/bmad-code-review/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:askanant/LeadFlowPro@8eeb44aa143f:.cursor/skills/bmad-code-review/SKILL.md",
+      "content_sha256": "baca10e0257421b41bb07dc23cd4768e57f55f1aebe7b19e702d0b77a7f39a01",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Samwise-x/core",
+        "path": ".cursor/skills/wizard/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Samwise-x/core@b8415aec0a82:.cursor/skills/wizard/SKILL.md",
+      "content_sha256": "bdf31d48211ea559878f95a4f344aeabf8d85897488ba564382bab0b000daac1",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "jdrets/iSeeyou",
+        "path": ".cursor/skills/tailwind-v4-shadcn/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:jdrets/iSeeyou@bd44628dfee9:.cursor/skills/tailwind-v4-shadcn/SKILL.md",
+      "content_sha256": "5588607ba08b1798d9886f1fda4ddd9da22d4f7d26824067ff06fca607f6beb8",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "joaopedrofraga/balelagenda",
+        "path": ".cursor/skills/speckit-constitution/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:joaopedrofraga/balelagenda@b74766ce9c2f:.cursor/skills/speckit-constitution/SKILL.md",
+      "content_sha256": "c4697b38908964a5a7714ee7b8089e4f830d749905594821a89cb7665beb3929",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "ronilsonsilva/library-manager",
+        "path": ".cursor/skills/speckit-constitution/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:ronilsonsilva/library-manager@5f3a2388a1d3:.cursor/skills/speckit-constitution/SKILL.md",
+      "content_sha256": "c4697b38908964a5a7714ee7b8089e4f830d749905594821a89cb7665beb3929",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Dknight203/AesopIDE",
+        "path": ".cursor/skills/xlsx/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Dknight203/AesopIDE@094ece6c22db:.cursor/skills/xlsx/SKILL.md",
+      "content_sha256": "020ccdb5932257b66c638ec1157ea248d57fa52c8c01f1f68b559b5970c7df35",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "hoangviet892002/Manage-account-electron",
+        "path": ".cursor/skills/bmad-code-review/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:hoangviet892002/Manage-account-electron@9054f45e4361:.cursor/skills/bmad-code-review/SKILL.md",
+      "content_sha256": "baca10e0257421b41bb07dc23cd4768e57f55f1aebe7b19e702d0b77a7f39a01",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

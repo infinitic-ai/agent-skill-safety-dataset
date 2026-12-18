@@ -1,0 +1,91 @@
+{
+  "shard_name": "skills_v4_shard_m2_0062",
+  "created_at": "2026-12-18T18:37:03Z",
+  "n_records": 13,
+  "total_token_count": 80802,
+  "truncated_count": 1,
+  "license_unknown_count": 4,
+  "jsonl_file": "skills_v4_shard_m2_0062.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0062.sha256",
+  "sha256": "b57fa0d2d8831b365cccb9a2c67f9de4bc71ee5291649168df3350f8891d92e8",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:mission-kit/agent-kit@21c0638d65b5:.cursor/skills/community/n8n-workflows/SKILL.md",
+    "gh:eliranwong/biblemate-agentic-workspace@dbf06d7c9af8:.cursor/skills/image/SKILL.md",
+    "gh:RafalW3bCraft/DealPilotAI@7dad9ef3fa20:.cursor/skills/perl-security/SKILL.md",
+    "gh:ekaone/mask-card@723daf43e0ee:.cursor/skills/mask-card/SKILL.md",
+    "gh:quanwangniuniu/zmarkio@d0948f74ffae:.cursor/skills/add-frontend-page/SKILL.md",
+    "gh:VilelaAI/KairOS-Forge@6e9501c80d4b:.cursor/skills/investigar/SKILL.md",
+    "gh:haustle/notion-orm@260c2b880e63:.cursor/skills/orm-build-sync/SKILL.md",
+    "gh:masterpol/ai-workflow@e2fec4b073de:.cursor/skills/bundle-sync/SKILL.md",
+    "gh:imjasonh/playground@501809444fb5:.cursor/skills/poteto-mode/SKILL.md",
+    "gh:kws-projects/react-boilerplate@0acf90cccee4:.cursor/skills/customize-starter/SKILL.md",
+    "gh:Sirius-Back/Giga_Mario@78129afa73be:.cursor/skills/bracken-parse/SKILL.md",
+    "gh:HunterMcGrew/PRISM@4fded26b36af:.cursor/skills/tdd/SKILL.md",
+    "gh:rbtkhn/grace-mar@78a5234e1820:.cursor/skills/coffee/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 62,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "IgorGanapolsky/Random-Timer",
+        "path": ".cursor/skills/gsd-plan-phase/SKILL.md",
+        "ref": "main"
+      },
+      "error": "root missing",
+      "details": [
+        "HTTP 404 for https://api.github.com/repos/IgorGanapolsky/Random-Timer/contents/.cursor/skills/gsd-plan-phase/SKILL.md?ref=4acc09d42d12f9de4fbc200cca955b8fe3e75a7f: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+      ]
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "aladicf/better-react-web-ui",
+        "path": ".cursor/skills/forms/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:aladicf/better-react-web-ui@6d339b066293:.cursor/skills/forms/SKILL.md",
+      "content_sha256": "c127a883dd0935bae05b263da0e29232b78f72dc89f5ff5a66e03b56ca73390d",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "aladicf/better-react-web-ui",
+        "path": ".cursor/skills/audit/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:aladicf/better-react-web-ui@6d339b066293:.cursor/skills/audit/SKILL.md",
+      "content_sha256": "7f001838e854ccc892430c38ff7ed89c50c603f361f2a729475b606842999679",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "aladicf/better-react-web-ui",
+        "path": ".cursor/skills/search/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:aladicf/better-react-web-ui@6d339b066293:.cursor/skills/search/SKILL.md",
+      "content_sha256": "9386fde8ef0a06c5822555b6a5bd103e3ab55d3440f8cef0479780f2e0e77378",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "ma1orek/replay",
+        "path": ".cursor/skills/tiptap/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:ma1orek/replay@32ef5b0307e2:.cursor/skills/tiptap/SKILL.md",
+      "content_sha256": "2b4cf822e3067af2a21d142edd31a3fed6bac667136f0f7895733b3dbdcf1a34",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

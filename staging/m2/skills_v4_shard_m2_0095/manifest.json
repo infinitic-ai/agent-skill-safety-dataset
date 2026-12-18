@@ -1,0 +1,62 @@
+{
+  "shard_name": "skills_v4_shard_m2_0095",
+  "created_at": "2026-12-18T19:25:52Z",
+  "n_records": 6,
+  "total_token_count": 11039,
+  "truncated_count": 0,
+  "license_unknown_count": 6,
+  "jsonl_file": "skills_v4_shard_m2_0095.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0095.sha256",
+  "sha256": "6734618253f52e51605fde5bb490aa7fbe0dd58ddd32d5f84587d7f895ed01f9",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:Jeevan-adiga/feature-toggle@677144640085:.cursor/skills/aidlc-environment-provisioning/SKILL.md",
+    "gh:WarriorTrading/warriortrading.edx.plugin.mfe.learner.dashboard@6bffe13f1c85:.cursor/skills/edx-learner-dashboard-fpf-plugin/SKILL.md",
+    "gh:YoussefChouj/Model_Reference_adaptive-controller_UAV_linux@f713fcb8c452:.cursor/skills/implement-spec/SKILL.md",
+    "gh:vinhphucit/FDE-Frontend@8dc78c87e550:.cursor/skills/development-behavior/SKILL.md",
+    "gh:makemoney2023/abracadabra@a874417cb217:.cursor/skills/abracadabra/seo-geo-aeo/search-console-in-hq/SKILL.md",
+    "gh:BinCry/Agentic-AI@86cbb447b133:.cursor/skills/test/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 95,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "Thangtun3r/Bai-A-Thien",
+        "path": ".cursor/skills/screenshot-camera/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Thangtun3r/Bai-A-Thien@f37ceeaf048a:.cursor/skills/screenshot-camera/SKILL.md",
+      "content_sha256": "933cb965ef758b71e05da3ff3f8cc3b20e843836fa2a0af806411e4ea273608a",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "TheFool-yiqi/student_ddl",
+        "path": ".cursor/skills/speckit-implement/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:TheFool-yiqi/student_ddl@22ccdafb1b4f:.cursor/skills/speckit-implement/SKILL.md",
+      "content_sha256": "5e29f604896c21d068db377c279ce5e643d818555c8c4ed1b25ad176187ae547",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "thaisonho/nunti-backend",
+        "path": ".cursor/skills/gsd-list-phase-assumptions/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:thaisonho/nunti-backend@70d998ce62ff:.cursor/skills/gsd-list-phase-assumptions/SKILL.md",
+      "content_sha256": "77115ae3cb1d12a4e419f225fd1b3f5635de859eac929bd902e2246d3e015e5d",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}
