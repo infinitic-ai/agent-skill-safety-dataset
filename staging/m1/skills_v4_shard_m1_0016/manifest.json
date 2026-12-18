@@ -1,0 +1,38 @@
+{
+  "shard_name": "skills_v4_shard_m1_0016",
+  "created_at": "2026-12-18T14:59:20Z",
+  "n_records": 4,
+  "total_token_count": 65517,
+  "truncated_count": 1,
+  "license_unknown_count": 1,
+  "jsonl_file": "skills_v4_shard_m1_0016.jsonl",
+  "sha256_file": "skills_v4_shard_m1_0016.sha256",
+  "sha256": "81a1f1a72e0b10cd35c773032d580f6c0863e1980ff113c624ff8ae1839aaac8",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:wsbm393/Fable-Skill@4d52fa3d8940:SKILL.md",
+    "gh:tengj/article-poster-generator@1a7dd593cca5:SKILL.md",
+    "gh:FahrenheitResearch/hermes-weather-plugin@d474493ef4ff:skill.md",
+    "gh:ankaboot-source/supabase-selfhost-ops@ea2712afb956:SKILL.md"
+  ],
+  "milestone": "M1",
+  "shard_index": 16,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "dalroot/agentic-seo",
+        "path": "SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/dalroot/agentic-seo/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": []
+}

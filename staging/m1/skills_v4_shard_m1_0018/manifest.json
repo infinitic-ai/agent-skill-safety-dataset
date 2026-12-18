@@ -1,0 +1,37 @@
+{
+  "shard_name": "skills_v4_shard_m1_0018",
+  "created_at": "2026-12-18T14:59:40Z",
+  "n_records": 3,
+  "total_token_count": 51259,
+  "truncated_count": 0,
+  "license_unknown_count": 1,
+  "jsonl_file": "skills_v4_shard_m1_0018.jsonl",
+  "sha256_file": "skills_v4_shard_m1_0018.sha256",
+  "sha256": "a9f230ef226f7a0a605dd5af5588ebafd546c7a6240c6ffef80572f3e566ee78",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:royashbrook/hush@1710e18e5155:SKILL.md",
+    "gh:cruisediary/apple-app-review-skills@f9a746fb8e9a:SKILL.md",
+    "gh:erayack/svelte-building-blocks@689cf1c344b8:SKILL.md"
+  ],
+  "milestone": "M1",
+  "shard_index": 18,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "MIKUZ12/ExamPass-Assistant",
+        "path": "SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/MIKUZ12/ExamPass-Assistant/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": []
+}

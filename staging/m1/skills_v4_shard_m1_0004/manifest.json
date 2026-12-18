@@ -1,0 +1,28 @@
+{
+  "shard_name": "skills_v4_shard_m1_0004",
+  "created_at": "2026-12-18T14:57:25Z",
+  "n_records": 3,
+  "total_token_count": 49273,
+  "truncated_count": 0,
+  "license_unknown_count": 1,
+  "jsonl_file": "skills_v4_shard_m1_0004.jsonl",
+  "sha256_file": "skills_v4_shard_m1_0004.sha256",
+  "sha256": "cca63698f607aba86a6f2e539afdfca7bcc6efb2a9bcbda0358008d98cbffaf0",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:kiri603/To-Sheet-Music-Skill@8776444b1ca0:SKILL.md",
+    "gh:Vivixiao980/xhs-cover-skill@25a7279ff369:SKILL.md",
+    "gh:nutllwhy/code-brand-film@e65b2c72c4af:SKILL.md"
+  ],
+  "milestone": "M1",
+  "shard_index": 4,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [],
+  "dedup_dropped": []
+}

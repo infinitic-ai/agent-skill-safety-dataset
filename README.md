@@ -22,7 +22,8 @@ See **[ROADMAP.md](./ROADMAP.md)** for the locked Option C policy, pipeline stag
 | `ROADMAP.md` | Locked Option C policy + ~1B token plan |
 | `docs/SOURCES.md` | SKILL.md discovery, reference-following rules, caps, license placeholder |
 | `schemas/record_v4.schema.json` | Production schema (`skill_md` + bundle / refs / caps + safety + structure) |
-| `collectors/` | SKILL.md discovery stubs (dry-run / tiny sample only — no mass download) |
+| `collectors/` | SKILL.md discovery + M0/M1 Option C collectors (budgeted; rate-limited) |
+| `docs/M0.md` / `docs/M1.md` | Milestone runbooks (smoke → ~1M tokens) |
 | `agent_skill_safety_dataset_200-v3.jsonl` | v3 **template** JSONL |
 | `agent_skill_safety_dataset_200-v3_summary.json` | Template summary |
 | `DATASET_CARD_v3.md` | Template-era purpose, scope, limitations |
@@ -52,7 +53,7 @@ v4 adds `structure_label`: `valid` | `incomplete` | `invalid_schema`, plus rich 
 python validate_agent_skill_safety_v3.py agent_skill_safety_dataset_200-v3.jsonl --expect-200-balanced
 ```
 
-## Collector stub + M0
+## Collectors (M0 smoke + M1 batch)
 
 ```bash
 python3 collectors/github_skills_search.py --dry-run
@@ -62,6 +63,14 @@ python3 collectors/github_skills_search.py --live-sample --max-hits 5
 # M0 Option C smoke test (needs GH_TOKEN) — see docs/M0.md
 python3 -m collectors.run_m0 --seeds collectors/fixtures/m0_seeds.json --out-dir /tmp/m0_out
 python3 validate_v4.py /tmp/m0_out/skills_v4_shard_m0.jsonl
+
+# M1 discover + multi-shard collect toward ~1M tokens — see docs/M1.md
+python3 collectors/github_skills_search.py --discover \
+  --out collectors/fixtures/m1_seeds.json --max-results 500
+python3 -m collectors.run_m1 \
+  --seeds collectors/fixtures/m1_seeds.json \
+  --out-dir /tmp/m1_out \
+  --target-tokens 1000000
 ```
 
 ## Storage

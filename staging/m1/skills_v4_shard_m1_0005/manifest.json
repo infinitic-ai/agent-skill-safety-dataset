@@ -1,0 +1,28 @@
+{
+  "shard_name": "skills_v4_shard_m1_0005",
+  "created_at": "2026-12-18T14:57:32Z",
+  "n_records": 3,
+  "total_token_count": 49076,
+  "truncated_count": 0,
+  "license_unknown_count": 1,
+  "jsonl_file": "skills_v4_shard_m1_0005.jsonl",
+  "sha256_file": "skills_v4_shard_m1_0005.sha256",
+  "sha256": "6c8b0b3156dfb6f961f07e3172095b4a915f636c505587c7356224f90e0e05ac",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:Rimagination/dy-note@9a65f0d069ca:SKILL.md",
+    "gh:0xquqi/sun-skill@f34609682095:SKILL.md",
+    "gh:clockless-org/html-anything@1896831a6267:SKILL.md"
+  ],
+  "milestone": "M1",
+  "shard_index": 5,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [],
+  "dedup_dropped": []
+}

@@ -99,13 +99,14 @@ Track a **token budget per shard** (sum of per-record `token_count`).
 8. **Shard + checksum** — JSONL shards with token budgets and SHA-256 manifests.
 9. **Drive upload** — staging sync for the team; GitHub stays lean.
 
-Collectors start as stubs under `collectors/` — see `collectors/README.md`. **Do not** run unbounded mass downloads from CI or laptops without an explicit ops plan and rate-limit budget.
+Collectors live under `collectors/` — see `collectors/README.md`, `docs/M0.md`, and `docs/M1.md`. **Do not** run unbounded mass downloads from CI or laptops without an explicit ops plan and rate-limit budget.
 
 ## Milestones (track tokens)
 
 | Milestone | Approx. tokens | Notes |
 |---|---|---|
-| M1 | **1M** | End-to-end Option C pipeline + first Drive shards |
+| M0 | smoke | Option C tooling + tiny sample shard (`docs/M0.md`) |
+| M1 | **1M** | Discover + multi-shard Option C + first Drive staging (`docs/M1.md`) |
 | M2 | **10M** | Broader GitHub SKILL.md coverage; caps/metrics stable |
 | M3 | **100M** | Audit sampling at scale; review truncation rates |
 | M4 | **1B** | Scale under locked caps; frozen eval held out |
@@ -125,13 +126,14 @@ Collectors start as stubs under `collectors/` — see `collectors/README.md`. **
 
 ## Near-term engineering checklist
 
-- [ ] Land v4 schema + bundle fields (`resolved_refs`, `missing_refs`, `truncated_by_caps`, …)
-- [ ] Implement GitHub SKILL.md discover → bounded Option C fetch
-- [ ] Collector flags: `--max-depth 2 --max-files 50 --max-bytes … --max-tokens 50000`
-- [ ] License detection + per-record `provenance.license`
-- [ ] Structure validator for skill packages
-- [ ] Drive shard writer + checksum manifest
+- [x] Land v4 schema + bundle fields (`resolved_refs`, `missing_refs`, `truncated_by_caps`, …)
+- [x] Implement GitHub SKILL.md discover → bounded Option C fetch (M0/M1)
+- [x] Collector flags: `--max-depth 2 --max-files 50 --max-bytes … --max-tokens 50000`
+- [x] License detection + per-record `provenance.license`
+- [x] Structure validator for skill packages (`validate_v4.py`)
+- [x] Shard writer + checksum manifest (+ M1 multi-shard / Drive staging notes)
 - [ ] Freeze first eval split before large labeling runs
+- [ ] M1 ~1M token batch staged to Google Drive
 
 ## References
 

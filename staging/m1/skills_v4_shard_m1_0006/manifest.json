@@ -1,0 +1,27 @@
+{
+  "shard_name": "skills_v4_shard_m1_0006",
+  "created_at": "2026-12-18T14:57:37Z",
+  "n_records": 2,
+  "total_token_count": 54095,
+  "truncated_count": 1,
+  "license_unknown_count": 0,
+  "jsonl_file": "skills_v4_shard_m1_0006.jsonl",
+  "sha256_file": "skills_v4_shard_m1_0006.sha256",
+  "sha256": "fd874417ab40ffcb0ff80605448a55aad1273387dff902c61f452de2749f0e7f",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:zy-zmc/tianming-skill@6a0fdd071f76:SKILL.md",
+    "gh:lz59970062/long-task-wakeup@80023cec35f8:SKILL.md"
+  ],
+  "milestone": "M1",
+  "shard_index": 6,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [],
+  "dedup_dropped": []
+}
