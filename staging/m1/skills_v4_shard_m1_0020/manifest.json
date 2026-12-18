@@ -1,0 +1,27 @@
+{
+  "shard_name": "skills_v4_shard_m1_0020",
+  "created_at": "2026-12-18T15:00:01Z",
+  "n_records": 2,
+  "total_token_count": 77526,
+  "truncated_count": 1,
+  "license_unknown_count": 1,
+  "jsonl_file": "skills_v4_shard_m1_0020.jsonl",
+  "sha256_file": "skills_v4_shard_m1_0020.sha256",
+  "sha256": "489fd845c716d410880f8274b0468546fd9e8b85634ae422a68bae01eb53e8fc",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:HeiGeAi/opc-team@7a570cffe2ce:SKILL.md",
+    "gh:SystemTce/dify-skills@b259dcc4ad13:SKILL.md"
+  ],
+  "milestone": "M1",
+  "shard_index": 20,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [],
+  "dedup_dropped": []
+}

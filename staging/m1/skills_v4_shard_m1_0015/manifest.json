@@ -1,0 +1,39 @@
+{
+  "shard_name": "skills_v4_shard_m1_0015",
+  "created_at": "2026-12-18T14:59:09Z",
+  "n_records": 5,
+  "total_token_count": 46176,
+  "truncated_count": 0,
+  "license_unknown_count": 2,
+  "jsonl_file": "skills_v4_shard_m1_0015.jsonl",
+  "sha256_file": "skills_v4_shard_m1_0015.sha256",
+  "sha256": "c70a544ff4fb2402b741519ca3d40d9376bdd0d6b96ccdc694768e746d47929e",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:tovimx/maestro-mobile-testing-skill@0233c6b7f38d:SKILL.md",
+    "gh:timoncool/civitai-mcp-ultimate@b0db68ce325f:SKILL.md",
+    "gh:GitOfUser/workbuddy-checkin@cb9f5e21a1fc:SKILL.md",
+    "gh:naoterumaker/japan-gyousei-data@5658a5f554f7:SKILL.md",
+    "gh:navyabijoy/crumbs@70bcbbb51a30:SKILL.md"
+  ],
+  "milestone": "M1",
+  "shard_index": 15,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "ostikwhy-blip/claude-code-handoff-skill",
+        "path": "SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/ostikwhy-blip/claude-code-handoff-skill/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": []
+}

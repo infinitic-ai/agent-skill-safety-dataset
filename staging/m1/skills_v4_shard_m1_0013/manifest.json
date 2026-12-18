@@ -1,0 +1,30 @@
+{
+  "shard_name": "skills_v4_shard_m1_0013",
+  "created_at": "2026-12-18T14:58:44Z",
+  "n_records": 5,
+  "total_token_count": 41124,
+  "truncated_count": 1,
+  "license_unknown_count": 0,
+  "jsonl_file": "skills_v4_shard_m1_0013.jsonl",
+  "sha256_file": "skills_v4_shard_m1_0013.sha256",
+  "sha256": "d62aa6548a73a25cdffbd40f4444608a912430fbe1c52b240131790f5009a16c",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:KingJing1/podcast-transcript-txt-skill@5c7c02c04838:SKILL.md",
+    "gh:joeseesun/qiaomu-skill-publisher@8bd944b7723e:SKILL.md",
+    "gh:wangzan101/html-to-ppt-pdf@0ce6f66815fc:SKILL.md",
+    "gh:sleepinginsummer/agent-database-cli@f241b3627a00:SKILL.md",
+    "gh:24601/surreal-skills@4e66534bc9e5:SKILL.md"
+  ],
+  "milestone": "M1",
+  "shard_index": 13,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [],
+  "dedup_dropped": []
+}
