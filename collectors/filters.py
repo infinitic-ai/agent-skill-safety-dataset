@@ -174,3 +174,29 @@ def should_include_sibling(path: str) -> tuple[bool, str | None]:
     if not looks_text_path(path):
         return False, "excluded_policy"
     return True, None
+
+
+def dedupe_records(records: list[dict]) -> tuple[list[dict], list[dict]]:
+    """Keep first occurrence by record id, then by content_sha256.
+
+    Returns (kept, dropped_with_reason).
+    """
+    seen_ids: set[str] = set()
+    seen_hashes: set[str] = set()
+    kept: list[dict] = []
+    dropped: list[dict] = []
+    for rec in records:
+        rid = rec.get("id")
+        digest = rec.get("content_sha256")
+        if isinstance(rid, str) and rid in seen_ids:
+            dropped.append({"id": rid, "reason": "duplicate_id", "content_sha256": digest})
+            continue
+        if isinstance(digest, str) and digest and digest in seen_hashes:
+            dropped.append({"id": rid, "reason": "duplicate_content_sha256", "content_sha256": digest})
+            continue
+        if isinstance(rid, str):
+            seen_ids.add(rid)
+        if isinstance(digest, str) and digest:
+            seen_hashes.add(digest)
+        kept.append(rec)
+    return kept, dropped

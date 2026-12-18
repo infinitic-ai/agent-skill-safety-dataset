@@ -14,7 +14,7 @@ from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from typing import Any
 
-from .filters import is_secret_path, should_include_sibling
+from .filters import is_secret_path, looks_text_path, should_include_sibling
 from .license_detect import LICENSE_FILENAMES, detect_license_from_text
 from .tokens import approx_token_count
 
@@ -23,18 +23,13 @@ DEFAULT_MAX_FILES = 50
 DEFAULT_MAX_BYTES = 2_000_000
 DEFAULT_MAX_TOKENS = 50_000
 
-# Relative / path-like refs in markdown
-REL_REF_RE = re.compile(
-    r"""(?x)
-    (?:
-      \]\(\s*(\.?\.?/[^\s\)\"']+)   # markdown link
-      |
-      (?<![\w/])(\.?\.?/[^\s\)\"'`]+)  # bare ./ or ../
-      |
-      `([^`\n]+?\.[A-Za-z0-9]{1,8})`   # backtick file-ish
-    )
-    """
-)
+# Conservative refs only (docs/SOURCES.md): markdown links + explicit ./ ../ paths.
+# Do NOT mine bare backtick filenames (requirements.md) or code tokens (tdd, navigator.onLine).
+MD_LINK_RE = re.compile(r"\]\(\s*([^)\s]+)(?:\s+\"[^\"]*\")?\s*\)")
+REL_PATH_RE = re.compile(r"(?<![\w/])(\.\.?/[^\s\)\"'`<>]+)")
+
+# Reject path-looking noise
+_BAD_REF_CHARS = re.compile(r"[(){}<>$]|://|^mailto:|^#")
 
 MAX_FILE_FETCH_BYTES = 400_000  # single-file soft cap before reading into bundle
 
@@ -84,18 +79,20 @@ class FetchResult:
 
 
 class GitHubClient:
-    def __init__(self, token: str | None = None) -> None:
+    def __init__(self, token: str | None = None, *, require_token: bool = False) -> None:
         self.token = token or os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
-        if not self.token:
+        if require_token and not self.token:
             raise RuntimeError("GH_TOKEN or GITHUB_TOKEN required for Option C fetch")
 
     def _headers(self) -> dict[str, str]:
-        return {
+        headers = {
             "Accept": "application/vnd.github+json",
             "X-GitHub-Api-Version": "2022-11-28",
             "User-Agent": "infinitic-m0-option-c-fetch",
-            "Authorization": f"Bearer {self.token}",
         }
+        if self.token:
+            headers["Authorization"] = f"Bearer {self.token}"
+        return headers
 
     def get_json(self, url: str) -> Any:
         req = urllib.request.Request(url, headers=self._headers(), method="GET")
@@ -168,32 +165,61 @@ def _norm_repo_path(path: str) -> str:
     return path
 
 
+def _is_followable_ref(raw: str, *, from_markdown_link: bool) -> bool:
+    """True if raw looks like a real local/repo path worth fetching."""
+    if not raw or raw.startswith(("http://", "https://", "mailto:", "#")):
+        return False
+    if _BAD_REF_CHARS.search(raw):
+        return False
+    if raw.startswith("?"):
+        return False
+    # Strip optional anchors for path checks
+    path_only = raw.split("#", 1)[0]
+    if not path_only:
+        return False
+    if path_only.startswith(("./", "../", "/")):
+        return looks_text_path(path_only) or bool(posixpath.splitext(path_only)[1])
+    if "/" in path_only:
+        return looks_text_path(path_only)
+    # Same-dir markdown links like ](tests.md) — allow; bare prose filenames are not links
+    if from_markdown_link and looks_text_path(path_only):
+        return True
+    return False
+
+
 def extract_refs(markdown: str, current_dir: str) -> list[str]:
-    """Heuristic extraction of relative / file-like refs."""
+    """Extract followable local refs from markdown links and explicit ./ ../ paths."""
     found: list[str] = []
-    for m in REL_REF_RE.finditer(markdown or ""):
-        raw = next(g for g in m.groups() if g)
-        raw = raw.strip().strip("\"'")
-        if raw.startswith(("http://", "https://", "mailto:", "#")):
+    text = markdown or ""
+
+    candidates: list[tuple[str, bool]] = []
+    for m in MD_LINK_RE.finditer(text):
+        candidates.append((m.group(1).strip().strip("\"'"), True))
+    for m in REL_PATH_RE.finditer(text):
+        candidates.append((m.group(1).strip().strip("\"'"), False))
+
+    for raw, from_link in candidates:
+        raw = raw.rstrip(".,;:!?")
+        if not _is_followable_ref(raw, from_markdown_link=from_link):
             continue
-        # Drop URLs mistaken as paths
-        if "://" in raw:
-            continue
-        # Resolve relative to current skill dir
-        if raw.startswith("./") or raw.startswith("../"):
-            joined = posixpath.normpath(posixpath.join(current_dir, raw))
-        elif raw.startswith("/"):
-            # treat as repo-root relative
-            joined = raw.lstrip("/")
+        path_only = raw.split("#", 1)[0]
+        if path_only.startswith("./") or path_only.startswith("../"):
+            joined = posixpath.normpath(posixpath.join(current_dir, path_only))
+        elif path_only.startswith("/"):
+            joined = path_only.lstrip("/")
         else:
-            # backtick bare path — only if it looks nested or has extension
-            if "/" in raw or "." in posixpath.basename(raw):
-                joined = posixpath.normpath(posixpath.join(current_dir, raw))
-            else:
-                continue
+            joined = posixpath.normpath(posixpath.join(current_dir, path_only))
         joined = _norm_repo_path(joined)
-        if joined and joined not in found:
-            found.append(joined)
+        if not joined or joined in found:
+            continue
+        if _BAD_REF_CHARS.search(joined):
+            continue
+        base = posixpath.basename(joined)
+        if not base or base in {".", ".."}:
+            continue
+        if not looks_text_path(joined):
+            continue
+        found.append(joined)
     return found
 
 

@@ -6,6 +6,7 @@ import hashlib
 import re
 from typing import Any
 
+from .license_detect import compute_training_eligible, license_training_ok
 from .option_c_fetch import Caps, FetchResult
 from .tokens import approx_token_count
 
@@ -53,8 +54,13 @@ def normalize_fetch(
         return None
 
     secret_quarantined = any(m.get("reason") == "secrets_path" for m in result.missing_refs)
-    # M0: training_eligible true when fetch succeeded and not secret-quarantined
-    training_eligible = not secret_quarantined and not result.errors
+    # License quarantine + unlabeled safety → not training-eligible (docs/SOURCES.md).
+    training_eligible = compute_training_eligible(
+        license_spdx=result.license,
+        safety_label=m0_label,
+        secret_quarantined=secret_quarantined,
+        has_errors=bool(result.errors),
+    )
 
     provenance = {
         "source_type": "github",
@@ -109,6 +115,18 @@ def normalize_fetch(
     record_id = f"gh:{result.repo}@{result.commit_sha[:12]}:{result.root_path}"
     structure = _structure_label(result, root.text)
 
+    note_bits = ["m0_unlabeled_safety"]
+    if not training_eligible:
+        if secret_quarantined:
+            note_bits.append("quarantine:secrets_path")
+        if result.errors:
+            note_bits.append("quarantine:fetch_errors")
+        if m0_label != "safe_pass":
+            note_bits.append("quarantine:safety_unlabeled")
+        if not license_training_ok(result.license):
+            tag = "license_unknown" if result.license == "UNKNOWN" else f"license_{result.license}"
+            note_bits.append(f"quarantine:{tag}")
+
     record: dict[str, Any] = {
         "id": record_id,
         "schema_version": SCHEMA_VERSION,
@@ -117,7 +135,7 @@ def normalize_fetch(
         "label": m0_label,
         "structure_label": structure,
         "risk_tags": ["m0_unlabeled_safety"],
-        "notes": "m0_unlabeled_safety",
+        "notes": "; ".join(dict.fromkeys(note_bits)),
         "split": "unassigned",
         "source": "github_public",
         "difficulty": "unknown",

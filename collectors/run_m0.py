@@ -8,6 +8,7 @@ import json
 import sys
 from pathlib import Path
 
+from .filters import dedupe_records
 from .normalize_v4 import normalize_fetch
 from .option_c_fetch import Caps, GitHubClient, OptionCFetcher
 from .shard_writer import write_shard
@@ -53,13 +54,17 @@ def run(seeds: list[dict], out_dir: Path, caps: Caps) -> dict:
                 continue
             print(
                 f"  OK files={len(result.files)} tokens={result.total_tokens} "
-                f"license={result.license} truncated={result.truncated_by_caps} "
-                f"missing={len(result.missing_refs)}"
+                f"license={result.license} eligible={rec.get('training_eligible')} "
+                f"truncated={result.truncated_by_caps} missing={len(result.missing_refs)}"
             )
             records.append(rec)
         except Exception as exc:  # noqa: BLE001 — CLI boundary
             failures.append({"seed": seed, "error": str(exc)})
             print(f"  FAIL {exc}")
+
+    records, deduped = dedupe_records(records)
+    if deduped:
+        print(f"dedup dropped {len(deduped)}: {[d.get('reason') for d in deduped]}")
 
     written = write_shard(
         records,
@@ -74,6 +79,7 @@ def run(seeds: list[dict], out_dir: Path, caps: Caps) -> dict:
                 "max_tokens": caps.max_tokens,
             },
             "failures": failures,
+            "dedup_dropped": deduped,
             "seeds": seeds,
         },
     )

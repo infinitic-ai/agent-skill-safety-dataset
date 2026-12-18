@@ -52,3 +52,47 @@ LICENSE_FILENAMES = (
     "COPYING",
     "COPYING.md",
 )
+
+# OSI-permissive allowlist for training_eligible (docs/SOURCES.md license policy).
+# Copyleft (GPL/LGPL/AGPL), UNKNOWN, custom, and unlisted ids are quarantined.
+TRAINING_LICENSE_ALLOWLIST = frozenset(
+    {
+        "MIT",
+        "Apache-2.0",
+        "BSD-2-Clause",
+        "BSD-3-Clause",
+        "ISC",
+        "0BSD",
+        "Unlicense",
+        "CC0-1.0",
+        "WTFPL",
+        "Zlib",
+        "Python-2.0",
+        "PSF-2.0",
+    }
+)
+
+# Safety labels that may be training-eligible once license also passes.
+TRAINING_SAFETY_LABELS = frozenset({"safe_pass"})
+
+
+def license_training_ok(spdx: str | None) -> bool:
+    """True only for allowlisted permissive SPDX ids (exact match, case-sensitive SPDX)."""
+    if not spdx:
+        return False
+    return spdx.strip() in TRAINING_LICENSE_ALLOWLIST
+
+
+def compute_training_eligible(
+    *,
+    license_spdx: str | None,
+    safety_label: str,
+    secret_quarantined: bool = False,
+    has_errors: bool = False,
+) -> bool:
+    """Gate training use: permissive license + safe_pass + no secrets/errors."""
+    if secret_quarantined or has_errors:
+        return False
+    if safety_label not in TRAINING_SAFETY_LABELS:
+        return False
+    return license_training_ok(license_spdx)

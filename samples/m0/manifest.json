@@ -1,13 +1,13 @@
 {
   "shard_name": "skills_v4_shard_m0",
-  "created_at": "2026-12-18T13:07:14Z",
+  "created_at": "2026-12-18T14:26:14Z",
   "n_records": 5,
   "total_token_count": 16356,
   "truncated_count": 0,
   "license_unknown_count": 1,
   "jsonl_file": "skills_v4_shard_m0.jsonl",
   "sha256_file": "skills_v4_shard_m0.sha256",
-  "sha256": "65082fd6c2324c5ebfc662f4d73c1c1acc793536d4eb3854e843f493273d2774",
+  "sha256": "b5ffaaa9e6f2df60fac9e193642c01cf6406155e2b3a6af0213ed429c463a225",
   "token_estimator": "chars_div_4",
   "token_estimator_description": "approx_tokens = len(text) // 4",
   "record_ids": [
@@ -25,6 +25,7 @@
     "max_tokens": 50000
   },
   "failures": [],
+  "dedup_dropped": [],
   "seeds": [
     {
       "repo": "garden-co/classic-jazz",
