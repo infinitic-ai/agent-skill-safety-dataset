@@ -1,0 +1,168 @@
+{
+  "shard_name": "skills_v4_shard_m2_0094",
+  "created_at": "2026-12-18T19:25:30Z",
+  "n_records": 19,
+  "total_token_count": 40081,
+  "truncated_count": 0,
+  "license_unknown_count": 16,
+  "jsonl_file": "skills_v4_shard_m2_0094.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0094.sha256",
+  "sha256": "991a5038ff914f21f0eafb670aa59b05113387e5d89ee225a36bff96dc15041e",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:pnnh/MCMinePartners@e9c91678b20d:.cursor/skills/speckit-analyze/SKILL.md",
+    "gh:otavioserra/website-conn2flow@22668e48dca9:.cursor/skills/c2f-ai-features/SKILL.md",
+    "gh:Ryheff24/keyd@ba472d727df7:.cursor/skills/gsd-list-phase-assumptions/SKILL.md",
+    "gh:drzunk/ToaAn@35727353f15a:.cursor/skills/fis-coding-level/SKILL.md",
+    "gh:huikit0806/game@b69322d5e49e:.cursor/skills/pixijs-rendering/SKILL.md",
+    "gh:alimtvnetwork/core-v9@6ce3db9bd351:.cursor/skills/universal-binary-deployment/skill.md",
+    "gh:AdityaShah123/F1-paddock@044ca59856a6:.cursor/skills/north-star-vision/SKILL.md",
+    "gh:fix-later/freshflow-web@42f3772d8344:.cursor/skills/speckit-implement/SKILL.md",
+    "gh:Kadu207/inova-devsecops-agentic-platform-v3.3@b7a8a46db754:.cursor/skills/release-validation/SKILL.md",
+    "gh:MokarmDev/flutter-mvvm-template@3e3e32a8100c:.cursor/skills/feature-development/SKILL.md",
+    "gh:ryamiller-amergis/Apex@3d11d65afe6e:.cursor/skills/feature-flag-cleanup/SKILL.md",
+    "gh:pnn-re1506/cinebot---Cinema-Booking-with-Chatbot@ab3fad3f016f:.cursor/skills/react-best-practices/SKILL.md",
+    "gh:fhsbatista/sala-comercial-josi@79433069fd3e:.cursor/skills/extrair-urls-listagem/SKILL.md",
+    "gh:vaibhavchugh-dev/ERPV2@c30990165ceb:.cursor/skills/listing-column-chooser/SKILL.md",
+    "gh:jny0444/advanced-rust-features@32136d7a25b7:.cursor/skills/technical-explanations/SKILL.md",
+    "gh:Dhirajdgandhi/molmoact2@2050cd60cacb:.cursor/skills/training-eval-analysis/SKILL.md",
+    "gh:nguyenhuy601/Atrium@a1d9d2a4e7fe:.cursor/skills/authentication-analysis/SKILL.md",
+    "gh:oimiragieo/gotcontext-frontend-developer@42ac0cbb6d57:.cursor/skills/sample-agents-mobile-android-design/SKILL.md",
+    "gh:juneyoon/t-i3Umt0Id@278f80a5f6ab:.cursor/skills/developer/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 94,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "naubergois/naubervsyas",
+        "path": ".cursor/skills/meme-and-culture/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/naubergois/naubervsyas/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "alimtvnetwork/pathhelper",
+        "path": ".cursor/skills/universal-binary-deployment/skill.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/alimtvnetwork/pathhelper/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "rlatmfrl24/overthewall-schedule",
+        "path": ".cursor/skills/worker-api-change/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/rlatmfrl24/overthewall-schedule/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "pakomercado0517/tresa-contafy-web",
+        "path": ".cursor/skills/recharts-patterns/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/pakomercado0517/tresa-contafy-web/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "The-Tech-Idea/Beep.Winform",
+        "path": ".cursor/skills/shared-context-assemblyhandler/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/The-Tech-Idea/Beep.Winform/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "zoobavitel/1-800-BIZARRE",
+        "path": ".cursor/skills/django-backend-ngrok/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/zoobavitel/1-800-BIZARRE/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "windopper/weblog",
+        "path": ".cursor/skills/markdown-post-writer/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/windopper/weblog/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "alinazir-1/agri-market",
+        "path": ".cursor/skills/flutter-web-agri-market/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/alinazir-1/agri-market/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "hrhgit/Project.Keynes",
+        "path": ".cursor/skills/project-keynes-headless-perf/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/hrhgit/Project.Keynes/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "pnnh/MCTradingPartners",
+        "path": ".cursor/skills/speckit-analyze/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:pnnh/MCTradingPartners@9661b6492d89:.cursor/skills/speckit-analyze/SKILL.md",
+      "content_sha256": "da9e929132e455e446e252e0eba95930268f40ec7f38b06395a33339d0bebb58",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "alimtvnetwork/scripts-fixer-v20",
+        "path": ".cursor/skills/universal-binary-deployment/skill.md",
+        "ref": "main"
+      },
+      "id": "gh:alimtvnetwork/scripts-fixer-v20@10c7f3a57ae2:.cursor/skills/universal-binary-deployment/skill.md",
+      "content_sha256": "dabec4e84a761dcced32f4d538c24b44cb06987f78c7c68367823ccad8697f71",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "rafahsa/-Multimodal-Deep-Learning-Framework-for-Brain-Tumor-Prediction",
+        "path": ".cursor/skills/speckit-implement/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:rafahsa/-Multimodal-Deep-Learning-Framework-for-Brain-Tumor-Prediction@0ec8fe41b01b:.cursor/skills/speckit-implement/SKILL.md",
+      "content_sha256": "5e29f604896c21d068db377c279ce5e643d818555c8c4ed1b25ad176187ae547",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "harsheet-cloudtales/Aman-Foundation-Mobile-App",
+        "path": ".cursor/skills/speckit-implement/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:harsheet-cloudtales/Aman-Foundation-Mobile-App@4713768e329a:.cursor/skills/speckit-implement/SKILL.md",
+      "content_sha256": "5e29f604896c21d068db377c279ce5e643d818555c8c4ed1b25ad176187ae547",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "yareliCamacho/AppCalendario",
+        "path": ".cursor/skills/speckit-implement/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:yareliCamacho/AppCalendario@9f6c24c3c9d2:.cursor/skills/speckit-implement/SKILL.md",
+      "content_sha256": "5e29f604896c21d068db377c279ce5e643d818555c8c4ed1b25ad176187ae547",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

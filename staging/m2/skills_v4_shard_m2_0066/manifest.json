@@ -1,0 +1,265 @@
+{
+  "shard_name": "skills_v4_shard_m2_0066",
+  "created_at": "2026-12-18T18:39:43Z",
+  "n_records": 4,
+  "total_token_count": 43823,
+  "truncated_count": 0,
+  "license_unknown_count": 1,
+  "jsonl_file": "skills_v4_shard_m2_0066.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0066.sha256",
+  "sha256": "69de45079c9737f5efc0849e662967301da05c38166b0415ce2a6efcb9859021",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:MTES-MCT/dossierfacile-demo-cnh@c8987cc0d398:.cursor/skills/dossierfacile-complete-dossier/SKILL.md",
+    "gh:trungenglish/SHOPWISE@d645cf26d6bd:.cursor/skills/speckit-constitution/SKILL.md",
+    "gh:sandraschi/fastsearch-mcp@6541208fd4c5:.cursor/skills/mcp-server-developer/SKILL.md",
+    "gh:alimtvnetwork/core-v9@6ce3db9bd351:.cursor/skills/execute-ai-instruction-writer/skill.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 66,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "knownassurajit/dvide",
+        "path": ".cursor/skills/perl-security/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/knownassurajit/dvide/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "knownassurajit/void",
+        "path": ".cursor/skills/perl-security/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/knownassurajit/void/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "KRISACHAN/ying-ai",
+        "path": ".cursor/skills/architecture-audit/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/KRISACHAN/ying-ai/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "manusco/wolfgang",
+        "path": ".cursor/skills/seo/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:manusco/wolfgang@ff3a5df5682b:.cursor/skills/seo/SKILL.md",
+      "content_sha256": "6b785acec2b4e456e6b6bad21a19b241c66b3a61c9b31edad58c2aa7addf87a7",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "manusco/wolfgang",
+        "path": ".cursor/skills/init/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:manusco/wolfgang@ff3a5df5682b:.cursor/skills/init/SKILL.md",
+      "content_sha256": "db790b4cb72c3d37cd55bd81cfc33cb177f7df4f398dfce80697e0a61ab247d0",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "manusco/wolfgang",
+        "path": ".cursor/skills/ship/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:manusco/wolfgang@ff3a5df5682b:.cursor/skills/ship/SKILL.md",
+      "content_sha256": "e427b16608b397b300a3a836cefebd674ad7f166086e3c8779d14f74fafa85b0",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "manusco/wolfgang",
+        "path": ".cursor/skills/goal/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:manusco/wolfgang@ff3a5df5682b:.cursor/skills/goal/SKILL.md",
+      "content_sha256": "ac4079ac44d6f9cf9e20aebc181d6e6ef5050c8a91ee01deca53ab93ddfcdd80",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "manusco/wolfgang",
+        "path": ".cursor/skills/build/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:manusco/wolfgang@ff3a5df5682b:.cursor/skills/build/SKILL.md",
+      "content_sha256": "18723c7d5b53ca932821b2565a95c59a562256eda3f4dad86f7f7018b08dc725",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "manusco/wolfgang",
+        "path": ".cursor/skills/audit/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:manusco/wolfgang@ff3a5df5682b:.cursor/skills/audit/SKILL.md",
+      "content_sha256": "6e3ada7db08b61e5acb4a034bdb3c9f930a8465d5ce21691a649e1bc57814b8d",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "manusco/wolfgang",
+        "path": ".cursor/skills/debug/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:manusco/wolfgang@ff3a5df5682b:.cursor/skills/debug/SKILL.md",
+      "content_sha256": "1c7e4c197776ab163d4c1133c1e9d2e51d9f63841a8dc6a505b295984f6c1cfb",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "manusco/wolfgang",
+        "path": ".cursor/skills/studio/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:manusco/wolfgang@ff3a5df5682b:.cursor/skills/studio/SKILL.md",
+      "content_sha256": "57bd69a78bc4b3f28ec39f8d6173f4bafd6f166d9ff2b77293bac955316ea6bb",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "mheci/Ephemeral",
+        "path": ".cursor/skills/architect/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:mheci/Ephemeral@d2fd30e72ee9:.cursor/skills/architect/SKILL.md",
+      "content_sha256": "2abbe9043d43b52d444d1535c307c206f3715e3ea91fed081d3ebdde2dcd2c99",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "BedBankSA/ChatE",
+        "path": ".cursor/skills/santa-method/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:BedBankSA/ChatE@9de770114ce3:.cursor/skills/santa-method/SKILL.md",
+      "content_sha256": "942eb2301d759aec427771866779b431fa10129d11a4f058583770f68ca6baa7",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Jahataa/jaha-eye",
+        "path": ".cursor/skills/santa-method/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Jahataa/jaha-eye@3a405d686451:.cursor/skills/santa-method/SKILL.md",
+      "content_sha256": "942eb2301d759aec427771866779b431fa10129d11a4f058583770f68ca6baa7",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "DSmall722/brand-my-beast",
+        "path": ".cursor/skills/poteto-mode/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:DSmall722/brand-my-beast@028a14b93e85:.cursor/skills/poteto-mode/SKILL.md",
+      "content_sha256": "b3c505602b82fb3641a3983e9c46fb974881faa12ece1af804fae27afb7be532",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "markheydon/import-to-planner",
+        "path": ".cursor/skills/speckit-git-initialize/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:markheydon/import-to-planner@89cb76fba0ea:.cursor/skills/speckit-git-initialize/SKILL.md",
+      "content_sha256": "9655cef4fb708a0a07b1bc613c1e4eff2ac7f9ca9780e232730206abd5c58195",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Userrnaame/absensi-sekolah",
+        "path": ".cursor/skills/santa-method/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Userrnaame/absensi-sekolah@2298165ca384:.cursor/skills/santa-method/SKILL.md",
+      "content_sha256": "942eb2301d759aec427771866779b431fa10129d11a4f058583770f68ca6baa7",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "KrystsiaK/synarava-jewelry",
+        "path": ".cursor/skills/santa-method/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:KrystsiaK/synarava-jewelry@473bf19eacc9:.cursor/skills/santa-method/SKILL.md",
+      "content_sha256": "942eb2301d759aec427771866779b431fa10129d11a4f058583770f68ca6baa7",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Userrnaame/absensi-sekolah",
+        "path": ".cursor/skills/perl-security/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Userrnaame/absensi-sekolah@2298165ca384:.cursor/skills/perl-security/SKILL.md",
+      "content_sha256": "fd6dd778ed3b612dd8ee5f856d557b9328a1f92f87d5b69b91a53d58657531f6",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Vaaaaal/test-webflow-dev-setup-federico",
+        "path": ".cursor/skills/webflow-page-transitions/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Vaaaaal/test-webflow-dev-setup-federico@40e9e8bba221:.cursor/skills/webflow-page-transitions/SKILL.md",
+      "content_sha256": "b4a1f70b1411c6413dc60c7bd3ec1ac2f76570fa28575b851dee4e20a2b90460",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "ThejanaJayalath/Niolla-PM-system",
+        "path": ".cursor/skills/kotlin-testing/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:ThejanaJayalath/Niolla-PM-system@e4be639ea6ff:.cursor/skills/kotlin-testing/SKILL.md",
+      "content_sha256": "5e7a41ee97fafba5d53e99eb3a4cc1925c469d05e0516cfc8e1defbdc10e62c6",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "sergiomc12/tarea1",
+        "path": ".cursor/skills/kotlin-testing/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:sergiomc12/tarea1@de9b86b4734d:.cursor/skills/kotlin-testing/SKILL.md",
+      "content_sha256": "5e7a41ee97fafba5d53e99eb3a4cc1925c469d05e0516cfc8e1defbdc10e62c6",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Userrnaame/absensi-sekolah",
+        "path": ".cursor/skills/nextjs-turbopack/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Userrnaame/absensi-sekolah@2298165ca384:.cursor/skills/nextjs-turbopack/SKILL.md",
+      "content_sha256": "336034322d2022f47b097e55b5448cbc1e204c11f964910fa6fb3baeab06a474",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "KrystsiaK/synarava-jewelry",
+        "path": ".cursor/skills/nextjs-turbopack/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:KrystsiaK/synarava-jewelry@473bf19eacc9:.cursor/skills/nextjs-turbopack/SKILL.md",
+      "content_sha256": "336034322d2022f47b097e55b5448cbc1e204c11f964910fa6fb3baeab06a474",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

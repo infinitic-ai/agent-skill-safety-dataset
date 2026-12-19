@@ -1,0 +1,40 @@
+{
+  "shard_name": "skills_v4_shard_m2_0015",
+  "created_at": "2026-12-18T18:13:02Z",
+  "n_records": 15,
+  "total_token_count": 41806,
+  "truncated_count": 0,
+  "license_unknown_count": 5,
+  "jsonl_file": "skills_v4_shard_m2_0015.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0015.sha256",
+  "sha256": "8d3e391db0d8ca19d74ddd01b34a66d27f136dda9b4bc74ebcf798b021cdf548",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:CruxExperts/LocalSetup@d0101a91bff2:ls/workflows/ls-wf-server-triage-patch-planning/SKILL.md",
+    "gh:nvdigitalsolutions/mcp-ai-wpoos@75b9527dc31c:addons/pro/includes/bundled-skills/wcs-subscription-hooks/SKILL.md",
+    "gh:weather-skills/weather-skills-plotting@ef20d1ca3bc2:skills/report-dashboard/SKILL.md",
+    "gh:ajtazer/heckit@f82481acf60d:skills/network/network-network-recon/SKILL.md",
+    "gh:johnnymo87/workstation@fcaf253d9bc8:assets/agents/skills/swarm-messaging/SKILL.md",
+    "gh:sublimecoder/aios@d35d0269ed52:skills/editorial-proposals/SKILL.md",
+    "gh:esscott1/job-search-assistant@c4083c59cf88:skills/ai-governance/sally/SKILL.md",
+    "gh:mmaideveloper/aiarchitecttoolkit@cd2052eddaeb:skills/idea-task/SKILL.md",
+    "gh:Ouros-App/ouros-skills@75ea1555e966:skills/ouros-security-audit/SKILL.md",
+    "gh:timothywheelspro/antigravity-event-talks-app@f02c580fe223:skills/machine-wipe-recovery/SKILL.md",
+    "gh:yandy-r/ystack@12637b9df833:ycc/skills/frontend-patterns/SKILL.md",
+    "gh:jcasnellie69/homelab-config@2e86184e114f:.recycle/skills/create-readme/SKILL.md",
+    "gh:shivamchopra7/claude-skill-directory@4eef67c9d815:skills/development/new-column/SKILL.md",
+    "gh:lam-bui-tech/AI-Agent-for-Sales@7fb92d79948f:skills/sales-advisor/SKILL.md",
+    "gh:orlandoneto/agent-skills@9e54bfe82050:skills/community/ms-prospecting/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 15,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [],
+  "dedup_dropped": []
+}

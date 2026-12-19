@@ -1,0 +1,109 @@
+{
+  "shard_name": "skills_v4_shard_m2_0082",
+  "created_at": "2026-12-18T19:17:04Z",
+  "n_records": 12,
+  "total_token_count": 41661,
+  "truncated_count": 0,
+  "license_unknown_count": 5,
+  "jsonl_file": "skills_v4_shard_m2_0082.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0082.sha256",
+  "sha256": "d5465034636e0b70140cfc798e6e01dcd04b6e91a4bbe251f2e08cad17622717",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:kingdomseed/cursor-build-hackathon-august@7573f3d852f9:.cursor/skills/developing-ideas/develop-planning-drawings-and-diagrams/SKILL.md",
+    "gh:makemoney2023/abracadabra@a874417cb217:.cursor/skills/community/awesome-claude-corporate-skills/02-finance-accounting/idea-generation/SKILL.md",
+    "gh:DreamYG/project_myg@2468c4ec165b:.cursor/skills/test-verification/SKILL.md",
+    "gh:protoconf/protoconf@d7c873556a8c:.cursor/skills/gsd-phase/SKILL.md",
+    "gh:alison-xx/octop-bot@3c846419cc46:.cursor/skills/publish/SKILL.md",
+    "gh:AlephantAI/AIephant-AI-Agent-Gateway@c2b6d24d44b8:.cursor/skills/gated-module-implementation/SKILL.md",
+    "gh:tiansivive/yap@b994e7f7245c:.cursor/skills/audit-code/SKILL.md",
+    "gh:docxology/codomyrmex@f982513b43d8:.cursor/skills/codomyrmex/SKILL.md",
+    "gh:goondocks-co/open-agent-kit@7cf4a2e12ac4:.cursor/skills/oak/SKILL.md",
+    "gh:eliranwong/biblemate-agentic-workspace@dbf06d7c9af8:.cursor/skills/data/SKILL.md",
+    "gh:eliranwong/biblemate-agentic-workspace@dbf06d7c9af8:.cursor/skills/1Tim/SKILL.md",
+    "gh:AGIBuild/Fulora@ed7ed86a5f52:.cursor/skills/bootstrap5-ui/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 82,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "madhon/madhonsite",
+        "path": ".cursor/skills/find-untested-sources/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/madhon/madhonsite/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "apps4av/avare",
+        "path": ".cursor/skills/update-help/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/apps4av/avare/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Asymmetric-al/core",
+        "path": ".cursor/skills/inngest-v3-v4-migration/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Asymmetric-al/core/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "The-Lyricis/HybridEngine",
+        "path": ".cursor/skills/rapid-architecture-iteration/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/The-Lyricis/HybridEngine/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "mako-ai/mako",
+        "path": ".cursor/skills/langfuse/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/mako-ai/mako/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "cslsolucoes/ZipFileORM",
+        "path": ".cursor/skills/developer-delphi-windows-store-publishing_V1.0.0/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:cslsolucoes/ZipFileORM@165b2852bafa:.cursor/skills/developer-delphi-windows-store-publishing_V1.0.0/SKILL.md",
+      "content_sha256": "e99743ef117a70ea122f2042300d307a0f0b058ba9f8bff2784d1bdf65a4c18e",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "evinazza-lab/IGA-Thales-Demo",
+        "path": ".cursor/skills/tech-stack-evaluator/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:evinazza-lab/IGA-Thales-Demo@e40d066969b5:.cursor/skills/tech-stack-evaluator/SKILL.md",
+      "content_sha256": "4bc1f2b465bc3bd4a41137a366f597b467c139c553c15965da84232c62ab9790",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "zechuan-start/adb-gui",
+        "path": ".cursor/skills/trellis-brainstorm/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:zechuan-start/adb-gui@8b2507542ba2:.cursor/skills/trellis-brainstorm/SKILL.md",
+      "content_sha256": "056f7cab72748d2402717b38d8e61abacf1e91b9e0fac9d077f4522e82233667",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

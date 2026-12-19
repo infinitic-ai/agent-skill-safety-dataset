@@ -1,0 +1,37 @@
+{
+  "shard_name": "skills_v4_shard_m2_0003",
+  "created_at": "2026-12-18T18:08:28Z",
+  "n_records": 3,
+  "total_token_count": 62690,
+  "truncated_count": 1,
+  "license_unknown_count": 1,
+  "jsonl_file": "skills_v4_shard_m2_0003.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0003.sha256",
+  "sha256": "818af8f8951b6d8ac9c3f8806f34b8c0f12ff70a8875d531863e67dc22ce5906",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:liangdabiao/perler-beads-skill@be27e6064f8b:SKILL.md",
+    "gh:joyozhang333-lgtm/human-design-llm@0d4590683b81:SKILL.md",
+    "gh:porcupine-md/jonggrang@c03ed7736144:SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 3,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "alchaincyf/huashu-slide-doubao",
+        "path": "SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/alchaincyf/huashu-slide-doubao/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": []
+}

@@ -1,0 +1,36 @@
+{
+  "shard_name": "skills_v4_shard_m2_0044",
+  "created_at": "2026-12-18T18:28:22Z",
+  "n_records": 11,
+  "total_token_count": 66846,
+  "truncated_count": 1,
+  "license_unknown_count": 2,
+  "jsonl_file": "skills_v4_shard_m2_0044.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0044.sha256",
+  "sha256": "74d4cc8ce840e861ea61d03e198e2b8a2ea445c663abdce34df57bd117a40031",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:mohitagw15856/pm-claude-skills@37d4b5baaccd:plugins/pm-planning/skills/pricing-strategy/SKILL.md",
+    "gh:a5c-ai/babysitter@feb68abe397a:library/specializations/cli-mcp-development/skills/click-scaffolder/SKILL.md",
+    "gh:majiayu000/claude-skill-registry@07cd5d8057c8:skills/planning/make-req-trecek-useful-claude-skills/SKILL.md",
+    "gh:majiayu000/claude-skill-registry@07cd5d8057c8:skills/documents/agent-handoff-yarlson-claude-plugins/SKILL.md",
+    "gh:majiayu000/claude-skill-registry@07cd5d8057c8:skills/planning/plan-create-savvy-web-github-action-builde/SKILL.md",
+    "gh:modbender/skill-library-mcp@d9c8fe903b5b:data/pokecenter/SKILL.md",
+    "gh:majiayu000/claude-skill-registry-data@bdf69ad20809:development/shader-sdf/SKILL.md",
+    "gh:jiayaoqijia/cryptoskill@146fac024cac:skills/exchanges/okx-official-cex-bot/SKILL.md",
+    "gh:majiayu000/claude-skill-registry-data@bdf69ad20809:data/supabase-performance-tuning/SKILL.md",
+    "gh:VGrss/Acumen@19c20a2e0d8d:source/skills/features/SKILL.md",
+    "gh:unempyd/revenueos@63c3c91b5d8a:skills/growth/ads/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 44,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [],
+  "dedup_dropped": []
+}

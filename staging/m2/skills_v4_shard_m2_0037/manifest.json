@@ -1,0 +1,36 @@
+{
+  "shard_name": "skills_v4_shard_m2_0037",
+  "created_at": "2026-12-18T18:25:13Z",
+  "n_records": 2,
+  "total_token_count": 50415,
+  "truncated_count": 1,
+  "license_unknown_count": 0,
+  "jsonl_file": "skills_v4_shard_m2_0037.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0037.sha256",
+  "sha256": "266a92b6a2cc221b82e809aa774d6a97f5cc73c71e32f02126458aafb61d95cc",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:mukul975/Privacy-Data-Protection-Skills@9b2ef9eae161:plugins/privacy-skills-complete/skills/implementing-secure-multi-party-computation/SKILL.md",
+    "gh:ilanbm/kpopper@0d360ae45b41:skills/consolidate/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 37,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "kursku/skills",
+        "path": "frontend/polish/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/kursku/skills/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": []
+}

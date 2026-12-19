@@ -1,0 +1,107 @@
+{
+  "shard_name": "skills_v4_shard_m2_0073",
+  "created_at": "2026-12-18T19:11:50Z",
+  "n_records": 14,
+  "total_token_count": 41236,
+  "truncated_count": 0,
+  "license_unknown_count": 4,
+  "jsonl_file": "skills_v4_shard_m2_0073.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0073.sha256",
+  "sha256": "b92c498e4923938b993824d9d6ccefdeac03e1e5d5afa4c053b92c56465ce6a9",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:CraigHutchinson/Prism@f9a1cc43b793:.cursor/skills/prism/SKILL.md",
+    "gh:fabianferno/caas@8cefceedfd02:.cursor/skills/0g-depin/SKILL.md",
+    "gh:ansible-tmm/ansible-f1@b3bad3789319:.cursor/skills/billboards-and-demos/SKILL.md",
+    "gh:A1m233/agent-friend@f448d57a2ba8:.cursor/skills/maintain-agent-friend-guide/SKILL.md",
+    "gh:A1m233/agent-friend@f448d57a2ba8:.cursor/skills/clean-agent-friend-worktrees/SKILL.md",
+    "gh:hideokamoto/cwsweep@f74fcecf562f:.cursor/skills/aidlc-bugfix/SKILL.md",
+    "gh:illescasDaniel/todos-fastapi@08e685da573a:.cursor/skills/db-local-ops/SKILL.md",
+    "gh:CTNOriginals/GuildMessageProxy@f1210460aad2:.cursor/skills/explore-docs/SKILL.md",
+    "gh:que-passa/ShaderNoice@4fac87bbd200:.cursor/skills/define-tasks/SKILL.md",
+    "gh:hisptz/caps-app@f604783cd07f:.cursor/skills/speckit-tasks/SKILL.md",
+    "gh:jannekbuengener/Claire_de_Binare@0475bd09f187:.cursor/skills/cdb-batch-merge-conductor/SKILL.md",
+    "gh:drgaciw/rlm-base-dev-fork@1a20fd98d13f:.cursor/skills/decision-tables/SKILL.md",
+    "gh:weatherills/AJAS@64641f27e3c9:.cursor/skills/cs-build-feature/SKILL.md",
+    "gh:everyonesradio/algorhythm@20ebcba3967f:.cursor/skills/ml-best-practices/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 73,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "sumitaich1998/slavex",
+        "path": ".cursor/skills/jump/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/sumitaich1998/slavex/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "PsyNetDev/psynet-mirror",
+        "path": ".cursor/skills/announce-release/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/PsyNetDev/psynet-mirror/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "anas-yousef/pstack-grok",
+        "path": ".cursor/skills/wizard/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:anas-yousef/pstack-grok@3e5343a0b72f:.cursor/skills/wizard/SKILL.md",
+      "content_sha256": "bdf31d48211ea559878f95a4f344aeabf8d85897488ba564382bab0b000daac1",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "AD-Paladins/beaconator-web",
+        "path": ".cursor/skills/sdd-verify/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:AD-Paladins/beaconator-web@17562bc2ad43:.cursor/skills/sdd-verify/SKILL.md",
+      "content_sha256": "80a8cf05751ef5a6202dd8d15629710b81cc0a150981a15282583c513029eed0",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "fabioeducacross/DesignSystem-Vuexy",
+        "path": ".cursor/skills/xlsx/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:fabioeducacross/DesignSystem-Vuexy@7f1fd8a89cbc:.cursor/skills/xlsx/SKILL.md",
+      "content_sha256": "020ccdb5932257b66c638ec1157ea248d57fa52c8c01f1f68b559b5970c7df35",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "sudat/req-manager",
+        "path": ".cursor/skills/xlsx/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:sudat/req-manager@b2fcd1214504:.cursor/skills/xlsx/SKILL.md",
+      "content_sha256": "020ccdb5932257b66c638ec1157ea248d57fa52c8c01f1f68b559b5970c7df35",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "BlackLodgeLabs/cuebox",
+        "path": ".cursor/skills/wizard/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:BlackLodgeLabs/cuebox@b0ba30f19bd1:.cursor/skills/wizard/SKILL.md",
+      "content_sha256": "bdf31d48211ea559878f95a4f344aeabf8d85897488ba564382bab0b000daac1",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

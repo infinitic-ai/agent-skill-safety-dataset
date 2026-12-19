@@ -1,0 +1,76 @@
+{
+  "shard_name": "skills_v4_shard_m2_0140",
+  "created_at": "2026-12-19T05:27:16Z",
+  "n_records": 7,
+  "total_token_count": 48125,
+  "truncated_count": 0,
+  "license_unknown_count": 0,
+  "jsonl_file": "skills_v4_shard_m2_0140.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0140.sha256",
+  "sha256": "74a114899f0ea9d7ba970e50aacf30c9dd60f99dc122a610449a03f2b8caa6fc",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:JantonioFC/skillsbank@ca2a323c65f3:skills/finance-bundle/SKILL.md",
+    "gh:JantonioFC/skillsbank@ca2a323c65f3:skills/research-bundle/SKILL.md",
+    "gh:JantonioFC/skillsbank@ca2a323c65f3:skills/ra-qm-team-main/SKILL.md",
+    "gh:JantonioFC/skillsbank@ca2a323c65f3:skills/engineering-main/SKILL.md",
+    "gh:shengdabai/Tony-Claude-Code-Skills@982fea0e0425:skills/qa/SKILL.md",
+    "gh:miketung/bayes@46906d55333b:.claude/skills/bayes/SKILL.md",
+    "gh:shengdabai/Tony-Claude-Code-Skills@982fea0e0425:skills/cso/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 140,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "javimosch/supercli",
+        "path": "plugins/cargo-generate-new/skills/quickstart/SKILL.md",
+        "ref": "main"
+      },
+      "error": "root missing",
+      "details": [
+        "HTTP 404 for https://api.github.com/repos/javimosch/supercli/contents/plugins/cargo-generate-new/skills/quickstart/SKILL.md?ref=f920baaf4df025a380c2afa860c398f81dafa9aa: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+      ]
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "zby/llm-do",
+        "path": ".claude/skills/tasks-system/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:zby/llm-do@d86c686813ec:.claude/skills/tasks-system/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "zby/llm-do",
+        "path": "arscontexta/skills/tasks-system/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:zby/llm-do@d86c686813ec:arscontexta/skills/tasks-system/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "JantonioFC/skillsbank",
+        "path": "skills/ra-qm-team-bundle/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:JantonioFC/skillsbank@ca2a323c65f3:skills/ra-qm-team-bundle/SKILL.md",
+      "content_sha256": "4bc5c511aa480cb1979863d66825934d580e6f9070535f5fdcce6d2bb8d3309f",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0045"
+}

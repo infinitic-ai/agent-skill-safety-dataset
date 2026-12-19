@@ -1,0 +1,194 @@
+{
+  "shard_name": "skills_v4_shard_m2_0126",
+  "created_at": "2026-12-19T04:54:14Z",
+  "n_records": 18,
+  "total_token_count": 77870,
+  "truncated_count": 1,
+  "license_unknown_count": 6,
+  "jsonl_file": "skills_v4_shard_m2_0126.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0126.sha256",
+  "sha256": "a3c9dd088540879f18f1fc59e4510389d8dc5e939ea934b3d0dc0a15f0d242ac",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:lucianwhy/sharewhy@488247accbb4:skills/actp-push/SKILL.md",
+    "gh:shixianghua/OfficeCLI-Enhanced@25382af4fdcb:skills/officecli/SKILL.md",
+    "gh:GlobalFishingWatch/gfw-mcp-js@da90f18449cb:skills/gfw-mcp-js/SKILL.md",
+    "gh:ryvn-dev/no-misread@8037d6af4c6b:skills/no-misread/SKILL.md",
+    "gh:sahuno/igv-reports-skill@02b2e30e81b5:skills/igv-reports/SKILL.md",
+    "gh:winlem2024/workbuddy-skills@4a068a336637:skills/472-alipay-payment-integration-v3/SKILL.md",
+    "gh:luckyhegde6/edge-anomaly-system@94405f2c19d4:skills/cost-optimizer/SKILL.md",
+    "gh:QSOLKCB/CLAUDE-SKILLS-AGI@20d4e5dbfbf1:skills/maximum-intelligence/SKILL.md",
+    "gh:Choi-jae-min/tech-blog-post@7e7b8b6f500e:.codex/skills/tech-blog-post/SKILL.md",
+    "gh:marktantongco/opencode-accomplishments@3b1bf229e011:skills/find-skills/SKILL.md",
+    "gh:Mingwwww/edgeclaw-opc@4b4634cf035c:claude-code-main/src/skills/bundled/verify/SKILL.md",
+    "gh:kalosproo/campusfix@bbd1935d29d1:skill.md",
+    "gh:Jimmynycu/askback-skill@b42f9d71f422:.claude/skills/askback-teacher/SKILL.md",
+    "gh:pgermishuys/weave-fleet@fb30537fbec8:src/WeaveFleet.Api/bundled-skills/example-skill/SKILL.md",
+    "gh:shkey/skills@afc56c4eaf05:task-router/adapters/codex/skill/SKILL.md",
+    "gh:Peleke/brunnr@365b8c851959:skills/ax-rubric/skills/ax-rubric/SKILL.md",
+    "gh:odysseyalive/claude-workforce@28cd5fa00728:fixtures/scripts/journal-orig-missing/.claude/skills/demo/SKILL.md",
+    "gh:omkhalane/atlas@120da10f9f09:packages/browser/atlas-browser/src/browser_harness/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 126,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "isaacrowntree/deflicker-runner",
+        "path": ".claude/skills/deflicker/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/isaacrowntree/deflicker-runner/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "dglijin-oss/chinese-metaphysics-skills",
+        "path": "self-reflection/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:dglijin-oss/chinese-metaphysics-skills@2542ead6adb2:self-reflection/SKILL.md",
+      "content_sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "GitCoder052023/OpenAgent",
+        "path": "src/tools/browser-harness/skills/browser-harness/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:GitCoder052023/OpenAgent@a89ad7bce27b:src/tools/browser-harness/skills/browser-harness/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "marktantongco/opencode-os",
+        "path": "skills/jobs-to-be-done/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:marktantongco/opencode-os@75d286671c4f:skills/jobs-to-be-done/SKILL.md",
+      "content_sha256": "2f73349cfc4630255319c6c8dfc1b46a8996ace9d14d8e07563b165915918ec2",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "marktantongco/opencode-accomplishments",
+        "path": "skills/jobs-to-be-done/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:marktantongco/opencode-accomplishments@3b1bf229e011:skills/jobs-to-be-done/SKILL.md",
+      "content_sha256": "2f73349cfc4630255319c6c8dfc1b46a8996ace9d14d8e07563b165915918ec2",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "jkstudio99/typetojson",
+        "path": ".claude/skills/refactor/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:jkstudio99/typetojson@2fca8cd56a8b:.claude/skills/refactor/SKILL.md",
+      "content_sha256": "0f5299bdacc8f24f3986bdd94761a3d1a109275c5b7e3a035f0809feecc511aa",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "jkstudio99/launchly",
+        "path": ".claude/skills/refactor/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:jkstudio99/launchly@a10bf067edd4:.claude/skills/refactor/SKILL.md",
+      "content_sha256": "0f5299bdacc8f24f3986bdd94761a3d1a109275c5b7e3a035f0809feecc511aa",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Stasshe/chezmoi",
+        "path": "dot_claude/skills/drawio/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Stasshe/chezmoi@3a74f484c761:dot_claude/skills/drawio/SKILL.md",
+      "content_sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "ngdletrung/JKAI-Zenith",
+        "path": "files/OfficeCLI-main/skills/officecli/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:ngdletrung/JKAI-Zenith@571327a911ec:files/OfficeCLI-main/skills/officecli/SKILL.md",
+      "content_sha256": "51e5cba874c5a2ce71c3adf50602abec67bd6e4231d0c666d98eb27a219af837",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "guiselig/Figurinhas-Trader",
+        "path": ".claude/skills/obra-superpowers/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:guiselig/Figurinhas-Trader@ecd092ff2b21:.claude/skills/obra-superpowers/SKILL.md",
+      "content_sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "guiselig/Figurinhas-Trader",
+        "path": ".claude/skills/playwright-skill/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:guiselig/Figurinhas-Trader@ecd092ff2b21:.claude/skills/playwright-skill/SKILL.md",
+      "content_sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "PaulDuvall/adlc-security-reviewer",
+        "path": "examples/ticket-reader/skills/read-tickets/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:PaulDuvall/adlc-security-reviewer@03bff0a07757:examples/ticket-reader/skills/read-tickets/SKILL.md",
+      "content_sha256": "f1ea990ce0259ee3fad658780765464f82b58b280a0bbbc6b1739d5885aeabdb",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "sciknow-io/alhazen-skill-deep-research",
+        "path": "skills/dismech-notebook/skills/dismech-notebook/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:sciknow-io/alhazen-skill-deep-research@6587bd89d16c:skills/dismech-notebook/skills/dismech-notebook/SKILL.md",
+      "content_sha256": "2e89d7bbf10b7fd26854cf2f0f792b9f03578136a347e6c22a07ee377f1af641",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "PaulDuvall/adlc-security-reviewer",
+        "path": "examples/ticket-reader-faults/skills/read-tickets/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:PaulDuvall/adlc-security-reviewer@03bff0a07757:examples/ticket-reader-faults/skills/read-tickets/SKILL.md",
+      "content_sha256": "f1ea990ce0259ee3fad658780765464f82b58b280a0bbbc6b1739d5885aeabdb",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "leduxro-prog/erp-dashboard",
+        "path": ".claude/skills/claude-scientific-skills/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:leduxro-prog/erp-dashboard@6a943e1ac699:.claude/skills/claude-scientific-skills/SKILL.md",
+      "content_sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0031"
+}

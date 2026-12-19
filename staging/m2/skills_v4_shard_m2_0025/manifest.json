@@ -1,0 +1,101 @@
+{
+  "shard_name": "skills_v4_shard_m2_0025",
+  "created_at": "2026-12-18T18:18:06Z",
+  "n_records": 23,
+  "total_token_count": 40738,
+  "truncated_count": 0,
+  "license_unknown_count": 8,
+  "jsonl_file": "skills_v4_shard_m2_0025.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0025.sha256",
+  "sha256": "e74e571a0938836e72e41f42b55714f5f59d6ef00b6e7373e8bdc1a4a8fbb573",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:MVPavan/via@34c9afbd981a:.claude/skills/check-invariants/SKILL.md",
+    "gh:lucasacoutinho/taskmem@71c7f38a6eab:assets/skills/taskmem/SKILL.md",
+    "gh:marselo-4/TotAuto@3010257e0c35:.claude/skills/r3f-materials/SKILL.md",
+    "gh:privatelocalai/omnipost@d48a094c8dd5:skills/kuaishou-upload/SKILL.md",
+    "gh:lza6/Armor-piercing-system-prompts@d69096e239f2:03-\u9006\u5411\u5de5\u7a0b/analyzing-packed-malware-with-upx-unpacker/SKILL.md",
+    "gh:esoteria-hq/atlas@63c4ee25cb2a:.claude/skills/formal-page-screen/SKILL.md",
+    "gh:YYC-Cube/YYC3-AI-Agent-Archive@2379e1cc5268:skills-hub/community/tencent-news/SKILL.md",
+    "gh:SomtoUgeh/somto-dev-toolkit@2476764565d5:skills/blog-post-writer/SKILL.md",
+    "gh:reblocke/stewart-light@f277cac54801:.agents/skills/docs-sync/SKILL.md",
+    "gh:jcasnellie69/homelab-config@2e86184e114f:.mcpjam/skills/context-map/SKILL.md",
+    "gh:jalnaga/JalKnowledge@98e7c3272397:skills/project-maintenance/SKILL.md",
+    "gh:chiefxai/attendance-call-service@f5dec85557f1:skills/push-main/SKILL.md",
+    "gh:ahang1598/doubao-workbuddy-qwenwork-skills@780932af690b:workbuddy/official_experts/plugins/godot-mcp/skills/godot-dev/level-2-modules/player-system/SKILL.md",
+    "gh:shivamchopra7/claude-skill-directory@4eef67c9d815:skills/data/survey-sdk-audit/SKILL.md",
+    "gh:alebairos/sheet-exp-host@3fa8ff9cead5:.codex/skills/next/SKILL.md",
+    "gh:benmonopoli/open-recruit@605d6186e428:skills/marketing-hiring/marketing-hiring-seo-organic-search/SKILL.md",
+    "gh:RUS-TICurtis/Match_Maker_RenamHer@1b808c1e3ac8:.agent/git-pr-workflows-onboard/SKILL.md",
+    "gh:errorproofdev/skills@2498b64acce4:plugins/data/skills/statsmodels/SKILL.md",
+    "gh:denial-web/clawguard@bd3e655d60db:examples/metadata-mismatch-skill/SKILL.md",
+    "gh:anujgupta19/RunningWrapped@d6ee0417978f:.claude/skills/explain/SKILL.md",
+    "gh:shivamchopra7/claude-skill-directory@4eef67c9d815:skills/domains/distress-screening/SKILL.md",
+    "gh:jedafe/japa@dc646ad00eb8:.claude/skills/jc-control-develop/SKILL.md",
+    "gh:luokai0/ai-agent-skills-by-luo-kai@0b9a51a3dee7:skills/all skills/21-external-registries/03-agent-skills-hub/c4-container/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 25,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "lina-system/lina",
+        "path": "library/skills/macrothink/SKILL.md",
+        "ref": "main"
+      },
+      "error": "root missing",
+      "details": [
+        "HTTP 404 for https://api.github.com/repos/lina-system/lina/contents/library/skills/macrothink/SKILL.md?ref=be82e514886faaeaa0460efc1326477199a69a30: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+      ]
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "altrupets/monorepo",
+        "path": "skills/flutter/firebase/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:altrupets/monorepo@693b8c6bcfcb:skills/flutter/firebase/SKILL.md",
+      "content_sha256": "6fe5427604d7085b0fdc0b0de53754d0b6e8ee344e09822fc4b4e73cf4e45155",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "vertivolatam/monorepo",
+        "path": "skills/flutter/firebase/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:vertivolatam/monorepo@f39288a41b8f:skills/flutter/firebase/SKILL.md",
+      "content_sha256": "6fe5427604d7085b0fdc0b0de53754d0b6e8ee344e09822fc4b4e73cf4e45155",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "NagareNegishi/DJ-App",
+        "path": ".claude/skills/session-start/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:NagareNegishi/DJ-App@b225c2d84573:.claude/skills/session-start/SKILL.md",
+      "content_sha256": "6eac9688d5797d583ed0a9148ac4bc14257b549982e80ee7324f47fab51705a9",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "MohamadJoumaa/Direct",
+        "path": ".cursor/skills/vercel-optimize/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:MohamadJoumaa/Direct@af59da835728:.cursor/skills/vercel-optimize/SKILL.md",
+      "content_sha256": "95ae2683b30d892d165af92a350c5628b68106f395a59b448857b654e306ed91",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

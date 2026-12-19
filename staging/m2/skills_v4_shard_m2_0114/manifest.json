@@ -1,0 +1,169 @@
+{
+  "shard_name": "skills_v4_shard_m2_0114",
+  "created_at": "2026-12-19T04:48:50Z",
+  "n_records": 9,
+  "total_token_count": 45856,
+  "truncated_count": 0,
+  "license_unknown_count": 2,
+  "jsonl_file": "skills_v4_shard_m2_0114.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0114.sha256",
+  "sha256": "9396de5c8e66e65363d75b1fc7c547cdcba17bb4e71cb5f2b4c79f9769c9ceae",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:cvs-health/ios-swiftui-accessibility-techniques@8cedec66d459:.claude/skills/ios-swiftui-accessibility/SKILL.md",
+    "gh:sonpiaz/watch-cli@06beafb7e64e:skills/watch-cli/SKILL.md",
+    "gh:databricks/cli@5d8ecaa5a7fb:acceptance/cmd/skills/search/experimental-release/experimental/pipeline-bare/SKILL.md",
+    "gh:hubeiqiao/apple-bento-grid@399a3fa184cd:skills/apple-bento-grid/SKILL.md",
+    "gh:slidesk/slidesk@0eb06bb4c10c:claude/skills/slidesk/SKILL.md",
+    "gh:IIIIQIIII/claude-code@489ebd116d21:src/skills/bundled/verify/SKILL.md",
+    "gh:soyenriquerocha/maia-skill@0b9c853ea1f9:.claude/skills/investment-analysis/SKILL.md",
+    "gh:string-os/string@5426bda1a1e4:apps/string-os.org/content/skill.md",
+    "gh:tenequm/memegen-rs@852bd1316896:SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 114,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "agenticnotetaking/eidos",
+        "path": "skills/challenge/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/agenticnotetaking/eidos/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "agenticnotetaking/eidos",
+        "path": "skills/reference/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/agenticnotetaking/eidos/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "agenticnotetaking/eidos",
+        "path": "skills/coherence/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/agenticnotetaking/eidos/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "agenticnotetaking/eidos",
+        "path": "skills/true-name/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/agenticnotetaking/eidos/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "agenticnotetaking/eidos",
+        "path": "skills/brainstorm/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/agenticnotetaking/eidos/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "agenticnotetaking/eidos",
+        "path": "skills/fresh-eyes/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/agenticnotetaking/eidos/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "agenticnotetaking/eidos",
+        "path": "skills/experiment/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/agenticnotetaking/eidos/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "agenticnotetaking/eidos",
+        "path": "skills/faildetect/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/agenticnotetaking/eidos/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "agenticnotetaking/eidos",
+        "path": "skills/code-review/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/agenticnotetaking/eidos/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "agenticnotetaking/eidos",
+        "path": "skills/plan-review/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/agenticnotetaking/eidos/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "agenticnotetaking/eidos",
+        "path": "skills/architecture/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/agenticnotetaking/eidos/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "agenticnotetaking/eidos",
+        "path": "skills/writing-style/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/agenticnotetaking/eidos/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "agenticnotetaking/eidos",
+        "path": "skills/research-deep/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/agenticnotetaking/eidos/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "agenticnotetaking/eidos",
+        "path": "skills/plan-continue/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/agenticnotetaking/eidos/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "CHSZLab/AgenticAlgorithmEngineering",
+        "path": "skills/aae/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:CHSZLab/AgenticAlgorithmEngineering@af40c30bd76c:skills/aae/SKILL.md",
+      "content_sha256": "8c6745f9bb31daca48ebaefc4822595fa4ebbb04d236026e526282763a5c1418",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "IIIIQIIII/claude-code",
+        "path": "src/skills/bundled/claude-api/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:IIIIQIIII/claude-code@489ebd116d21:src/skills/bundled/claude-api/SKILL.md",
+      "content_sha256": "45cce15f29ae299b19ee58489bff1c036206532213ea3c07472759bde8985e40",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0019"
+}

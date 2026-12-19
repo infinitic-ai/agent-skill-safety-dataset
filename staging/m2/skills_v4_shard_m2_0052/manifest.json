@@ -1,0 +1,72 @@
+{
+  "shard_name": "skills_v4_shard_m2_0052",
+  "created_at": "2026-12-18T18:33:12Z",
+  "n_records": 19,
+  "total_token_count": 47728,
+  "truncated_count": 0,
+  "license_unknown_count": 13,
+  "jsonl_file": "skills_v4_shard_m2_0052.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0052.sha256",
+  "sha256": "e4ae48ad783fb9b8298e69dceb6324435b2d0a15e5d5ad49cc7f1968da425b64",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:Elogic360/software-factory@f6a5a30cd0f4:integrations/ecc/docs/zh-CN/skills/rust-testing/SKILL.md",
+    "gh:NeuralBlitz/ncx@687d1e00fc7c:buggy/ncx/.opencode/skills/practical-biochemistry-interpretation/SKILL.md",
+    "gh:mrkingsleyobi/jobnaut@622c140fd610:.claude/skills/agentdb-memory-patterns/SKILL.md",
+    "gh:h3y6e/agent-skills@916f4b6143e7:.vendor/skills/google-labs-code-extract-static-html/SKILL.md",
+    "gh:NeuralBlitz/ncx@687d1e00fc7c:buggy/ncx/.opencode/skills/temporal-photonics-engineering-estimation/SKILL.md",
+    "gh:saswatdutta1310/Anti-Skills@518d84484261:skills/health-science/oral-health-analyzer/SKILL.md",
+    "gh:alex-jojo/3@d6ed6c1db875:skills/8b skill/skillopt/multi_select/GB02/SKILL.md",
+    "gh:MuharremTozan/Agentic-Duel@918809d64771:.agents/skills/unity-interaction/SKILL.md",
+    "gh:JHamidun/antigravity-config-pack@4e11b6cce80c:antigravity-bridge/skills/review-animations/SKILL.md",
+    "gh:borys-t-majewski/ai_devs_4_training@8a492db44605:skills/coordinate_per_city/skill.md",
+    "gh:Solizardking/skillhub-main@552b75bd96ac:public/api/skills/nvidia/nemo-mbridge-perf-moe-hardware-configs/SKILL.md",
+    "gh:v1truv1us/anthropic-plugin-converter@69e89c884d01:anthropic-plugins/frontend-design/SKILL.md",
+    "gh:nrj5k/dftracer-agents@26be0df324bd:dftracer-agents/agents/.agents/skills/dftracer-install/SKILL.md",
+    "gh:David-Li0406/meta-skill-evloving@ca3a33562898:skill-flow/data/skills-refined-36k/skillsmp/convex-components/SKILL.md",
+    "gh:NeuralBlitz/Agent-Gateway@25033186c4da:agent-gateway/skills/user/applied-computer-graphics-classification/SKILL.md",
+    "gh:shivamchopra7/claude-skill-directory@4eef67c9d815:skills/quality/moai-foundation-quality-hnabyz-bot-mcp-agent-server/SKILL.md",
+    "gh:EyesLight6/sopitas@b176ce6d32ae:sopitas/.agents/skills/pest-testing/SKILL.md",
+    "gh:David-Li0406/meta-skill-evloving@ca3a33562898:skill-flow/data/skills-refined-autoskill-36k/skillsmp/graph-easy/SKILL.md",
+    "gh:fahadaldoseri/mda-marine-system@70c070c279c2:skills/html-video-production/references/hyperframes-registry/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 52,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "Peter-code-bot/PROJECT-VICINO",
+        "path": ".bob/skills/capacitor-push-notifications/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Peter-code-bot/PROJECT-VICINO/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "ITlusions/ITL.Claude.PluginMarketplace",
+        "path": "plugins/nexustrade-plugin/skills/nexustrade-cli/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/ITlusions/ITL.Claude.PluginMarketplace/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "NeuralBlitz/buggy",
+        "path": "ncx/.opencode/skills/fluid-mechanics-optimization-advanced/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:NeuralBlitz/buggy@1c1305409da9:ncx/.opencode/skills/fluid-mechanics-optimization-advanced/SKILL.md",
+      "content_sha256": "d539e185cb30e73ab2f86f230259976b07b4c56d2a73043c749e77b64d4ee588",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

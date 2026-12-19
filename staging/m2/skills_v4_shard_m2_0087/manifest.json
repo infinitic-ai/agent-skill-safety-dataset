@@ -1,0 +1,165 @@
+{
+  "shard_name": "skills_v4_shard_m2_0087",
+  "created_at": "2026-12-18T19:19:57Z",
+  "n_records": 12,
+  "total_token_count": 53121,
+  "truncated_count": 0,
+  "license_unknown_count": 8,
+  "jsonl_file": "skills_v4_shard_m2_0087.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0087.sha256",
+  "sha256": "35c1bb17fc322e17abd68e851c6929e3171e1e2f8f656d9df9061d7a2a02716a",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:osoka34/hft_challenge_500ms@7a269158a664:.cursor/skills/hft-group-select/SKILL.md",
+    "gh:KIHOKIL/MyWiki@71957b968a53:.cursor/skills/pi-history-ingest/SKILL.md",
+    "gh:WenchuanLiliZhao/argo@3ec5a05e73ea:.cursor/skills/skills-for-real-engineers/productivity/teach/SKILL.md",
+    "gh:meleantonio/bac-starter@53ed2e4017f4:.cursor/skills/github-swarm-orchestration/SKILL.md",
+    "gh:makemoney2023/abracadabra@a874417cb217:.cursor/skills/community/openmontage/.agents/skills/video-understand/SKILL.md",
+    "gh:makemoney2023/queenlynch@3b77e8052cf1:.cursor/skills/claude-skills/community/awesome-claude-corporate-skills/02-finance-accounting/model-update/SKILL.md",
+    "gh:makemoney2023/queenlynch@3b77e8052cf1:.cursor/skills/claude-skills/community/awesome-claude-corporate-skills/07-operations/meeting-insights-analyzer/SKILL.md",
+    "gh:madhon/flake@06b5414c75cd:.cursor/skills/test-analysis-extensions/SKILL.md",
+    "gh:basellm/llm-metadata@b00fc75cdc8a:.cursor/skills/maintain-tick/SKILL.md",
+    "gh:Kanevry/session-orchestrator@32effe737ec6:.cursor/skills/brainstorm/SKILL.md",
+    "gh:medevs/smart-portfolio@c1ee742eabbf:.cursor/skills/interrogate/SKILL.md",
+    "gh:sinhong2011/TraderMemos@25d433b37f9c:.cursor/skills/reui/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 87,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "Hernandesjunio/Lotofacil-IA",
+        "path": ".cursor/skills/lotofacil-spec-driven-slice-executor/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Hernandesjunio/Lotofacil-IA/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Yamang02/YamangDesign",
+        "path": ".cursor/skills/creative-design-brainstorm/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Yamang02/YamangDesign/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "madhon/ReactiveETL",
+        "path": ".cursor/skills/test-analysis-extensions/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/madhon/ReactiveETL/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "madhon/transactionalfilemgr",
+        "path": ".cursor/skills/test-analysis-extensions/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/madhon/transactionalfilemgr/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "madhon/vehicleregistrationservice",
+        "path": ".cursor/skills/test-analysis-extensions/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/madhon/vehicleregistrationservice/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "vishiri/fantasia-archive",
+        "path": ".cursor/skills/fantasia-sqlite-main/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/vishiri/fantasia-archive/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Asymmetric-al/core",
+        "path": ".cursor/skills/pr-review-canvas/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Asymmetric-al/core/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "projeyoneti/proje.ai",
+        "path": ".cursor/skills/gsd-join-discord/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:projeyoneti/proje.ai@61c66660b461:.cursor/skills/gsd-join-discord/SKILL.md",
+      "content_sha256": "f64252add6cb576da89d0a6c27b3d81af82cdcb49dbbaee37cecdebe5ba9cedf",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "thaisonho/nunti-backend",
+        "path": ".cursor/skills/gsd-join-discord/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:thaisonho/nunti-backend@70d998ce62ff:.cursor/skills/gsd-join-discord/SKILL.md",
+      "content_sha256": "f64252add6cb576da89d0a6c27b3d81af82cdcb49dbbaee37cecdebe5ba9cedf",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Zohaib-Saleem/Project-GamingEngine-Anime-School",
+        "path": ".cursor/skills/console-clear-logs/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Zohaib-Saleem/Project-GamingEngine-Anime-School@e16040ff127b:.cursor/skills/console-clear-logs/SKILL.md",
+      "content_sha256": "62a0fb0d5ec925644cbcc7214d57c9b6ed05683d461cb55a7cca0eb3b7a0676c",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Zohaib-Saleem/Project-GamingEngine-Anime-School",
+        "path": ".cursor/skills/assets-shader-list-all/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Zohaib-Saleem/Project-GamingEngine-Anime-School@e16040ff127b:.cursor/skills/assets-shader-list-all/SKILL.md",
+      "content_sha256": "434c4501a2ebf768fc9ca515be3b0344c44502e5a6256a1812937a26d5d49bd0",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "makemoney2023/strongfoam",
+        "path": ".cursor/skills/claude-skills/community/awesome-claude-corporate-skills/02-finance-accounting/model-update/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:makemoney2023/strongfoam@cdce1a5858e1:.cursor/skills/claude-skills/community/awesome-claude-corporate-skills/02-finance-accounting/model-update/SKILL.md",
+      "content_sha256": "d1fdb72925a4085777b7967737959d80dc533cbcd350ba0100638e09166820c3",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "makemoney2023/strongfoam",
+        "path": ".cursor/skills/claude-skills/community/awesome-claude-corporate-skills/07-operations/meeting-insights-analyzer/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:makemoney2023/strongfoam@cdce1a5858e1:.cursor/skills/claude-skills/community/awesome-claude-corporate-skills/07-operations/meeting-insights-analyzer/SKILL.md",
+      "content_sha256": "c639c0fc10a84225ba117ec5561f8cca1325c8d739fd0ac169b5a6dca6a0d071",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "madhon/IdentityServerDemo",
+        "path": ".cursor/skills/test-analysis-extensions/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:madhon/IdentityServerDemo@194559cd7cba:.cursor/skills/test-analysis-extensions/SKILL.md",
+      "content_sha256": "6e543453e8e940fc78e33fc583e89e086d226f1670aa14c7d3434d1bcd388e66",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

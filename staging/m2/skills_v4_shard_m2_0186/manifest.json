@@ -1,0 +1,52 @@
+{
+  "shard_name": "skills_v4_shard_m2_0186",
+  "created_at": "2026-12-19T06:41:23Z",
+  "n_records": 6,
+  "total_token_count": 78974,
+  "truncated_count": 1,
+  "license_unknown_count": 2,
+  "jsonl_file": "skills_v4_shard_m2_0186.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0186.sha256",
+  "sha256": "18247b29ef426c06d885fd0d70cbc06a4821c4d24b6e5c7c8f4a1ec5d7299698",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:shengdabai/Tony-Claude-Code-Skills@982fea0e0425:skills/design-review/SKILL.md",
+    "gh:SummerEngine/summer@1980257964b8:scripts/generate-registry/fixtures/alias-collision/library/skills/second-skill/SKILL.md",
+    "gh:iyaki/specralph@8daa1cbb6eb7:.agents/skills/specralph-prompts/SKILL.md",
+    "gh:stephancill/lorem-ipsum-api@7c8726b886c3:static/SKILL.md",
+    "gh:atareao/crypta@788340fa9492:.opencode/skills/crypta/SKILL.md",
+    "gh:ssttkkl/finance-tracker@199065fe97ed:SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 186,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "jbohnslav/kingdom",
+        "path": "src/kingdom/skill/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/jbohnslav/kingdom/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "skytiger6724/qwen-skills",
+        "path": "compress/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:skytiger6724/qwen-skills@87d5b1ee7072:compress/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0091"
+}

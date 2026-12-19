@@ -1,0 +1,53 @@
+{
+  "shard_name": "skills_v4_shard_m2_0078",
+  "created_at": "2026-12-18T19:14:17Z",
+  "n_records": 8,
+  "total_token_count": 41066,
+  "truncated_count": 0,
+  "license_unknown_count": 3,
+  "jsonl_file": "skills_v4_shard_m2_0078.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0078.sha256",
+  "sha256": "f54355e37b91920428a39ccfe6eda877f3a765017222d9fc0e4c02dee8ff0440",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:grantl1274/ECC_@9e266d68b918:.cursor/skills/python-testing/SKILL.md",
+    "gh:darthlinuxer/Agentic-Skills@6fe7e0e2ba2e:.cursor/skills/frontend-design/SKILL.md",
+    "gh:mberetvas/mealpreppers@2254688a6f5f:.cursor/skills/hydra/SKILL.md",
+    "gh:stanislavus/agentic-setup@47a31268ee4a:.cursor/skills/gsd-join-discord/SKILL.md",
+    "gh:nitra/7n-test@24f54d4c6897:.cursor/skills/n-taze/SKILL.md",
+    "gh:wesleyspo/Vision@2eadd7f17d1f:.cursor/skills/vision-model-eval/SKILL.md",
+    "gh:alimtvnetwork/core-v9@6ce3db9bd351:.cursor/skills/release-management/skill.md",
+    "gh:fusionfx1/anajuna.bolt@d1ec6c883ecd:.cursor/skills/graphify/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 78,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "doanson44/ThaiX",
+        "path": ".cursor/skills/create-feature/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/doanson44/ThaiX/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "alimtvnetwork/scripts-fixer-v20",
+        "path": ".cursor/skills/release-management/skill.md",
+        "ref": "main"
+      },
+      "id": "gh:alimtvnetwork/scripts-fixer-v20@10c7f3a57ae2:.cursor/skills/release-management/skill.md",
+      "content_sha256": "f2ac5b5ec2fdfb370dd5e50f96e46d554bd78d638888f818c23f7b94e57b2f56",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "shard_name": "skills_v4_shard_m2_0042",
+  "created_at": "2026-12-18T18:27:27Z",
+  "n_records": 11,
+  "total_token_count": 42275,
+  "truncated_count": 0,
+  "license_unknown_count": 5,
+  "jsonl_file": "skills_v4_shard_m2_0042.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0042.sha256",
+  "sha256": "77100bcd1cbaf9277324a206cd137878a6deb8598d37b89b09353097781f0357",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:B4san/AC-framework@1a5a4a359cc4:framework/web_development/.kimi/skills/error-handling-patterns/SKILL.md",
+    "gh:vincentagwu/deutsches-recht-slim@70d2f1784108:handelsvertreterrecht/skills/einstweiliger-rechtsschutz/SKILL.md",
+    "gh:chen-yu-hao/codex-web@60f5ea7f8b4a:components/skills/ai-research/emerging-techniques-speculative-decoding/SKILL.md",
+    "gh:time-ofourlife/OCEAN-OF-NMIXX@16e0426a6e3f:.codex_tmp/frontend-design/SKILL.md",
+    "gh:Mr-Nobody-Anonymous/All-skills@19a7ca6e2556:awesome_skills/architecture/architecture-decision-records/SKILL.md",
+    "gh:Endsi3g/The-Uprising--Screenrecorder-@4a7b7fdc52a4:skills/skills/startup-business-analyst-market-opportunity/SKILL.md",
+    "gh:chaichoong/leadership-dashboard@ebe558cf1efd:.claude/skills/build-feature/SKILL.md",
+    "gh:shivamchopra7/claude-skill-directory@4eef67c9d815:skills/other/paid-ads-tiktok-nowork-studio-notfair-plugin-2/SKILL.md",
+    "gh:SeaXen/agentskills@1e037f4e6e2b:library/k-dense-ai-scientific-agent-skills/skills/paperclip/SKILL.md",
+    "gh:Al-mizan/agent-skill-poisoning@7dd333dda57e:datasets/multilingual_v1/skills/EN-MCPT-0314/v2.0.0/SKILL.md",
+    "gh:Panopticon-AB/WarRoom@4388c0cf786f:scratch/awesome-skills/skills/cc-skill-coding-standards/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 42,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "sisibeloved/cpython-optimize-skill",
+        "path": "plugins/cpython-optimize-skill/skills/workflow-feature-driven-optimization/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/sisibeloved/cpython-optimize-skill/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Jiachen-T-Wang/curation-bench-pro",
+        "path": "curation-bench/skills/data-selection/influence-functions-in-deep-learning-arxiv-2002-08484v3/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Jiachen-T-Wang/curation-bench-pro/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "GaneshNair007/ibm-x-quantum-computing-",
+        "path": ".agent/skills/error-debugging-multi-agent-review/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:GaneshNair007/ibm-x-quantum-computing-@5d6a234a62ad:.agent/skills/error-debugging-multi-agent-review/SKILL.md",
+      "content_sha256": "c6f8811aeb4bebea9bf8b1cb8c02d3faf094b30bb4d2011aa401849d95057849",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "HKDevLoops/buddysaradhi",
+        "path": ".agent/skills/error-debugging-multi-agent-review/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:HKDevLoops/buddysaradhi@3caef7ac1a6f:.agent/skills/error-debugging-multi-agent-review/SKILL.md",
+      "content_sha256": "c6f8811aeb4bebea9bf8b1cb8c02d3faf094b30bb4d2011aa401849d95057849",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

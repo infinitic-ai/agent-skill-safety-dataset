@@ -99,7 +99,7 @@ Track a **token budget per shard** (sum of per-record `token_count`).
 8. **Shard + checksum** — JSONL shards with token budgets and SHA-256 manifests.
 9. **Drive upload** — staging sync for the team; GitHub stays lean.
 
-Collectors live under `collectors/` — see `collectors/README.md`, `docs/M0.md`, and `docs/M1.md`. **Do not** run unbounded mass downloads from CI or laptops without an explicit ops plan and rate-limit budget.
+Collectors live under `collectors/` — see `collectors/README.md`, `docs/M0.md`, `docs/M1.md`, and `docs/M2.md`. **Do not** run unbounded mass downloads from CI or laptops without an explicit ops plan and rate-limit budget.
 
 ## Milestones (track tokens)
 
@@ -107,7 +107,7 @@ Collectors live under `collectors/` — see `collectors/README.md`, `docs/M0.md`
 |---|---|---|
 | M0 | smoke | Option C tooling + tiny sample shard (`docs/M0.md`) |
 | M1 | **1M** | Discover + multi-shard Option C + first Drive staging (`docs/M1.md`) |
-| M2 | **10M** | Broader GitHub SKILL.md coverage; caps/metrics stable |
+| M2 | **10M** | Partitioned discover + combined staging ≥10M tokens (**in progress** — audit/drive) |
 | M3 | **100M** | Audit sampling at scale; review truncation rates |
 | M4 | **1B** | Scale under locked caps; frozen eval held out |
 
@@ -133,7 +133,8 @@ Collectors live under `collectors/` — see `collectors/README.md`, `docs/M0.md`
 - [x] Structure validator for skill packages (`validate_v4.py`)
 - [x] Shard writer + checksum manifest (+ M1 multi-shard / Drive staging notes)
 - [ ] Freeze first eval split before large labeling runs
-- [ ] M1 ~1M token batch staged to Google Drive
+- [x] M1 ~1M token batch staged to Google Drive (`staging/m1/`)
+- [x] M2 ~10M collect + heuristic draft labels (`staging/m2/`, `docs/M2.md`, `docs/LABELING.md`)
 
 ## References
 

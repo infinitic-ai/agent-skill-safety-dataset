@@ -1,0 +1,125 @@
+{
+  "shard_name": "skills_v4_shard_m2_0107",
+  "created_at": "2026-12-19T04:41:40Z",
+  "n_records": 18,
+  "total_token_count": 41416,
+  "truncated_count": 0,
+  "license_unknown_count": 14,
+  "jsonl_file": "skills_v4_shard_m2_0107.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0107.sha256",
+  "sha256": "b7f96a5a715ef8f5beecec00ae5c35a293d7011df3a0244ff8334ca3cef9456e",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:ulrichlehner/portfolio-lens@abb23b68d85b:.agents/skills/testing/SKILL.md",
+    "gh:ulrichlehner/portfolio-lens@abb23b68d85b:.agents/skills/maintain/SKILL.md",
+    "gh:willjsw/harness@28271e26e398:packs/housekeeping/SKILL.md",
+    "gh:kiloloop/oacp-skills@ea78d5cce020:skills/review-loop-author/claude/SKILL.md",
+    "gh:kiloloop/oacp-skills@ea78d5cce020:skills/org-memory-synthesis/claude/SKILL.md",
+    "gh:valohai/valohai-skills@c9504e38572e:valohai-parameters/skills/SKILL.md",
+    "gh:valohai/valohai-skills@c9504e38572e:valohai-design-pipelines/skills/SKILL.md",
+    "gh:Getty/skilletor@dc9979a51469:conformance/cases/255-plugin-into-drift/project/skills/old/SKILL.md",
+    "gh:Vicliu1213/cosmic-ai.uk@7163265221f9:skills/hermes/S11_\u6697\u80fd\u91cf\u7206\u7834/SKILL.md",
+    "gh:Vicliu1213/cosmic-ai.uk@7163265221f9:skills/hermes/S13_\u56e0\u679c\u94fe\u65ad\u88c2/SKILL.md",
+    "gh:AdrichDev/nexus@b33984e17e1b:knowledge/awesome-copilot/_ejemplo/SKILL.md",
+    "gh:Vicliu1213/cosmic-ai.uk@7163265221f9:skills/hermes/S09_\u7eb3\u7c73\u8702\u7fa4\u653b\u51fb/SKILL.md",
+    "gh:Vicliu1213/cosmic-ai.uk@7163265221f9:skills/hermes/S45_\u73b0\u5b9e\u89c4\u5219\u91cd\u5199/SKILL.md",
+    "gh:Vicliu1213/cosmic-ai.uk@7163265221f9:skills/hermes/S29_\u95ee\u9898\u6eb6\u89e3\u5f15\u64ce/SKILL.md",
+    "gh:Vicliu1213/cosmic-ai.uk@7163265221f9:skills/hermes/S47_\u68a6\u5883\u73b0\u5b9e\u6295\u5f71/SKILL.md",
+    "gh:lukebaze/open-clawx-code@0740919411f6:.claude/skills/fix/SKILL.md",
+    "gh:Vicliu1213/cosmic-ai.uk@7163265221f9:skills/hermes/S56_\u5668\u5b98\u8d85\u4eba\u7c7b\u5347\u7ea7/SKILL.md",
+    "gh:Vicliu1213/cosmic-ai.uk@7163265221f9:skills/hermes/S51_\u5b87\u5b99\u7ea7\u767e\u4e07\u5907\u4efd/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 107,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "kbarbel640-del/skills",
+        "path": "skills/rdosec/tmux-2/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:kbarbel640-del/skills@e7e336ac628c:skills/rdosec/tmux-2/SKILL.md",
+      "content_sha256": "f2ca1bb6c7e907d06dafe4687e579fce76b37e4e93b7605022da52e6ccc26fd2",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Trompetilla/Skills",
+        "path": "skills/rdosec/tmux-2/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Trompetilla/Skills@a4277979986e:skills/rdosec/tmux-2/SKILL.md",
+      "content_sha256": "f2ca1bb6c7e907d06dafe4687e579fce76b37e4e93b7605022da52e6ccc26fd2",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "k20050215/Research-Agent",
+        "path": "research-tool/tmpq0yk0bru/runtime_skills/demo/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:k20050215/Research-Agent@a6b630eb1c2d:research-tool/tmpq0yk0bru/runtime_skills/demo/SKILL.md",
+      "content_sha256": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "null0NULL123/finlab-astock",
+        "path": "skills/company-analysis/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:null0NULL123/finlab-astock@3b6bd21095ec:skills/company-analysis/SKILL.md",
+      "content_sha256": "fc31a8eec5caf75cad6c868e9e323a03da9f65021c723641d62d92d381a78c5c",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "hamahasan441-png/Ai",
+        "path": "src/skills/bundled/claude-api/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:hamahasan441-png/Ai@d1ddab523cec:src/skills/bundled/claude-api/SKILL.md",
+      "content_sha256": "b9313817b3842509bdfa4d7bdc09e1f37617baeadfd6e2824566ef13f4580252",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Anselmoo/loom",
+        "path": "evals/style/roles-serves/skills/alpha/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Anselmoo/loom@f1ecbdfeef25:evals/style/roles-serves/skills/alpha/SKILL.md",
+      "content_sha256": "a6098732ccd311fb1f4cf46a2e05389ac24f7207f9be513a0d1d423d8109b2c7",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Anselmoo/loom",
+        "path": "evals/style/roles-unknown-d/skills/alpha/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Anselmoo/loom@f1ecbdfeef25:evals/style/roles-unknown-d/skills/alpha/SKILL.md",
+      "content_sha256": "a6098732ccd311fb1f4cf46a2e05389ac24f7207f9be513a0d1d423d8109b2c7",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "vulnex/vaso",
+        "path": "testing/golden/cases/nanobot-insecure/home/.nanobot/workspace/skills/demo/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:vulnex/vaso@7b0ec7be08f7:testing/golden/cases/nanobot-insecure/home/.nanobot/workspace/skills/demo/SKILL.md",
+      "content_sha256": "bc70e26f40b8816eb177813dda1f5f529a27a4641d45aa19cae2348a8c6a5fe9",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0012"
+}

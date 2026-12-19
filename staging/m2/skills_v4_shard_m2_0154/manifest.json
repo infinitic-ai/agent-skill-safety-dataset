@@ -1,0 +1,63 @@
+{
+  "shard_name": "skills_v4_shard_m2_0154",
+  "created_at": "2026-12-19T05:46:14Z",
+  "n_records": 7,
+  "total_token_count": 51515,
+  "truncated_count": 0,
+  "license_unknown_count": 0,
+  "jsonl_file": "skills_v4_shard_m2_0154.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0154.sha256",
+  "sha256": "ceb5452fc3f8238cad1c86856a6c9586b4378420bd6b161c62a26bceea05c228",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:peteromallet/Arnold@481591680553:arnold_pipelines/megaplan/skills/megaplan-cloud/SKILL.md",
+    "gh:schedulala/schedulala-agent@c654adf65151:SKILL.md",
+    "gh:JantonioFC/skillsbank@ca2a323c65f3:skills/product-bundle/SKILL.md",
+    "gh:schreibse/claude-code-mods@63370c536da2:handover/SKILL.md",
+    "gh:ccc114b/cccocw@b9945c614bce:\u8edf\u9ad4\u5de5\u7a0b/01-skill/skill.md",
+    "gh:shengdabai/Tony-Claude-Code-Skills@982fea0e0425:skills/learn/SKILL.md",
+    "gh:shengdabai/Tony-Claude-Code-Skills@982fea0e0425:skills/codex/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 154,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "NitorCreations/vault",
+        "path": ".agents/skills/commit/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/NitorCreations/vault/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "zby/llm-do",
+        "path": ".codex/skills/tasks-system/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:zby/llm-do@d86c686813ec:.codex/skills/tasks-system/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "JantonioFC/skillsbank",
+        "path": "skills/product-team-bundle/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:JantonioFC/skillsbank@ca2a323c65f3:skills/product-team-bundle/SKILL.md",
+      "content_sha256": "87e6579ba85e22f011885bfc176ea19a511266749dcc55efc4088a06be7019c5",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0059"
+}

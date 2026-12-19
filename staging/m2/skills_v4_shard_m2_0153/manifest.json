@@ -1,0 +1,61 @@
+{
+  "shard_name": "skills_v4_shard_m2_0153",
+  "created_at": "2026-12-19T05:46:01Z",
+  "n_records": 15,
+  "total_token_count": 40634,
+  "truncated_count": 0,
+  "license_unknown_count": 6,
+  "jsonl_file": "skills_v4_shard_m2_0153.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0153.sha256",
+  "sha256": "1fd8717d93d8915a789e7213b8519610eb1613d7d43eeefa1bdddf11cad77304",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:win4r/MuseAI-Skills@089cae286446:opt/hatch/skills/voice-calls/SKILL.md",
+    "gh:plivo-labs/glance@8f39fea32e4b:glance-cli/SKILL.md",
+    "gh:b1rdmania/premortem@64ce13dcbdf4:SKILL.md",
+    "gh:canta2899/logo-ls@0117adf3b074:.claude/skills/add-icon/SKILL.md",
+    "gh:ArogyaReddy/alirezarezvani-claude-skills@dc799ac68cfd:.gemini/skills/finance-bundle/SKILL.md",
+    "gh:trpc-group/trpc-agent-python@c8b053a44b9d:examples/optimization/ci_integration/agent/prompts/skill.md",
+    "gh:bdsqqq/dots@2b6d423a28e5:modules/agents/skills/browse/SKILL.md",
+    "gh:bdsqqq/dots@2b6d423a28e5:modules/agents/skills/weather/SKILL.md",
+    "gh:bdsqqq/dots@2b6d423a28e5:modules/agents/skills/openhue/SKILL.md",
+    "gh:php-workx/skill-sonarqube@a81af00a129d:SKILL.md",
+    "gh:peteromallet/Arnold@481591680553:arnold_pipelines/megaplan/skills/megaplan-epic/SKILL.md",
+    "gh:peteromallet/Arnold@481591680553:arnold_pipelines/megaplan/skills/megaplan-prep/SKILL.md",
+    "gh:bdsqqq/dots@2b6d423a28e5:modules/agents/skills/goplaces/SKILL.md",
+    "gh:bdsqqq/dots@2b6d423a28e5:modules/agents/skills/obsidian/SKILL.md",
+    "gh:stephancill/txlink@3a37b52ec5f9:public/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 153,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "OpenGIS/inreach-mapshare",
+        "path": ".agents/skills/waymark-js/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/OpenGIS/inreach-mapshare/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "canta2899/logo-ls",
+        "path": ".agents/skills/add-icon/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:canta2899/logo-ls@0117adf3b074:.agents/skills/add-icon/SKILL.md",
+      "content_sha256": "0a2f5b8e3cd180dbf1f1645b4654ba8facb9b2607c3bb1d814c8fea11bfbd411",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0058"
+}

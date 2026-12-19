@@ -1,0 +1,30 @@
+{
+  "shard_name": "skills_v4_shard_m2_0158",
+  "created_at": "2026-12-19T05:46:35Z",
+  "n_records": 4,
+  "total_token_count": 74311,
+  "truncated_count": 1,
+  "license_unknown_count": 0,
+  "jsonl_file": "skills_v4_shard_m2_0158.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0158.sha256",
+  "sha256": "400785a507cfb2cc61a35c5e42b595ff215276956b98dc123a4c30a304615a39",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:shengdabai/Tony-Claude-Code-Skills@982fea0e0425:skills/diagram/SKILL.md",
+    "gh:shengdabai/Tony-Claude-Code-Skills@982fea0e0425:skills/careful/SKILL.md",
+    "gh:code-katz/claude-conductor@d8c8e0c450a1:SKILL.md",
+    "gh:andrei-shtanakov/libretto@e223b120d8ff:SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 158,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [],
+  "dedup_dropped": [],
+  "renumbered_from": "skills_v4_shard_m2_0063"
+}

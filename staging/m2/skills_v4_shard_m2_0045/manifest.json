@@ -1,0 +1,42 @@
+{
+  "shard_name": "skills_v4_shard_m2_0045",
+  "created_at": "2026-12-18T18:28:41Z",
+  "n_records": 6,
+  "total_token_count": 41399,
+  "truncated_count": 1,
+  "license_unknown_count": 2,
+  "jsonl_file": "skills_v4_shard_m2_0045.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0045.sha256",
+  "sha256": "a3286ccf32fb83c39339ba38989776bfb406928dc867cafbba028ffc74388fef",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:ghalex/skills@3453ddb1a480:pr-review/SKILL.md",
+    "gh:agentskillexchange/skills@e85049add35b:skills/coordinate-project-scoped-cli-agent-sessions-with-termio/SKILL.md",
+    "gh:lucian55/human-skill@bdc7ba7c4ebd:real-people/maobuyi-skill/SKILL.md",
+    "gh:diegojcn/agent-skill-pack@96f1c49829ce:frontend/polish/SKILL.md",
+    "gh:appendjeff/openscad-toolkit@17818885a5ab:export-stl/SKILL.md",
+    "gh:blackfoxxx/kestrel@5db847385d05:skills/kb-gray-market/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 45,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "wonecosystem/2300-skills",
+        "path": "frontend/polish/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:wonecosystem/2300-skills@78829df7586e:frontend/polish/SKILL.md",
+      "content_sha256": "f155e113e7b7208a2b44fce78cc4ea7aa465223432136021f866c9301f0fc3d8",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

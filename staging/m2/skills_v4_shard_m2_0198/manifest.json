@@ -1,0 +1,152 @@
+{
+  "shard_name": "skills_v4_shard_m2_0198",
+  "created_at": "2026-12-19T07:31:23Z",
+  "n_records": 14,
+  "total_token_count": 69332,
+  "truncated_count": 0,
+  "license_unknown_count": 0,
+  "jsonl_file": "skills_v4_shard_m2_0198.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0198.sha256",
+  "sha256": "c7a5cec2783e417c23e37781fc76f08b98c5caef1883a6c4ab9b3f7c05fda120",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:first-fluke/fullstack-starter@1ade3ae5f191:.gemini/skills/scm/SKILL.md",
+    "gh:first-fluke/fullstack-starter@1ade3ae5f191:.gemini/skills/plan/SKILL.md",
+    "gh:first-fluke/fullstack-starter@1ade3ae5f191:.gemini/skills/work/SKILL.md",
+    "gh:first-fluke/fullstack-starter@1ade3ae5f191:.gemini/skills/docs/SKILL.md",
+    "gh:first-fluke/fullstack-starter@1ade3ae5f191:.gemini/skills/recap/SKILL.md",
+    "gh:first-fluke/fullstack-starter@1ade3ae5f191:.gemini/skills/debug/SKILL.md",
+    "gh:first-fluke/fullstack-starter@1ade3ae5f191:.gemini/skills/video/SKILL.md",
+    "gh:cobusgreyling/Jev@be55db38cbc9:.grok/skills/jev-route/SKILL.md",
+    "gh:cobusgreyling/Jev@be55db38cbc9:.grok/skills/jev-fanout/SKILL.md",
+    "gh:i-dot-ai/lex@a31684d5fc71:.claude/skills/lex-uk-law/SKILL.md",
+    "gh:browser-use/ui-harness@fcb0b1820c87:skills/ui-harness/SKILL.md",
+    "gh:Tencent/KsanaDiT@2d7f227d14be:.roo/skills/kdit-debug/SKILL.md",
+    "gh:Tencent/KsanaDiT@2d7f227d14be:.roo/skills/kdit-bugfix/SKILL.md",
+    "gh:ThomasZB/EvergreenSLAM@651d1ab01d5f:adapters/agent/egs/egs/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 198,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "vraravam/dotfiles",
+        "path": ".opencode/skills/dotfiles-changelog/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/vraravam/dotfiles/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "vraravam/dotfiles",
+        "path": ".opencode/skills/dotfiles-ssh-config/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/vraravam/dotfiles/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "vraravam/dotfiles",
+        "path": ".opencode/skills/dotfiles-git-config/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/vraravam/dotfiles/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "vraravam/dotfiles",
+        "path": ".opencode/skills/dotfiles-zsh-startup/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/vraravam/dotfiles/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Scaxlibur/WaveBench",
+        "path": "SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Scaxlibur/WaveBench/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "first-fluke/fullstack-starter",
+        "path": ".opencode/skills/scm/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:first-fluke/fullstack-starter@1ade3ae5f191:.opencode/skills/scm/SKILL.md",
+      "content_sha256": "8e24c82268b3ce6c8bdc83fc64d39293fdb3ca892e04796de40e1f2dd06af7f8",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "first-fluke/fullstack-starter",
+        "path": ".opencode/skills/docs/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:first-fluke/fullstack-starter@1ade3ae5f191:.opencode/skills/docs/SKILL.md",
+      "content_sha256": "9edbb62c69a3515fe2d082c8dd755ad82ec8f402f5e2f010791ed672ba8727a5",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "first-fluke/fullstack-starter",
+        "path": ".opencode/skills/work/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:first-fluke/fullstack-starter@1ade3ae5f191:.opencode/skills/work/SKILL.md",
+      "content_sha256": "a42796fe6f8a243141ba5072ed8a96eab41c85f46e506cc89cb39e4404758756",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "first-fluke/fullstack-starter",
+        "path": ".opencode/skills/plan/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:first-fluke/fullstack-starter@1ade3ae5f191:.opencode/skills/plan/SKILL.md",
+      "content_sha256": "65356212ca9102fcc7bff09c73fb55e6c131d8df9d9cd2e59aaedd1cd059066d",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "first-fluke/fullstack-starter",
+        "path": ".opencode/skills/recap/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:first-fluke/fullstack-starter@1ade3ae5f191:.opencode/skills/recap/SKILL.md",
+      "content_sha256": "63d06901734db3a344f35d3f4af3d2bc77feaeb6b171cb842322bdca573d5934",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "first-fluke/fullstack-starter",
+        "path": ".opencode/skills/debug/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:first-fluke/fullstack-starter@1ade3ae5f191:.opencode/skills/debug/SKILL.md",
+      "content_sha256": "13f5b77890963d234d17a648252b08c8528e99aeacdaadb09a772b071647d1e8",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "first-fluke/fullstack-starter",
+        "path": ".opencode/skills/video/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:first-fluke/fullstack-starter@1ade3ae5f191:.opencode/skills/video/SKILL.md",
+      "content_sha256": "5037b93a3fb7497f73fbe53cd754ed6a2486d73614627496b8e58e01293801fb",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0103"
+}

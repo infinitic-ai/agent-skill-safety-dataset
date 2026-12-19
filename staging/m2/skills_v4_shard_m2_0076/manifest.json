@@ -1,0 +1,32 @@
+{
+  "shard_name": "skills_v4_shard_m2_0076",
+  "created_at": "2026-12-18T19:13:41Z",
+  "n_records": 7,
+  "total_token_count": 62961,
+  "truncated_count": 1,
+  "license_unknown_count": 3,
+  "jsonl_file": "skills_v4_shard_m2_0076.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0076.sha256",
+  "sha256": "f2d52b6482c7d4a0767bdcbe49f7e705f7525a9ff485ff26852f16f5fdb8505f",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:revokslab/ShipFree@3b72a6f985e4:.cursor/skills/docs/SKILL.md",
+    "gh:doccker/cc-use-exp@64470cb5c2b0:.cursor/skills/api-design-safety/SKILL.md",
+    "gh:madebyaris/advance-minimax-m3-cursor-rules@4d6c552fe132:.cursor/skills/3d-web-experiences/SKILL.md",
+    "gh:LonelyHerbivore/Trellis-Herbivore@ecd9be8a720e:.cursor/skills/trellis-brainstorm/SKILL.md",
+    "gh:casim/ai-chief-of-staff-starter@85b69d198ff4:.cursor/skills/plan-my-day/SKILL.md",
+    "gh:charlieviettq/awesome-agent-skill@c567ae426d55:.cursor/skills/asgard-ai-platform/med-education/SKILL.md",
+    "gh:AdobeDocs/genstudio-for-performance-marketing.ja-JP@0209758d315b:.cursor/skills/polish-release-notes/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 76,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [],
+  "dedup_dropped": []
+}

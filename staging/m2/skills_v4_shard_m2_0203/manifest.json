@@ -1,0 +1,323 @@
+{
+  "shard_name": "skills_v4_shard_m2_0203",
+  "created_at": "2026-12-19T07:40:40Z",
+  "n_records": 11,
+  "total_token_count": 45604,
+  "truncated_count": 0,
+  "license_unknown_count": 8,
+  "jsonl_file": "skills_v4_shard_m2_0203.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0203.sha256",
+  "sha256": "9b58534e8ef8778d3f59e54bda27b71c06d8f2668fd8fc8f37fa24d15948cbec",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:JovieInc/Jovie@c89e6744cf03:.claude/skills/plan-eng-review/SKILL.md",
+    "gh:billythakidd04/ai-files@acd091d39d73:skills/code-reviewer/SKILL.md",
+    "gh:gracefullight/pdf-injection@7dfc876acc58:.cursor/skills/video/SKILL.md",
+    "gh:gracefullight/pdf-injection@7dfc876acc58:.claude/skills/debug/SKILL.md",
+    "gh:gracefullight/pdf-injection@7dfc876acc58:.claude/skills/ralph/SKILL.md",
+    "gh:sat-yam09/omni-skill@d6d5c82ab65b:skills/operator-audit/SKILL.md",
+    "gh:yuremono/agent-driven-CMS@8a785e0383f8:.claude/skills/task-log/SKILL.md",
+    "gh:hannosirkel/robobook@3477f2ff3e00:.opencode/skills/bookaudit/SKILL.md",
+    "gh:ArogyaReddy/alirezarezvani-claude-skills@dc799ac68cfd:.gemini/skills/c-level-advisor-bundle/SKILL.md",
+    "gh:behrends/workshops@c048b96b918c:.claude/skills/lektorat/SKILL.md",
+    "gh:shengdabai/Tony-Claude-Code-Skills@982fea0e0425:skills/document-release/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 203,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "Gepsonka/JustERP",
+        "path": ".claude/skills/frontend-testing/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Gepsonka/JustERP/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "tony/agentgrep",
+        "path": ".claude/skills/profile/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/tony/agentgrep/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "NitorCreations/vault",
+        "path": ".agents/skills/guidelines-review/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/NitorCreations/vault/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "uhihi09/school-novel-engineering",
+        "path": ".cursor/skills/recap/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:uhihi09/school-novel-engineering@3850e309c014:.cursor/skills/recap/SKILL.md",
+      "content_sha256": "faa6dc1737054bd11ab20fdc7eef500fb02e9122dbd763217d96bbd98418da6d",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/agent-resource-control",
+        "path": ".cursor/skills/recap/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/agent-resource-control@67befd6aa933:.cursor/skills/recap/SKILL.md",
+      "content_sha256": "63d06901734db3a344f35d3f4af3d2bc77feaeb6b171cb842322bdca573d5934",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "uhihi09/school-novel-engineering",
+        "path": ".cursor/skills/tools/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:uhihi09/school-novel-engineering@3850e309c014:.cursor/skills/tools/SKILL.md",
+      "content_sha256": "99a58050bac7564f7daf36798000999b984901e08637229ae8a0885ff7a3285b",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/pdf-injection",
+        "path": ".cursor/skills/tools/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/pdf-injection@7dfc876acc58:.cursor/skills/tools/SKILL.md",
+      "content_sha256": "e2b16e19c1e01aca3aee88fe1abd043e39add210530007676a6f5adaf08c82b7",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "first-fluke/camp-room",
+        "path": ".cursor/skills/tools/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:first-fluke/camp-room@0b70935d7e23:.cursor/skills/tools/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "uhihi09/school-novel-engineering",
+        "path": ".cursor/skills/video/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:uhihi09/school-novel-engineering@3850e309c014:.cursor/skills/video/SKILL.md",
+      "content_sha256": "80827eb713e1a663878869e6a993b75f1f399e34afe351f74c7a3ace845fbe0e",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/agent-resource-control",
+        "path": ".cursor/skills/video/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/agent-resource-control@67befd6aa933:.cursor/skills/video/SKILL.md",
+      "content_sha256": "5037b93a3fb7497f73fbe53cd754ed6a2486d73614627496b8e58e01293801fb",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "uhihi09/school-novel-engineering",
+        "path": ".claude/skills/tools/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:uhihi09/school-novel-engineering@3850e309c014:.claude/skills/tools/SKILL.md",
+      "content_sha256": "99a58050bac7564f7daf36798000999b984901e08637229ae8a0885ff7a3285b",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/pdf-injection",
+        "path": ".claude/skills/tools/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/pdf-injection@7dfc876acc58:.claude/skills/tools/SKILL.md",
+      "content_sha256": "e2b16e19c1e01aca3aee88fe1abd043e39add210530007676a6f5adaf08c82b7",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "uhihi09/school-novel-engineering",
+        "path": ".claude/skills/recap/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:uhihi09/school-novel-engineering@3850e309c014:.claude/skills/recap/SKILL.md",
+      "content_sha256": "faa6dc1737054bd11ab20fdc7eef500fb02e9122dbd763217d96bbd98418da6d",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/agent-resource-control",
+        "path": ".claude/skills/recap/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/agent-resource-control@67befd6aa933:.claude/skills/recap/SKILL.md",
+      "content_sha256": "63d06901734db3a344f35d3f4af3d2bc77feaeb6b171cb842322bdca573d5934",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "uhihi09/school-novel-engineering",
+        "path": ".cursor/skills/ralph/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:uhihi09/school-novel-engineering@3850e309c014:.cursor/skills/ralph/SKILL.md",
+      "content_sha256": "09d6e000ec91714b40887496b69de82c6667254204e470db7a0f0d583a8ac520",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/agent-resource-control",
+        "path": ".cursor/skills/ralph/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/agent-resource-control@67befd6aa933:.cursor/skills/ralph/SKILL.md",
+      "content_sha256": "1039ebe3511bd14e37119ba273c2c8b638b1e24a63bf4a459b39250e85b509af",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "uhihi09/school-novel-engineering",
+        "path": ".cursor/skills/debug/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:uhihi09/school-novel-engineering@3850e309c014:.cursor/skills/debug/SKILL.md",
+      "content_sha256": "ea45eb0bdbf8d92f4f3ae175b1d0de929869bae24b377b175461c1b100bc2b5c",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/agent-resource-control",
+        "path": ".cursor/skills/debug/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/agent-resource-control@67befd6aa933:.cursor/skills/debug/SKILL.md",
+      "content_sha256": "13f5b77890963d234d17a648252b08c8528e99aeacdaadb09a772b071647d1e8",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "uhihi09/school-novel-engineering",
+        "path": ".claude/skills/debug/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:uhihi09/school-novel-engineering@3850e309c014:.claude/skills/debug/SKILL.md",
+      "content_sha256": "ea45eb0bdbf8d92f4f3ae175b1d0de929869bae24b377b175461c1b100bc2b5c",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/agent-resource-control",
+        "path": ".claude/skills/debug/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/agent-resource-control@67befd6aa933:.claude/skills/debug/SKILL.md",
+      "content_sha256": "13f5b77890963d234d17a648252b08c8528e99aeacdaadb09a772b071647d1e8",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "uhihi09/school-novel-engineering",
+        "path": ".claude/skills/ralph/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:uhihi09/school-novel-engineering@3850e309c014:.claude/skills/ralph/SKILL.md",
+      "content_sha256": "09d6e000ec91714b40887496b69de82c6667254204e470db7a0f0d583a8ac520",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/agent-resource-control",
+        "path": ".claude/skills/ralph/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/agent-resource-control@67befd6aa933:.claude/skills/ralph/SKILL.md",
+      "content_sha256": "1039ebe3511bd14e37119ba273c2c8b638b1e24a63bf4a459b39250e85b509af",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "uhihi09/school-novel-engineering",
+        "path": ".claude/skills/video/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:uhihi09/school-novel-engineering@3850e309c014:.claude/skills/video/SKILL.md",
+      "content_sha256": "80827eb713e1a663878869e6a993b75f1f399e34afe351f74c7a3ace845fbe0e",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/agent-resource-control",
+        "path": ".claude/skills/video/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/agent-resource-control@67befd6aa933:.claude/skills/video/SKILL.md",
+      "content_sha256": "5037b93a3fb7497f73fbe53cd754ed6a2486d73614627496b8e58e01293801fb",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "first-fluke/mapple",
+        "path": ".codex/skills/video/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:first-fluke/mapple@faa5b71f133b:.codex/skills/video/SKILL.md",
+      "content_sha256": "ffa17dd109c60fc355148130d27906ff51e67b6a847fc039dcdc761fa0f2cf04",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "first-fluke/mapple",
+        "path": ".codex/skills/tools/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:first-fluke/mapple@faa5b71f133b:.codex/skills/tools/SKILL.md",
+      "content_sha256": "99a58050bac7564f7daf36798000999b984901e08637229ae8a0885ff7a3285b",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "first-fluke/mapple",
+        "path": ".claude/skills/recap/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:first-fluke/mapple@faa5b71f133b:.claude/skills/recap/SKILL.md",
+      "content_sha256": "faa6dc1737054bd11ab20fdc7eef500fb02e9122dbd763217d96bbd98418da6d",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "first-fluke/mapple",
+        "path": ".claude/skills/video/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:first-fluke/mapple@faa5b71f133b:.claude/skills/video/SKILL.md",
+      "content_sha256": "ffa17dd109c60fc355148130d27906ff51e67b6a847fc039dcdc761fa0f2cf04",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "ciciliaETH/claude-skills",
+        "path": ".gemini/skills/marketing-bundle/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:ciciliaETH/claude-skills@04d625a73841:.gemini/skills/marketing-bundle/SKILL.md",
+      "content_sha256": "50fc708addbd7b1b1f9e9a00f858ef27224aa359424f1aed2b318090d1fc300f",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0108"
+}

@@ -1,0 +1,60 @@
+{
+  "shard_name": "skills_v4_shard_m2_0145",
+  "created_at": "2026-12-19T05:28:22Z",
+  "n_records": 4,
+  "total_token_count": 49317,
+  "truncated_count": 0,
+  "license_unknown_count": 3,
+  "jsonl_file": "skills_v4_shard_m2_0145.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0145.sha256",
+  "sha256": "e82128db6b821c0bbdc9f6a1bf0bd0a5f90536db53d1e1cb7eb0565edc2802c7",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:jesse-merhi/repo-queue@7dfb864614ef:skills/repo-queue/SKILL.md",
+    "gh:fernandopcmm/habilidaades@c4c88cfb3063:revisor/SKILL.md",
+    "gh:JovieInc/Jovie@b2f2092f233e:.claude/skills/cso/SKILL.md",
+    "gh:JovieInc/Jovie@b2f2092f233e:.claude/skills/ship/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 145,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "HasRahm/jarvis",
+        "path": "skills/skills/tc/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/HasRahm/jarvis/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "mathconcepts/project-vidhya",
+        "path": ".claude/skills/qa/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:mathconcepts/project-vidhya@0b26eb4bc1d2:.claude/skills/qa/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "suleymantaha/godtier-shorts",
+        "path": ".cursor/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:suleymantaha/godtier-shorts@28d0d805033a:.cursor/SKILL.md",
+      "content_sha256": "abbdf7298d8e385767ca3475e5fc7c534dd60f0c9e8ce1c140bbaa08a0d2cb37",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0050"
+}

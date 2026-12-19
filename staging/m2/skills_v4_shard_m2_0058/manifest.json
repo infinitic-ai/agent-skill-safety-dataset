@@ -1,0 +1,36 @@
+{
+  "shard_name": "skills_v4_shard_m2_0058",
+  "created_at": "2026-12-18T18:35:20Z",
+  "n_records": 11,
+  "total_token_count": 45120,
+  "truncated_count": 0,
+  "license_unknown_count": 0,
+  "jsonl_file": "skills_v4_shard_m2_0058.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0058.sha256",
+  "sha256": "2960cd6e4f098327b1202198e189e0c297f63dab60858689b08e1f2ef8281594",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:StudyDrift/lextures@697d6c415a8f:.cursor/skills/fix-ci/SKILL.md",
+    "gh:Suraj1235/open-dynamic-workflows@972bb98494ea:.cursor/skills/odw/SKILL.md",
+    "gh:wpuipress/uipress-lite@fc0be8407f6e:.cursor/skills/polar/SKILL.md",
+    "gh:medevs/smart-portfolio@c1ee742eabbf:.cursor/skills/arena/SKILL.md",
+    "gh:Robpayot/tslda@2d6253b57c0f:.cursor/skills/tsl/SKILL.md",
+    "gh:wpuipress/uipress-lite@fc0be8407f6e:.cursor/skills/tiptap/SKILL.md",
+    "gh:markmhendrickson/neotoma@5096f02c1c4f:.cursor/skills/end/SKILL.md",
+    "gh:markmhendrickson/neotoma@5096f02c1c4f:.cursor/skills/pull/SKILL.md",
+    "gh:markmhendrickson/neotoma@5096f02c1c4f:.cursor/skills/push/SKILL.md",
+    "gh:markmhendrickson/neotoma@5096f02c1c4f:.cursor/skills/learn/SKILL.md",
+    "gh:markmhendrickson/neotoma@5096f02c1c4f:.cursor/skills/debug/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 58,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [],
+  "dedup_dropped": []
+}

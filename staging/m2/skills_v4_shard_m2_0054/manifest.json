@@ -1,0 +1,65 @@
+{
+  "shard_name": "skills_v4_shard_m2_0054",
+  "created_at": "2026-12-18T18:34:07Z",
+  "n_records": 10,
+  "total_token_count": 42154,
+  "truncated_count": 0,
+  "license_unknown_count": 4,
+  "jsonl_file": "skills_v4_shard_m2_0054.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0054.sha256",
+  "sha256": "7dfe5536e97f434a6df351a8d24e4f7edd0cf8761ffd0ba62027efb6502a6de3",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:Manoj-11-Dahal/try-Skills@957c60f2d3aa:skills/software-development/testing-quality-release/testlab-unit-testing-cross-platform-behavior-design-blueprint/SKILL.md",
+    "gh:asadbekXodjayev/asadbeks-skills@b50c3280fb14:skills/09-ai-ml-research-pipeline/21-research-ideation/creative-thinking-for-research/SKILL.md",
+    "gh:Minakamiii/Chaining_Skills_to_Hijack_LLM_Agents@a6cb34658f73:docs/references/file-modification/ablations/counts/video-tutorial-indexer/K5/skills/media-intake-triage/SKILL.md",
+    "gh:TantaWowa/hosanna-ui@5145ce366c51:.agents/skills/write-hosanna-ui-tests/SKILL.md",
+    "gh:robdll/beautyline-webapp@f3fe96be8df8:.cursor/skills/beautyline-lib-and-tests/SKILL.md",
+    "gh:gabrielauzier/financials@6e9aeba77079:.github/skills/modular-design-principles/SKILL.md",
+    "gh:lionelndong/pleasur-seo-agent@f54441c166b4:paperclip-source/exact-blog-agent-2/.claude/skills/contagious-why-things-catch-on/SKILL.md",
+    "gh:garden-co/classic-jazz@e51832fd1f49:.cursor/skills/spec/SKILL.md",
+    "gh:TryCaspian/caspian-sdk@718a96d6d04c:.cursor/skills/taste/SKILL.md",
+    "gh:petrowsky/agentic-fm@e06f7065d1b3:.cursor/skills/setup/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 54,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "jfrog/JFrog-Cloud-Installers",
+        "path": ".cursor/skills/dap/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/jfrog/JFrog-Cloud-Installers/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "Yairama/mine-rs",
+        "path": ".github/skills/modular-design-principles/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Yairama/mine-rs@fb486dcfd696:.github/skills/modular-design-principles/SKILL.md",
+      "content_sha256": "52fe4ca680c80de2abd52773f47ba8014ff753030da6ccaa4cc1fe48d4e400f7",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "hellyaxs/case-cell-shop",
+        "path": ".github/skills/modular-design-principles/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:hellyaxs/case-cell-shop@d897fe690e49:.github/skills/modular-design-principles/SKILL.md",
+      "content_sha256": "52fe4ca680c80de2abd52773f47ba8014ff753030da6ccaa4cc1fe48d4e400f7",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "shard_name": "skills_v4_shard_m2_0060",
+  "created_at": "2026-12-18T18:35:56Z",
+  "n_records": 10,
+  "total_token_count": 67577,
+  "truncated_count": 1,
+  "license_unknown_count": 0,
+  "jsonl_file": "skills_v4_shard_m2_0060.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0060.sha256",
+  "sha256": "8c8423572b84b85ede2755156e8ec3020612d273f0c3a98da45c8fe4d991902f",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:Taracair/BlowTorch2@065c5fd86a41:.cursor/skills/probe/SKILL.md",
+    "gh:musichen/YoutubeTranscriberSummarizer@4e8589388ff1:.cursor/skills/btw/SKILL.md",
+    "gh:s-gryt/memory-mason@8188f7122a73:.cursor/skills/mml/SKILL.md",
+    "gh:s-gryt/memory-mason@8188f7122a73:.cursor/skills/mmc/SKILL.md",
+    "gh:s-gryt/memory-mason@8188f7122a73:.cursor/skills/mma/SKILL.md",
+    "gh:s-gryt/memory-mason@8188f7122a73:.cursor/skills/mms/SKILL.md",
+    "gh:s-gryt/memory-mason@8188f7122a73:.cursor/skills/mmq/SKILL.md",
+    "gh:jiten-singh-shahi/salesforce-claude-code@790786b49bfb:.cursor/skills/aside/SKILL.md",
+    "gh:wangqiqi/cursor-ai-rules@5db7c8019689:.cursor/skills/pdf/SKILL.md",
+    "gh:nzrsky/zig-skills@f4fdf04598ff:.cursor/skills/zig/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 60,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [],
+  "dedup_dropped": []
+}

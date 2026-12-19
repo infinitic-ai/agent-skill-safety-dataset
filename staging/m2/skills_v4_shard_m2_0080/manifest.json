@@ -1,0 +1,54 @@
+{
+  "shard_name": "skills_v4_shard_m2_0080",
+  "created_at": "2026-12-18T19:16:13Z",
+  "n_records": 9,
+  "total_token_count": 45838,
+  "truncated_count": 0,
+  "license_unknown_count": 6,
+  "jsonl_file": "skills_v4_shard_m2_0080.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0080.sha256",
+  "sha256": "874b31eeeb367bdea410304c9a8e01b52984d9d1adefc7527882ba4c1ee57813",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:Ryukijano/agent-skills@47836e7e9e6d:.cursor/skills/ai-for-satisfiability/SKILL.md",
+    "gh:Savan-Gadhiya/lumai-workflow-automation@e4c4f6ebfa69:.cursor/skills/next-shadcn-ui-design/SKILL.md",
+    "gh:ThinkCodePlay/Beast2D@dab422a8bbdf:.cursor/skills/openspec-update-change/SKILL.md",
+    "gh:Pancakeshake/Zombera@25a893edf39c:.cursor/skills/assets-shader-list-all/SKILL.md",
+    "gh:itxSaaad/medlens-plus-app@bb954eef05eb:.cursor/skills/api-backend/references/python-pro/SKILL.md",
+    "gh:agentictrustlabs/agentic-primitives@d1081a8b3889:.cursor/skills/agenticprimitives-delegation-design/SKILL.md",
+    "gh:SDF-01/DevClientAssist@d03158d99fe2:.cursor/skills/python-python-type-safety/SKILL.md",
+    "gh:baythe19/RACE@3e5937bc7e2a:.cursor/skills/unlazy/SKILL.md",
+    "gh:Crav1on/crav1-spec-kit@6bb75342ec53:.cursor/skills/crav1/crav1-show-or-ask-open-questions/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 80,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "naubergois/naubervsyas",
+        "path": ".cursor/skills/scripting-and-storyboarding/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/naubergois/naubervsyas/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "iamjcabalejo/tb-custom-workflow",
+        "path": ".cursor/skills/accessibility-checklist/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:iamjcabalejo/tb-custom-workflow@d02ab9867258:.cursor/skills/accessibility-checklist/SKILL.md",
+      "content_sha256": "915ff70a3ab058c37c93745dfd89a6c0b10c47716712ee5b3479ab63d1d7558e",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

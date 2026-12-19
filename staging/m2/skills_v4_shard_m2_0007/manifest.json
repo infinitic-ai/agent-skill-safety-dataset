@@ -1,0 +1,58 @@
+{
+  "shard_name": "skills_v4_shard_m2_0007",
+  "created_at": "2026-12-18T18:09:39Z",
+  "n_records": 13,
+  "total_token_count": 67105,
+  "truncated_count": 1,
+  "license_unknown_count": 3,
+  "jsonl_file": "skills_v4_shard_m2_0007.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0007.sha256",
+  "sha256": "67ef361abe2532eba444fc07b25da8b39cadc067d8da7835c9f018db61c48cde",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:wca0/liquid-glass-scifi-ui@5105d8c74a27:SKILL.md",
+    "gh:adrianco/retort@f32c2ae8eb57:experiments/adrianco/experiment-5/runs/language=python_model=claude-opus-4-8_tooling=beads/rep1/.agents/skills/beads/SKILL.md",
+    "gh:odinfree/storm-ecdsa-harness@5c9df0ac969e:skills/arxiv-portable-research/SKILL.md",
+    "gh:karlorz/llm-wiki@b7080e25316c:packages/skills/wiki-init/SKILL.md",
+    "gh:KhaledSaeed18/dotclaude@301f98d40168:.claude-plugin/plugins/git/skills/changelog/SKILL.md",
+    "gh:SDiamante13/dotfiles@e61109b1d4fc:claude/skills/tw-invariant-ace/SKILL.md",
+    "gh:MshindiLabs/playbook@9196dddd3b2d:skills/architect/SKILL.md",
+    "gh:areai51/jutsu@8fcde99787d2:bundled/gh-stats/SKILL.md",
+    "gh:martc03/gov-mcp-servers@26427e2c980b:openclaw-skills/martc03/gov-business-entity/SKILL.md",
+    "gh:CrestApps/CrestApps.AgentSkills@9e2368d23a85:src/CrestApps.AgentSkills/orchardcore/orchardcore-theming/SKILL.md",
+    "gh:cloudripper/cc-fuzzer@c4b86bef5d0a:skills/fuzz-status/SKILL.md",
+    "gh:LeandroBenjaminL/lend-ai@66e70bfe7cb1:skills/ci-cd-pilot/SKILL.md",
+    "gh:nimoqup046-collab/agora@f652cfe5e607:.claude/skills/loki-mode/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 7,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "intempt/gtm-skills",
+        "path": "skills/data-analyst/shipping-cost-analysis/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/intempt/gtm-skills/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "monasprox/openclaw-memory",
+        "path": "SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:monasprox/openclaw-memory@437ab3656ecd:SKILL.md",
+      "content_sha256": "701330845597016598cdd7084b234237ddf718c47c84e37bdd355f1d532ea549",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "shard_name": "skills_v4_shard_m2_0031",
+  "created_at": "2026-12-18T18:21:21Z",
+  "n_records": 13,
+  "total_token_count": 42803,
+  "truncated_count": 0,
+  "license_unknown_count": 7,
+  "jsonl_file": "skills_v4_shard_m2_0031.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0031.sha256",
+  "sha256": "907b2044173cce8a4fe98c422c48e56bb95bdb6a4f94df569da835cd7f6c8f4e",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:sergiovazquezdml/Base-de-datos-aluminio@5ded9856961c:.agents/skills/android-cli/SKILL.md",
+    "gh:gabrielmoreira/agent-skills-mirror@adce9037cc9b:mirrors/repos/asgeirtj@system_prompts_leaks/Google/antigravity/skills/troubleshooting/SKILL.md",
+    "gh:KamiJeong/tech-bridge-book@f63cbeda06f5:.claude/skills/speckit-plan/SKILL.md",
+    "gh:AaronL725/cc-cache-warming@e73b1d89d292:plugins/cc-cache-warming/skills/status/SKILL.md",
+    "gh:oncokb/oncokb-skills@8ebcb3a8b84d:skills/oncokb-ai-code-review/SKILL.md",
+    "gh:hrushi2501/ledger-lens@103ce89ff5e7:.agents/skills/ledgerlens-agent-runtime/SKILL.md",
+    "gh:nickgallick/perlantir-fleet@2c004f0fad66:skills/nick-offer-engine/SKILL.md",
+    "gh:vtex/ai-plugins@4572fe36d23e:plugins/vtex-solution-architect-agent/claude/skills/vtex-expert/SKILL.md",
+    "gh:FMC-ORG/vargroup@93d57161d7da:examples/basic-nextjs/.cursor/skills/sitecore-analyze-site/SKILL.md",
+    "gh:Eys-55/ace-workflows@7c4de65d08c9:.agents/skills/initiate-task/SKILL.md",
+    "gh:vincentagwu/deutsches-recht-slim@70d2f1784108:forderungsmanagement-klagewerkstatt/skills/redteam-qualitygate/SKILL.md",
+    "gh:RUSHYOP/rushy-claude-plugins@c5a75a318a61:plugins/front-end-checklist/skills/th-has-data-cells/SKILL.md",
+    "gh:GetStoreConnect/ai@1a09fde16e06:providers/grok/storeconnect/skills/storeconnect-salesforce-data/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 31,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "Peter-code-bot/PROJECT-VICINO",
+        "path": ".qwen/skills/skill-creator/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Peter-code-bot/PROJECT-VICINO/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "GabrielGayle/strata",
+        "path": ".claude/skills/r3f-materials/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/GabrielGayle/strata/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "brunodantes/portfolio",
+        "path": ".claude/skills/r3f-materials/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/brunodantes/portfolio/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "AnoushkaSamanta/receipt-verification",
+        "path": ".agent/git-pr-workflows-onboard/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/AnoushkaSamanta/receipt-verification/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "NeerajCodz/ml-stack",
+        "path": "adapters/omp-marketplace/plugins/ml-stack/skills/ml-stack-audit/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/NeerajCodz/ml-stack/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "NeelakshSaxena/Vayu",
+        "path": ".agents/skills/commit-work/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:NeelakshSaxena/Vayu@7540bbccf0c1:.agents/skills/commit-work/SKILL.md",
+      "content_sha256": "d5059c2bc60020ee6c694cb9460ab78b9ae7f0331a02a5f8a56e5ab650800c1d",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "m4ttblanke/portfolio",
+        "path": ".claude/skills/r3f-materials/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:m4ttblanke/portfolio@bfdfa178149a:.claude/skills/r3f-materials/SKILL.md",
+      "content_sha256": "e639fdaf16651858c81d61b2547ec56cc74ff174a5e50cdd9fd21ffa2ad3c4d9",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "VJL0/owlhack-2026",
+        "path": ".claude/skills/r3f-materials/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:VJL0/owlhack-2026@9d5499824540:.claude/skills/r3f-materials/SKILL.md",
+      "content_sha256": "e639fdaf16651858c81d61b2547ec56cc74ff174a5e50cdd9fd21ffa2ad3c4d9",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "mit-network/Antigravity-awesome-skills",
+        "path": "plugins/antigravity-awesome-skills/skills/async-python-patterns/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:mit-network/Antigravity-awesome-skills@4cec8ede082b:plugins/antigravity-awesome-skills/skills/async-python-patterns/SKILL.md",
+      "content_sha256": "4563d4c356c1f222865789fc6fc1d1c444cbc104f26ecf78e4085577bbb9509c",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "MayankV004/blockchain-receipt-verification",
+        "path": ".agent/git-pr-workflows-onboard/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:MayankV004/blockchain-receipt-verification@4676f63073b0:.agent/git-pr-workflows-onboard/SKILL.md",
+      "content_sha256": "7f9e1bfb01ad6b0712c92cc78fe513f0f9458a512b24e64fdd332b6b86b98569",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Zauwad/my-agentic-rig",
+        "path": "plugins/ecc/docs/es/skills/python-patterns/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Zauwad/my-agentic-rig@370c90e30467:plugins/ecc/docs/es/skills/python-patterns/SKILL.md",
+      "content_sha256": "6ad7bbde18cdde2d719464a8acbc715685d010bde61546d082d5b9a6e3e33a8e",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "afnanpvt/ai-agent-skills",
+        "path": "plugins/antigravity-awesome-skills/skills/async-python-patterns/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:afnanpvt/ai-agent-skills@ad7474b3da10:plugins/antigravity-awesome-skills/skills/async-python-patterns/SKILL.md",
+      "content_sha256": "4563d4c356c1f222865789fc6fc1d1c444cbc104f26ecf78e4085577bbb9509c",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "lactuphong/antigravity-awesome-skills",
+        "path": "plugins/antigravity-awesome-skills/skills/async-python-patterns/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:lactuphong/antigravity-awesome-skills@a9e6b3ed2a9b:plugins/antigravity-awesome-skills/skills/async-python-patterns/SKILL.md",
+      "content_sha256": "4563d4c356c1f222865789fc6fc1d1c444cbc104f26ecf78e4085577bbb9509c",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "omanuelom86-art/backup-awesome-skills",
+        "path": "plugins/antigravity-awesome-skills/skills/async-python-patterns/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:omanuelom86-art/backup-awesome-skills@cbba856ac6e5:plugins/antigravity-awesome-skills/skills/async-python-patterns/SKILL.md",
+      "content_sha256": "4563d4c356c1f222865789fc6fc1d1c444cbc104f26ecf78e4085577bbb9509c",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

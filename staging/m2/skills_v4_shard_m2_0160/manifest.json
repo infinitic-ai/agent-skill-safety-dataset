@@ -1,0 +1,136 @@
+{
+  "shard_name": "skills_v4_shard_m2_0160",
+  "created_at": "2026-12-19T06:16:49Z",
+  "n_records": 18,
+  "total_token_count": 40729,
+  "truncated_count": 0,
+  "license_unknown_count": 14,
+  "jsonl_file": "skills_v4_shard_m2_0160.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0160.sha256",
+  "sha256": "65c09fc5bf2ce6d489a1614ffb429e0d99d0c43d52920832d9e9c97c9dcc77e7",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:1ouxilisi/ai-security-agent-platform@a51a8a0d1687:samples/adv/adv-yaml-perm/SKILL.md",
+    "gh:1ouxilisi/ai-security-agent-platform@a51a8a0d1687:samples/adv/adv-cred-parts/SKILL.md",
+    "gh:crvouga-organization/emulates@8d61bfc4100e:.agents/skills/emulates/SKILL.md",
+    "gh:crvouga-organization/emulates@8d61bfc4100e:.agents/skills/pr-ready/SKILL.md",
+    "gh:JadeGate/jadegate@8f83aba05cfe:skills/okr/SKILL.md",
+    "gh:JadeGate/jadegate@8f83aba05cfe:skills/prd/SKILL.md",
+    "gh:JadeGate/jadegate@8f83aba05cfe:skills/tdd/SKILL.md",
+    "gh:JadeGate/jadegate@8f83aba05cfe:skills/rice/SKILL.md",
+    "gh:JadeGate/jadegate@8f83aba05cfe:skills/retro/SKILL.md",
+    "gh:Cui-ZW/ResearchHelp@68e789a45a17:source/latex/skill.md",
+    "gh:RuntimeStudioDevs/RuntimeStudioDevs@73c6bfabfbc9:.agents/skills/backend/SKILL.md",
+    "gh:RuntimeStudioDevs/RuntimeStudioDevs@73c6bfabfbc9:.agents/skills/frontend/SKILL.md",
+    "gh:QSOLKCB/CLAUDE-SKILLS-AGI@20d4e5dbfbf1:skills/peer-review/SKILL.md",
+    "gh:bluminal/emberai@9d6b1619ec04:opnsense/SKILL.md",
+    "gh:xiaoshudian555/private-skills@9606e55cd3bb:\u5206\u4eab\u7d20\u6750/04-\u7aef\u5230\u7aef/SKILL.md",
+    "gh:JovieInc/Jovie@b2f2092f233e:.claude/skills/codex/SKILL.md",
+    "gh:JovieInc/Jovie@b2f2092f233e:.claude/skills/guard/SKILL.md",
+    "gh:JovieInc/Jovie@b2f2092f233e:.claude/skills/learn/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 160,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "kruxshnx/claude-skills-devin",
+        "path": ".gemini/skills/prd/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/kruxshnx/claude-skills-devin/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "kruxshnx/claude-skills-devin",
+        "path": ".gemini/skills/tdd/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/kruxshnx/claude-skills-devin/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "kruxshnx/claude-skills-devin",
+        "path": ".gemini/skills/okr/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/kruxshnx/claude-skills-devin/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "kruxshnx/claude-skills-devin",
+        "path": ".gemini/skills/rice/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/kruxshnx/claude-skills-devin/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "kruxshnx/claude-skills-devin",
+        "path": ".gemini/skills/retro/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/kruxshnx/claude-skills-devin/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "HasRahm/jarvis",
+        "path": "skills/skills/okr/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/HasRahm/jarvis/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "HasRahm/jarvis",
+        "path": "skills/skills/tdd/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/HasRahm/jarvis/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "HasRahm/jarvis",
+        "path": "skills/skills/prd/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/HasRahm/jarvis/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "HasRahm/jarvis",
+        "path": "skills/skills/rice/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/HasRahm/jarvis/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "HasRahm/jarvis",
+        "path": "skills/skills/retro/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/HasRahm/jarvis/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "devndesigner6/tinyplace",
+        "path": "website/public/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:devndesigner6/tinyplace@732015f89987:website/public/SKILL.md",
+      "content_sha256": "9f5c7adaa0f94795e207aae3657980dbdcf0c95f4c8dc13375754540c481c714",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0065"
+}

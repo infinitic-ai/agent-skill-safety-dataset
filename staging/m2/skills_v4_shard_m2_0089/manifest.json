@@ -1,0 +1,289 @@
+{
+  "shard_name": "skills_v4_shard_m2_0089",
+  "created_at": "2026-12-18T19:22:34Z",
+  "n_records": 33,
+  "total_token_count": 85090,
+  "truncated_count": 1,
+  "license_unknown_count": 28,
+  "jsonl_file": "skills_v4_shard_m2_0089.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0089.sha256",
+  "sha256": "a53ee0f976c9b2ed604c79b5e709401f15c45f3056550966c14c18a707496213",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:sayanget/inbound-recorder-system@31e0d51c4335:.cursor/skills/baoyu-slide-deck/SKILL.md",
+    "gh:benweru/orbitlog@2288e843f65c:.cursor/skills/write-task-brief/SKILL.md",
+    "gh:Maciejbe04/attack-surface-intelligence@c0babc7da1fa:.cursor/skills/devops-project-context/SKILL.md",
+    "gh:R4F405/Orc-attack@b5a688d57eec:.cursor/skills/screenshot-camera/SKILL.md",
+    "gh:dev-captain007/sara-fyp@50c4ca1f0970:.cursor/skills/inngest/SKILL.md",
+    "gh:belentani7/ManosAbiertas@8505cfb8706a:.cursor/skills/frontend-architect/SKILL.md",
+    "gh:logosur/openspec-skills-toolkit@eb2b9120aea2:.cursor/skills/30-openspec-anti-hallucination/SKILL.md",
+    "gh:andrequeiroz2/electric_motor_rag@943f48c58c34:.cursor/skills/rag-motors/SKILL.md",
+    "gh:belentani7/ManosAbiertas@8505cfb8706a:.cursor/skills/repository-convergence/SKILL.md",
+    "gh:suifei/gopherpaw@8388893a73d6:.cursor/skills/asset-dehydration/SKILL.md",
+    "gh:ramanthind02/Trading-Algo@3a8e03b0265b:.cursor/skills/python-environment/SKILL.md",
+    "gh:IamKaleb21/gym-power-cdmx@55ca30607e29:.cursor/skills/server-action-pattern/SKILL.md",
+    "gh:Ryukijano/agent-skills@47836e7e9e6d:.cursor/skills/ai-for-technical-blogs/SKILL.md",
+    "gh:voltable-com/youtube-creator-mcp@fadff70d223d:.cursor/skills/openspec-verify-change/SKILL.md",
+    "gh:Vinayak-RZ/cursor-config-buisness@e36d6bb633f5:.cursor/skills/lead-research-assistant/SKILL.md",
+    "gh:AbhiCodebugger/todo_kmp@792b27291b48:.cursor/skills/kotlin-compose-resources/SKILL.md",
+    "gh:drzunk/ToaAn@35727353f15a:.cursor/skills/fis-markdown-novel-viewer/SKILL.md",
+    "gh:ItsSalvatore/PKHEX-@f734350e8efa:.cursor/skills/gsd-list-phase-assumptions/SKILL.md",
+    "gh:Ryukijano/agent-skills@47836e7e9e6d:.cursor/skills/cutile-persistent-matmul-gb10/SKILL.md",
+    "gh:Mamsheikh/shayla@bd718b04d879:.cursor/skills/trigger-realtime-and-frontend/SKILL.md",
+    "gh:abdulloh-uzb/robosell-magicbot-clone@154f7e53bfe7:.cursor/skills/laravel-permission-development/SKILL.md",
+    "gh:Fr0z3nRebel/sprite-smithy@1095e241f6be:.cursor/skills/saas-guide/SKILL.md",
+    "gh:SDF-01/DevClientAssist@d03158d99fe2:.cursor/skills/fullstack-shared-types-contract/SKILL.md",
+    "gh:thai06052003/Tool-Kit-for-AI-Agent@58bf5a1663ae:.cursor/skills/codebase-cleanup-refactor-clean/SKILL.md",
+    "gh:IndiePH/Project.Match3RPG@ec5df181f062:.cursor/skills/memory_manager/SKILL.md",
+    "gh:abhishekKokadwar/companionAI@1b895aca355c:.cursor/skills/gsd-eval-review/SKILL.md",
+    "gh:thai06052003/Tool-Kit-for-AI-Agent@58bf5a1663ae:.cursor/skills/security-compliance-compliance-check/SKILL.md",
+    "gh:Harshal12355/job-agent@61f92e26393d:.cursor/skills/resume-principles/SKILL.md",
+    "gh:2002XiaoYu/workorder-system@aef02cf75f12:.cursor/skills/09-Vercel\u90e8\u7f72\u4e0e\u6027\u80fd/observability/SKILL.md",
+    "gh:projeyoneti/proje.ai@61c66660b461:.cursor/skills/gsd-remove-workspace/SKILL.md",
+    "gh:KspTooi/BioCode@18d9a0348262:.cursor/skills/web-ui/component-props/SKILL.md",
+    "gh:kdm-kev-NTNU/CareerCenter@7179d55a146d:.cursor/skills/managing-subscriptions/SKILL.md",
+    "gh:makemoney2023/queenlynch@3b77e8052cf1:.cursor/skills/claude-skills/plugins/figma/figma-use-figjam/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 89,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "HaoNgo232/agent-bridge-kit",
+        "path": ".cursor/skills/deployment-procedures/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/HaoNgo232/agent-bridge-kit/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "sumitaich1998/slavex",
+        "path": ".cursor/skills/hand-over-object/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/sumitaich1998/slavex/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "kevinle128/AskCore",
+        "path": ".cursor/skills/verify-ask-server/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/kevinle128/AskCore/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "neil-sriv/ring",
+        "path": ".cursor/skills/ring-authz-checklist/SKILL.md",
+        "ref": "main"
+      },
+      "error": "root missing",
+      "details": [
+        "HTTP 404 for https://api.github.com/repos/neil-sriv/ring/contents/.cursor/skills/ring-authz-checklist/SKILL.md?ref=f0045c62f8948e134f550657da24ffdf6e6e39f3: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+      ]
+    },
+    {
+      "seed": {
+        "repo": "marvinbiss/servicesartisans",
+        "path": ".cursor/skills/supabase-audit-rls/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/marvinbiss/servicesartisans/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "deepvaid/Unified-AI-First",
+        "path": ".cursor/skills/marobase-ui-polish/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/deepvaid/Unified-AI-First/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "loganware05/bitcoin-data-collector",
+        "path": ".cursor/skills/procedure-playbooks/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/loganware05/bitcoin-data-collector/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "lakshyakumar90/ai-teammates",
+        "path": ".cursor/skills/trigger-realtime-and-frontend/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/lakshyakumar90/ai-teammates/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "naubergois/naubervsyas",
+        "path": ".cursor/skills/educational-content-and-how-to/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/naubergois/naubervsyas/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "alialgmass/mawqay",
+        "path": ".cursor/skills/laravel-permission-development/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/alialgmass/mawqay/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "alialgmass/smart-pos",
+        "path": ".cursor/skills/laravel-permission-development/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/alialgmass/smart-pos/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "madhon/madhonsite",
+        "path": ".cursor/skills/csharp-refactoring/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/madhon/madhonsite/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "lgzarturo/frontend-fundamentals-lab",
+        "path": ".cursor/skills/security-crypto/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:lgzarturo/frontend-fundamentals-lab@09afc26480a4:.cursor/skills/security-crypto/SKILL.md",
+      "content_sha256": "681b33d7c973abdddbf4935448ab5d8321d980b12a6ea69209f6b411ae11f8e9",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "lgzarturo/codeconductor",
+        "path": ".cursor/skills/security-crypto/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:lgzarturo/codeconductor@0f740c149f86:.cursor/skills/security-crypto/SKILL.md",
+      "content_sha256": "681b33d7c973abdddbf4935448ab5d8321d980b12a6ea69209f6b411ae11f8e9",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "range-et/quickchair",
+        "path": ".cursor/skills/audit/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:range-et/quickchair@7a68ca0a54f3:.cursor/skills/audit/SKILL.md",
+      "content_sha256": "edc4cd6692919211f571747c2cd2a84859ce276c8afb6625b33ce50190e588d2",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "lgzarturo/lgzarturo_cv",
+        "path": ".cursor/skills/android/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:lgzarturo/lgzarturo_cv@70e6faa15076:.cursor/skills/android/SKILL.md",
+      "content_sha256": "eada334fa4610d3e7c1f80a00ef11ef216661c48d802f16288aab7cd3c118ebe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "kaishien/ai-less",
+        "path": ".cursor/skills/langfuse/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:kaishien/ai-less@c988d6a92490:.cursor/skills/langfuse/SKILL.md",
+      "content_sha256": "d0d896c68af769e242a9ef5ec8c94c192c58dadc7e04f1a96180d44355f56358",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Piyushrathoree/dark-soul",
+        "path": ".cursor/skills/genex-threejs-embed-auth/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Piyushrathoree/dark-soul@0730dc9643e9:.cursor/skills/genex-threejs-embed-auth/SKILL.md",
+      "content_sha256": "a82cd739c51b2ddffe9f48b047cc60d1cb722f9d7345be747b642aea5f5859ea",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "lgzarturo/lgzarturo_cv",
+        "path": ".cursor/skills/security-crypto/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:lgzarturo/lgzarturo_cv@70e6faa15076:.cursor/skills/security-crypto/SKILL.md",
+      "content_sha256": "681b33d7c973abdddbf4935448ab5d8321d980b12a6ea69209f6b411ae11f8e9",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "colaisr/etolegko-internet-speed-test",
+        "path": ".cursor/skills/openspec-verify-change/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:colaisr/etolegko-internet-speed-test@c2fe09641aa4:.cursor/skills/openspec-verify-change/SKILL.md",
+      "content_sha256": "eba7a7459a222ba059cd046aedcb82522be01696d183cc92b9243d3f5fbdbf47",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "eartemyev/ai-sdlc-project-448",
+        "path": ".cursor/skills/openspec-verify-change/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:eartemyev/ai-sdlc-project-448@938c50dbdf46:.cursor/skills/openspec-verify-change/SKILL.md",
+      "content_sha256": "eba7a7459a222ba059cd046aedcb82522be01696d183cc92b9243d3f5fbdbf47",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "fabioeducacross/DesignSystem-Vuexy",
+        "path": ".cursor/skills/remotion-best-practices/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:fabioeducacross/DesignSystem-Vuexy@7f1fd8a89cbc:.cursor/skills/remotion-best-practices/SKILL.md",
+      "content_sha256": "aca0edbad9e4e21d716818d201a14577d996d5142847710b0fdc0002b2b98c50",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "paramcodes/autobro",
+        "path": ".cursor/skills/trigger-realtime-and-frontend/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:paramcodes/autobro@977c8cca307b:.cursor/skills/trigger-realtime-and-frontend/SKILL.md",
+      "content_sha256": "86ff10408cbcd2c97ded77d1d04bf998044cb66619ad37924ea8fc4028e21fc5",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "verkiya/GameGenPlay",
+        "path": ".cursor/skills/trigger-realtime-and-frontend/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:verkiya/GameGenPlay@f6f46bdc5afe:.cursor/skills/trigger-realtime-and-frontend/SKILL.md",
+      "content_sha256": "86ff10408cbcd2c97ded77d1d04bf998044cb66619ad37924ea8fc4028e21fc5",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "VINODvoid/Ezyee",
+        "path": ".cursor/skills/trigger-realtime-and-frontend/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:VINODvoid/Ezyee@fc6ec42a33b1:.cursor/skills/trigger-realtime-and-frontend/SKILL.md",
+      "content_sha256": "86ff10408cbcd2c97ded77d1d04bf998044cb66619ad37924ea8fc4028e21fc5",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

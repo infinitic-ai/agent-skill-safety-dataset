@@ -1,0 +1,51 @@
+{
+  "shard_name": "skills_v4_shard_m2_0008",
+  "created_at": "2026-12-18T18:09:52Z",
+  "n_records": 6,
+  "total_token_count": 51085,
+  "truncated_count": 1,
+  "license_unknown_count": 0,
+  "jsonl_file": "skills_v4_shard_m2_0008.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0008.sha256",
+  "sha256": "afaced021de94ddd161fcbb0346b0a7b8611f3c91205742576f6b5895139bf85",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:UpayanGhosh/Synapse-OSS@d36d26f152bc:workspace/sci_fi_dashboard/skills/bundled/synapse.web-scrape/SKILL.md",
+    "gh:johnalbertini14-glitch/openclaw-skills@87ab19434710:skills/ty-teo/nvidia-image-gen/SKILL.md",
+    "gh:cirobarone78/dawn@4ca0005113e1:.claude/skills/review/SKILL.md",
+    "gh:TaricaTarica/instagram-edits-agent-skills@960af12b26a2:plugin/skills/edits-qa/SKILL.md",
+    "gh:openamer/openamer@f6abf2d7f4a7:skills/auto-generated/auto-competitor-intelligence-we-asked/SKILL.md",
+    "gh:ahstn/oceans-llm@e0d364ffd8f4:.agents/skills/verify-oceans-admin/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 8,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "Lord1Egypt/awesome-skill-forge",
+        "path": "community/clawhub/a/ai-content-engine/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Lord1Egypt/awesome-skill-forge/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "xmg2024/sun-skill",
+        "path": "SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:xmg2024/sun-skill@db8026dca6de:SKILL.md",
+      "content_sha256": "a80921f077f967b8ec3e582a3665635eb6ab766c3e7d4a71663a8d189170ba14",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

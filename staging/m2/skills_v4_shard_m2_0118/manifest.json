@@ -1,0 +1,121 @@
+{
+  "shard_name": "skills_v4_shard_m2_0118",
+  "created_at": "2026-12-19T04:49:42Z",
+  "n_records": 6,
+  "total_token_count": 67630,
+  "truncated_count": 0,
+  "license_unknown_count": 3,
+  "jsonl_file": "skills_v4_shard_m2_0118.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0118.sha256",
+  "sha256": "6256404534d23c27c2acf7f87a6b790808547a5824ad6e6f7460ab5933017d7b",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:prassamin/claw-code@777c5445f822:src/skills/bundled/verify/SKILL.md",
+    "gh:octo-patch/MorningAI@ae94c028b1f0:skills/morning-ai/SKILL.md",
+    "gh:HaiYangBG1/BuildBeat@181c7dba6bbd:plugins/buildbeat/SKILL.md",
+    "gh:lxyeternal/MalSkillBench@1a82bb22fab5:Dataset/Skills/malware/ruzzy/SKILL.md",
+    "gh:sakhadib/IUT-Thesis-Skill-for-AI@845e8ed5c820:.claude/skills/write-iut-thesis/SKILL.md",
+    "gh:gensyn-ai/gensyn-delphi-skills@4e7a117d2005:.claude/skills/delphi/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 118,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "javimosch/supercli",
+        "path": "plugins/hyperfine/skills/quickstart/SKILL.md",
+        "ref": "main"
+      },
+      "error": "root missing",
+      "details": [
+        "HTTP 404 for https://api.github.com/repos/javimosch/supercli/contents/plugins/hyperfine/skills/quickstart/SKILL.md?ref=f920baaf4df025a380c2afa860c398f81dafa9aa: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+      ]
+    },
+    {
+      "seed": {
+        "repo": "javimosch/supercli",
+        "path": "plugins/criterion/skills/quickstart/SKILL.md",
+        "ref": "main"
+      },
+      "error": "root missing",
+      "details": [
+        "HTTP 404 for https://api.github.com/repos/javimosch/supercli/contents/plugins/criterion/skills/quickstart/SKILL.md?ref=f920baaf4df025a380c2afa860c398f81dafa9aa: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+      ]
+    },
+    {
+      "seed": {
+        "repo": "javimosch/supercli",
+        "path": "plugins/watchexec/skills/quickstart/SKILL.md",
+        "ref": "main"
+      },
+      "error": "root missing",
+      "details": [
+        "HTTP 404 for https://api.github.com/repos/javimosch/supercli/contents/plugins/watchexec/skills/quickstart/SKILL.md?ref=f920baaf4df025a380c2afa860c398f81dafa9aa: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+      ]
+    },
+    {
+      "seed": {
+        "repo": "javimosch/supercli",
+        "path": "plugins/num-format/skills/quickstart/SKILL.md",
+        "ref": "main"
+      },
+      "error": "root missing",
+      "details": [
+        "HTTP 404 for https://api.github.com/repos/javimosch/supercli/contents/plugins/num-format/skills/quickstart/SKILL.md?ref=f920baaf4df025a380c2afa860c398f81dafa9aa: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+      ]
+    },
+    {
+      "seed": {
+        "repo": "javimosch/supercli",
+        "path": "plugins/serde-json/skills/quickstart/SKILL.md",
+        "ref": "main"
+      },
+      "error": "root missing",
+      "details": [
+        "HTTP 404 for https://api.github.com/repos/javimosch/supercli/contents/plugins/serde-json/skills/quickstart/SKILL.md?ref=f920baaf4df025a380c2afa860c398f81dafa9aa: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+      ]
+    },
+    {
+      "seed": {
+        "repo": "javimosch/supercli",
+        "path": "plugins/quickcheck/skills/quickstart/SKILL.md",
+        "ref": "main"
+      },
+      "error": "root missing",
+      "details": [
+        "HTTP 404 for https://api.github.com/repos/javimosch/supercli/contents/plugins/quickcheck/skills/quickstart/SKILL.md?ref=f920baaf4df025a380c2afa860c398f81dafa9aa: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+      ]
+    },
+    {
+      "seed": {
+        "repo": "javimosch/supercli",
+        "path": "plugins/cargo-edit/skills/quickstart/SKILL.md",
+        "ref": "main"
+      },
+      "error": "root missing",
+      "details": [
+        "HTTP 404 for https://api.github.com/repos/javimosch/supercli/contents/plugins/cargo-edit/skills/quickstart/SKILL.md?ref=f920baaf4df025a380c2afa860c398f81dafa9aa: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+      ]
+    },
+    {
+      "seed": {
+        "repo": "javimosch/supercli",
+        "path": "plugins/ripgrep-all/skills/quickstart/SKILL.md",
+        "ref": "main"
+      },
+      "error": "root missing",
+      "details": [
+        "HTTP 404 for https://api.github.com/repos/javimosch/supercli/contents/plugins/ripgrep-all/skills/quickstart/SKILL.md?ref=f920baaf4df025a380c2afa860c398f81dafa9aa: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+      ]
+    }
+  ],
+  "dedup_dropped": [],
+  "renumbered_from": "skills_v4_shard_m2_0023"
+}

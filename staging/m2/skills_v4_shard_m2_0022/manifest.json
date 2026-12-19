@@ -1,0 +1,66 @@
+{
+  "shard_name": "skills_v4_shard_m2_0022",
+  "created_at": "2026-12-18T18:15:21Z",
+  "n_records": 8,
+  "total_token_count": 42306,
+  "truncated_count": 0,
+  "license_unknown_count": 2,
+  "jsonl_file": "skills_v4_shard_m2_0022.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0022.sha256",
+  "sha256": "415e7c28fb620c4d6f3929b6e0be5f03b1059eb1d9b87a38b7bd37178d6dbb02",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:chimeranext/flutter-boilerplate-monorepo-template@326289dd9259:skills/flutter/firebase/SKILL.md",
+    "gh:msbaek/msbaek-claude-plugins@ffadb688e2a6:msbaek-tdd/skills/lift-up-conditional/SKILL.md",
+    "gh:yarlson/yarstack@8b27f3c1fb11:plugins/yarstack/skills/docs-review/SKILL.md",
+    "gh:aabuhijleh/abed-hub@ef7dfd6b76b0:skills/temp-html/SKILL.md",
+    "gh:novisfff/Culina@ca71ad4afea0:backend/app/ai/skills/catalog/meal-planning/SKILL.md",
+    "gh:tools-only/X-Skills@efb931b2e3f5:productivity/2529-remedies_liability_27cc7977/skill.md",
+    "gh:hackernoon/cuttlefish-agent-skills@9df2c7a21ed5:plugins/writing-blogging/skills/architecture-patterns/SKILL.md",
+    "gh:zaheer037/job-search@9a85ba83c593:.agents/skills/interview/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 22,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "kvn8888/OpenFoodJournal",
+        "path": ".agents/skills/asc-cli-usage/SKILL.md",
+        "ref": "main"
+      },
+      "error": "root missing",
+      "details": [
+        "HTTP 404 for https://api.github.com/repos/kvn8888/OpenFoodJournal/contents/.agents/skills/asc-cli-usage/SKILL.md?ref=1e235cec57d9f592430d6f0cd6aa443ede3a7127: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+      ]
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "seedds/EPUB_Player",
+        "path": ".agents/skills/asc-cli-usage/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:seedds/EPUB_Player@9158758b1eb7:.agents/skills/asc-cli-usage/SKILL.md",
+      "content_sha256": "ac3d91f39693238804a3d9028e32d18a2bd2a201328b346605b07a1d4b24f45b",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "omega-bred/bluebubbles-chatgpt-agent",
+        "path": ".agents/skills/asc-cli-usage/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:omega-bred/bluebubbles-chatgpt-agent@4c8a668fa4d5:.agents/skills/asc-cli-usage/SKILL.md",
+      "content_sha256": "ac3d91f39693238804a3d9028e32d18a2bd2a201328b346605b07a1d4b24f45b",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

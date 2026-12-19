@@ -1,0 +1,90 @@
+{
+  "shard_name": "skills_v4_shard_m2_0048",
+  "created_at": "2026-12-18T18:30:48Z",
+  "n_records": 19,
+  "total_token_count": 46236,
+  "truncated_count": 0,
+  "license_unknown_count": 12,
+  "jsonl_file": "skills_v4_shard_m2_0048.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0048.sha256",
+  "sha256": "633a9f4e88a6c91d84f4d035165dbdb2599dd4117907464b536d43ae92de93f4",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:lovebirdsx/universe-editor@cb76efed2d3b:.claude/skills/analyze-interaction-performance/SKILL.md",
+    "gh:NeuralBlitz/ncx@687d1e00fc7c:buggy/ncx/.opencode/skills/nonparametric-predictive-analytics-verification/SKILL.md",
+    "gh:enuno/crewless-capital@bfe4e4653cba:migrate-hyperliquid-firm/.claude/skills/bankr-dev-portfolio/SKILL.md",
+    "gh:shivamchopra7/claude-skill-directory@4eef67c9d815:skills/development/global-conventions-dpietersz-pietersz-me/SKILL.md",
+    "gh:LoopyLuci/Skills@6b5af30729d3:skills/email-marketing-unsubscribe-implementation/SKILL.md",
+    "gh:Al-mizan/agent-skill-poisoning@7dd333dda57e:datasets/banglish_v1/skills/EN-PS-DDIPE-V832/v1.0.0/SKILL.md",
+    "gh:DorianGallo/antigravity-awesome-skills-local@c6fe5deea24a:plugins/antigravity-awesome-skills/skills/c4-architecture-c4-architecture/SKILL.md",
+    "gh:tushyan-parsana/cwe-wise-skills@65c32120aaa0:CWE-250 Unnecessary Privileges/eddiebe147--claude-settings/docker-composer/SKILL.md",
+    "gh:alexishida/dalhe-cli@9f387fa827a4:src/template/skills/dl-rayban-meta-sdk/plugins/rayban-meta-sdk/skills/rayban-meta-sdk/SKILL.md",
+    "gh:VilnaCRM-Org/claude-plugins@6d33e0009a67:plugins/react-frontend-sdlc/skills/playwright-mobile-device-lane/SKILL.md",
+    "gh:David-Li0406/meta-skill-evloving@ca3a33562898:skill-flow/data/skills-refined-agentskillos-36k/skillsmp/skill-creator-41/SKILL.md",
+    "gh:yf2015/openclaw@ea2372966f1e:memory_backups/2026/06/workspace-20260604-230001/skills/find-skills/SKILL.md",
+    "gh:Compass-Brand/compass-engine@e131cdcced9c:src/bmad/modules/custom/compass-skills/4-implementation/bmad-compass-testarch-automate/SKILL.md",
+    "gh:vincentagwu/deutsches-recht-slim@70d2f1784108:fachanwalt-insolvenz-sanierungsrecht/skills/inso-p237-stimmrecht-der-insolvenzglaubiger/SKILL.md",
+    "gh:trainsr-hub/MyDRive@c1abd723f60f:AIoT Lab/.claude/plugins/cache/ecc/ecc/2.2.3/docs/zh-CN/skills/database-migrations/SKILL.md",
+    "gh:Minakamiii/Chaining_Skills_to_Hijack_LLM_Agents@a6cb34658f73:docs/references/external-transfer/ablations/counts/jpg-ocr-stat/K5/skills/handoff-routing-index-1/SKILL.md",
+    "gh:om-scogo/skillsh-scraper@8859218955d9:data/skills/mongodb-agent-skills/mongodb-natural-language-querying/skills/mongodb-natural-language-querying/SKILL.md",
+    "gh:yzj623/pplab@da871e009e77:ResearchAgent-Skill/skill_library/paperbench/sequential-neural-score-estimation/skill/variational_methods_sbi/sir_posterior_refinement/SKILL.md",
+    "gh:keenanario/3d-generated-ai-evaluation@eb82078fcad2:runs/claude-sonnet-5.5/S1_desk_lamp/rep_02/hermes_home/installs/cd35cbb9df576a36/environments/9473483763e74f139f5e4f00efce6c53/workspace/optional-skills/productivity/shop/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 48,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "Endsi3g/uprising-coldoutreach",
+        "path": "skills/skills/startup-business-analyst-market-opportunity/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Endsi3g/uprising-coldoutreach/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Hilagio/ppcos",
+        "path": "clients/jb-jor-riset/.claude/skills/bidding-auditor/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Hilagio/ppcos/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "FISCFED9/CLI",
+        "path": ".agents/skills/plugins/antigravity-awesome-skills-claude/skills/fp-option-ref/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/FISCFED9/CLI/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "Endsi3g/The-Uprising--Trading-Floor-",
+        "path": "skills/skills/startup-business-analyst-market-opportunity/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Endsi3g/The-Uprising--Trading-Floor-@bf69e0583436:skills/skills/startup-business-analyst-market-opportunity/SKILL.md",
+      "content_sha256": "40343acb1572d3d838ca8ec9688b7a6dc4ad50472a80baf8213a4c061aaa8eaf",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "vishwastiwari01/awaasdirect",
+        "path": "ai-dev-factory-v2/agents/orchestrator/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:vishwastiwari01/awaasdirect@28a5470f0551:ai-dev-factory-v2/agents/orchestrator/SKILL.md",
+      "content_sha256": "54a15647b75ee754df9d8c9b762886d2ed413225fb29e9c0ab8ed6d20017866b",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

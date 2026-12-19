@@ -1,0 +1,74 @@
+{
+  "shard_name": "skills_v4_shard_m2_0151",
+  "created_at": "2026-12-19T05:40:46Z",
+  "n_records": 10,
+  "total_token_count": 48748,
+  "truncated_count": 1,
+  "license_unknown_count": 5,
+  "jsonl_file": "skills_v4_shard_m2_0151.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0151.sha256",
+  "sha256": "59332bf35fdbf4af8f99f45675e6a7df93be2ea7cb2fa5ebeab409a16cc2efa9",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:finalquest/strand@46801da48eed:tests/fixtures/invalid_bad_json/SKILL.md",
+    "gh:djphillyg/dotfiles@4b1ac802f3a8:tests/fixtures/repo/claude/skills/b/SKILL.md",
+    "gh:SurveyMonkey/eslint-plugin-claude@40a3be454d9a:tests/fixtures/skill-file-layout/plugin/skills/ok/SKILL.md",
+    "gh:alex-quiterio/hearth@939cd687603c:test/fixtures/plugins/zines/skills/fold/SKILL.md",
+    "gh:inputloop/garden@0b0a0f665f67:tests/fixtures/lane-d/br1in/ours/SOFT-SKILLS/gamma/SKILL.md",
+    "gh:berlinguyinca/autospec@e472c38ac090:crates/autospec-cli/tests/fixtures/validation-cutover/fleet-gui/skills/autospec-fleet/SKILL.md",
+    "gh:marwanehab98/mission-control@90e6e8c38d2b:tests/fixtures/harness/home/.gemini/config/skills/annotate-walkthrough/SKILL.md",
+    "gh:berlinguyinca/autospec@e472c38ac090:crates/autospec-cli/tests/fixtures/validation-cutover/claim-cas-guard/skills/autospec-run/SKILL.md",
+    "gh:GustavoQuispeC/ProyectofrontMUI@e6b88c75f524:.devin/skills/app/SKILL.md",
+    "gh:eduardotorresdev/draftboard@d3b22c90646a:SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 151,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "ArielNya/open-storycraft-app",
+        "path": "crates/storycraft-app/tests/fixtures/tiny-pack/alpha/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/ArielNya/open-storycraft-app/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "ysys143/jstack",
+        "path": "skills/public/engineering/skill-creator/scripts/tests/fixtures/negative/skill-no-frontmatter/skills/broken/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/ysys143/jstack/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "SurveyMonkey/eslint-plugin-claude",
+        "path": "tests/fixtures/skill-plugin-root-shadowed/alone/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:SurveyMonkey/eslint-plugin-claude@40a3be454d9a:tests/fixtures/skill-plugin-root-shadowed/alone/SKILL.md",
+      "content_sha256": "d764b62df7304c76f711b7c7fb4d25bde1302291f8f3d5b07d623474a4c9245a",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "berlinguyinca/autospec",
+        "path": "crates/autospec-cli/tests/fixtures/validation-cutover/autonomous-mode/skills/autospec-run/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:berlinguyinca/autospec@e472c38ac090:crates/autospec-cli/tests/fixtures/validation-cutover/autonomous-mode/skills/autospec-run/SKILL.md",
+      "content_sha256": "9027d4964c87efc727056676770850d4a21c181efefc9e01bf9cc4a9037b0700",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0056"
+}

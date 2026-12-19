@@ -56,6 +56,26 @@ BROADER_QUERIES: list[dict[str, str]] = [
 # GitHub code search returns at most 1000 results per query (10 × 100).
 SEARCH_PER_PAGE = 100
 SEARCH_MAX_PAGES = 10
+SEARCH_RESULT_CAP = 1000
+
+# Partition grid for --partition-for-scale (SKILL.md / skill.md only).
+FILENAME_QUERIES = ("filename:SKILL.md", "filename:skill.md")
+PATH_PARTITIONS: list[tuple[str, str]] = [
+    ("", ""),
+    ("claude_skills", "path:.claude/skills"),
+    ("cursor_skills", "path:.cursor/skills"),
+    ("agents_skills", "path:.agents/skills"),
+    ("codex_skills", "path:.codex/skills"),
+    ("github_skills", "path:.github/skills"),
+    ("skills_dir", "path:skills"),
+]
+# (id, size_qualifier, lo_inclusive, hi_inclusive or None for open-ended high)
+SIZE_PARTITIONS: list[tuple[str, str, int, int | None]] = [
+    ("lt1500", "size:<1500", 0, 1499),
+    ("1500_4000", "size:1500..4000", 1500, 4000),
+    ("4001_10000", "size:4001..10000", 4001, 10000),
+    ("gt10000", "size:>10000", 10001, None),
+]
 
 
 def _token_present() -> bool:
@@ -208,6 +228,109 @@ def live_sample(max_hits: int) -> int:
     return 0
 
 
+def parse_record_id_to_repo_path(record_id: str) -> tuple[str, str] | None:
+    """Parse v4 record id gh:owner/repo@sha12:path → (repo, path)."""
+    if not record_id.startswith("gh:"):
+        return None
+    body = record_id[3:]
+    at = body.rfind("@")
+    if at < 0:
+        return None
+    repo = body[:at]
+    tail = body[at + 1 :]
+    colon = tail.find(":")
+    if colon < 0:
+        return None
+    path = tail[colon + 1 :]
+    if not repo or not path:
+        return None
+    return repo, path
+
+
+def load_excluded_repo_paths(
+    seed_files: list[Path],
+    shard_dirs: list[Path],
+) -> set[tuple[str, str]]:
+    excluded: set[tuple[str, str]] = set()
+    for path in seed_files:
+        if not path.is_file():
+            continue
+        data = json.loads(path.read_text(encoding="utf-8"))
+        seeds = data.get("seeds") if isinstance(data, dict) else data
+        if not isinstance(seeds, list):
+            continue
+        for s in seeds:
+            repo, p = s.get("repo"), s.get("path")
+            if repo and p:
+                excluded.add((repo, p))
+    for root in shard_dirs:
+        if not root.is_dir():
+            continue
+        for jsonl_path in root.rglob("skills_v4_shard_*.jsonl"):
+            try:
+                with jsonl_path.open(encoding="utf-8") as fh:
+                    for line in fh:
+                        line = line.strip()
+                        if not line:
+                            continue
+                        rec = json.loads(line)
+                        rid = rec.get("id")
+                        if isinstance(rid, str):
+                            parsed = parse_record_id_to_repo_path(rid)
+                            if parsed:
+                                excluded.add(parsed)
+                        prov = rec.get("provenance") or {}
+                        if prov.get("repo") and prov.get("path"):
+                            excluded.add((prov["repo"], prov["path"]))
+            except OSError:
+                continue
+    return excluded
+
+
+def _size_qualifier(lo: int, hi: int | None) -> str:
+    if lo <= 0 and hi is not None and hi < 1500:
+        return f"size:<{hi + 1}"
+    if hi is None:
+        return f"size:>{lo - 1}"
+    return f"size:{lo}..{hi}"
+
+
+def _parse_size_qualifier(q: str) -> tuple[int, int | None] | None:
+    import re
+
+    m = re.search(r"size:<(\d+)", q)
+    if m:
+        hi = int(m.group(1)) - 1
+        return 0, max(0, hi)
+    m = re.search(r"size:>(\d+)", q)
+    if m:
+        return int(m.group(1)) + 1, None
+    m = re.search(r"size:(\d+)\.\.(\d+)", q)
+    if m:
+        return int(m.group(1)), int(m.group(2))
+    return None
+
+
+def _split_size_range(lo: int, hi: int | None) -> list[tuple[int, int | None]]:
+    if hi is not None and hi > lo:
+        mid = (lo + hi) // 2
+        if mid < hi:
+            return [(lo, mid), (mid + 1, hi)]
+    if hi is None and lo < 50_000:
+        span_hi = lo + 20_000
+        return [(lo, span_hi), (span_hi + 1, None)]
+    return []
+
+
+def _build_query(*, filename_q: str, path_q: str, size_q: str) -> str:
+    parts = [filename_q]
+    if path_q:
+        parts.append(path_q)
+    if size_q:
+        parts.append(size_q)
+    return " ".join(parts)
+
+
 def _item_to_seed(item: dict[str, Any], *, query_id: str) -> dict[str, Any] | None:
     repo_obj = item.get("repository") or {}
     if repo_obj.get("private"):
@@ -314,6 +437,254 @@ def discover_seeds(
     }
 
 
+def _collect_query_pages(
+    query: str,
+    *,
+    query_id: str,
+    seen: set[tuple[str, str]],
+    excluded: set[tuple[str, str]],
+    seeds: list[dict[str, Any]],
+    max_new: int,
+    sleep_s: float,
+    query_stats: list[dict[str, Any]],
+) -> int:
+    """Fetch up to 1000 hits for one query; return count added."""
+    added_total = 0
+    pages_fetched = 0
+    total_count = None
+    incomplete = None
+    for page in range(1, SEARCH_MAX_PAGES + 1):
+        if len(seeds) >= max_new:
+            break
+        data = github_code_search(query, per_page=SEARCH_PER_PAGE, page=page)
+        pages_fetched += 1
+        total_count = data.get("total_count")
+        incomplete = data.get("incomplete_results")
+        items = data.get("items") or []
+        if not items:
+            break
+        added = 0
+        for item in items:
+            if len(seeds) >= max_new:
+                break
+            seed = _item_to_seed(item, query_id=query_id)
+            if seed is None:
+                continue
+            key = (seed["repo"], seed["path"])
+            if key in seen or key in excluded:
+                continue
+            seen.add(key)
+            seeds.append(seed)
+            added += 1
+        added_total += added
+        if len(items) < SEARCH_PER_PAGE:
+            break
+        if sleep_s > 0:
+            time.sleep(sleep_s)
+    query_stats.append(
+        {
+            "id": query_id,
+            "q": query,
+            "pages_fetched": pages_fetched,
+            "total_count": total_count,
+            "incomplete_results": incomplete,
+            "seeds_added": added_total,
+        }
+    )
+    return added_total
+
+
+def _discover_partition_recursive(
+    query: str,
+    query_id: str,
+    *,
+    seen: set[tuple[str, str]],
+    excluded: set[tuple[str, str]],
+    seeds: list[dict[str, Any]],
+    max_new: int,
+    sleep_s: float,
+    query_stats: list[dict[str, Any]],
+    depth: int = 0,
+) -> None:
+    if len(seeds) >= max_new:
+        return
+    if depth > 12:
+        _collect_query_pages(
+            query,
+            query_id=query_id,
+            seen=seen,
+            excluded=excluded,
+            seeds=seeds,
+            max_new=max_new,
+            sleep_s=sleep_s,
+            query_stats=query_stats,
+        )
+        return
+
+    try:
+        probe = github_code_search(query, per_page=1, page=1)
+    except (urllib.error.HTTPError, urllib.error.URLError, RuntimeError):
+        _collect_query_pages(
+            query,
+            query_id=query_id,
+            seen=seen,
+            excluded=excluded,
+            seeds=seeds,
+            max_new=max_new,
+            sleep_s=sleep_s,
+            query_stats=query_stats,
+        )
+        return
+
+    total_count = int(probe.get("total_count") or 0)
+    if sleep_s > 0:
+        time.sleep(sleep_s)
+
+    if total_count > SEARCH_RESULT_CAP:
+        size_rng = _parse_size_qualifier(query)
+        if size_rng is not None:
+            lo, hi = size_rng
+            splits = _split_size_range(lo, hi)
+            if splits:
+                filename_part = ""
+                path_parts: list[str] = []
+                for part in query.split():
+                    if part.startswith("filename:"):
+                        filename_part = part
+                    elif part.startswith("path:"):
+                        path_parts.append(part)
+                path_part = " ".join(path_parts)
+                for i, (slo, shi) in enumerate(splits):
+                    sub_q = _build_query(
+                        filename_q=filename_part,
+                        path_q=path_part,
+                        size_q=_size_qualifier(slo, shi),
+                    )
+                    sub_id = f"{query_id}_sub{i}"
+                    print(
+                        f"  subdivide [{query_id}] total={total_count} → {sub_q!r}",
+                        flush=True,
+                    )
+                    _discover_partition_recursive(
+                        sub_q,
+                        sub_id,
+                        seen=seen,
+                        excluded=excluded,
+                        seeds=seeds,
+                        max_new=max_new,
+                        sleep_s=sleep_s,
+                        query_stats=query_stats,
+                        depth=depth + 1,
+                    )
+                return
+        print(
+            f"  warn: partition [{query_id}] total_count={total_count}>1000 "
+            f"and cannot subdivide; capping at 1000 hits",
+            flush=True,
+        )
+
+    print(f"partition [{query_id}] {query!r} (api_total={total_count})", flush=True)
+    _collect_query_pages(
+        query,
+        query_id=query_id,
+        seen=seen,
+        excluded=excluded,
+        seeds=seeds,
+        max_new=max_new,
+        sleep_s=sleep_s,
+        query_stats=query_stats,
+    )
+
+
+def discover_seeds_partitioned(
+    *,
+    max_new: int,
+    min_new: int,
+    excluded: set[tuple[str, str]],
+    sleep_s: float,
+) -> dict[str, Any]:
+    """Grid of path × size × filename partitions; skip excluded repo+path."""
+    if not _token_present():
+        raise RuntimeError(
+            "--discover requires GH_TOKEN or GITHUB_TOKEN (code search needs auth)"
+        )
+
+    seen: set[tuple[str, str]] = set()
+    seeds: list[dict[str, Any]] = []
+    query_stats: list[dict[str, Any]] = []
+    partitions_scheduled = 0
+
+    for path_id, path_q in PATH_PARTITIONS:
+        for size_id, size_q, _lo, _hi in SIZE_PARTITIONS:
+            for fi, filename_q in enumerate(FILENAME_QUERIES):
+                if len(seeds) >= max_new:
+                    break
+                fn_id = "skill_md_upper" if fi == 0 else "skill_md_lower"
+                qid = f"p_{path_id or 'any'}_{size_id}_{fn_id}"
+                query = _build_query(filename_q=filename_q, path_q=path_q, size_q=size_q)
+                partitions_scheduled += 1
+                _discover_partition_recursive(
+                    query,
+                    qid,
+                    seen=seen,
+                    excluded=excluded,
+                    seeds=seeds,
+                    max_new=max_new,
+                    sleep_s=sleep_s,
+                    query_stats=query_stats,
+                    depth=0,
+                )
+                if sleep_s > 0:
+                    time.sleep(sleep_s)
+
+    n_partitions_executed = len(query_stats)
+    return {
+        "description": (
+            "M2 partitioned discovery (filename:SKILL.md / skill.md only). "
+            "Path and size qualifiers split GitHub's 1000-result search cap."
+        ),
+        "discovered_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "partition_for_scale": True,
+        "n_seeds": len(seeds),
+        "n_new_seeds": len(seeds),
+        "min_new_target": min_new,
+        "max_new": max_new,
+        "n_excluded_repo_paths": len(excluded),
+        "partitions_scheduled": partitions_scheduled,
+        "n_partitions_executed": n_partitions_executed,
+        "queries": query_stats,
+        "seeds": seeds,
+    }
+
+
+def merge_seed_documents(
+    base: dict[str, Any] | None,
+    new_doc: dict[str, Any],
+) -> dict[str, Any]:
+    """Union seeds by (repo, path); new_doc seeds appended after base."""
+    seen: set[tuple[str, str]] = set()
+    merged: list[dict[str, Any]] = []
+    for doc in (base, new_doc):
+        if not doc:
+            continue
+        for s in doc.get("seeds") or []:
+            key = (s.get("repo"), s.get("path"))
+            if not key[0] or not key[1] or key in seen:
+                continue
+            seen.add(key)
+            merged.append(s)
+    return {
+        "description": (
+            "Union of prior M2 discovery seeds and partitioned scale discover "
+            "(filename:SKILL.md / skill.md)."
+        ),
+        "discovered_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "n_seeds": len(merged),
+        "partition_for_scale": True,
+        "seeds": merged,
+    }
+
+
 def write_seeds(payload: dict[str, Any], out_path: Path) -> None:
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
@@ -374,6 +745,39 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         default=2.0,
         help="Seconds to sleep between search pages/queries (default 2.0)",
     )
+    parser.add_argument(
+        "--partition-for-scale",
+        action="store_true",
+        help=(
+            "With --discover: use path×size×filename grid to pass GitHub's 1000-hit "
+            "cap per query (SKILL.md / skill.md only)"
+        ),
+    )
+    parser.add_argument(
+        "--min-new-seeds",
+        type=int,
+        default=2500,
+        help="Target new unique seeds for --partition-for-scale (default 2500)",
+    )
+    parser.add_argument(
+        "--exclude-seeds",
+        action="append",
+        default=[],
+        metavar="FILE",
+        help="Seed JSON to exclude by repo+path (repeatable)",
+    )
+    parser.add_argument(
+        "--exclude-shards",
+        action="append",
+        default=[],
+        metavar="DIR",
+        help="Shard tree to exclude repo+path from record ids (repeatable)",
+    )
+    parser.add_argument(
+        "--union-out",
+        metavar="FILE",
+        help="Write union of --exclude-seeds file(s) and new seeds to this path",
+    )
     return parser.parse_args(argv)
 
 
@@ -383,17 +787,49 @@ def main(argv: list[str] | None = None) -> int:
         return live_sample(args.max_hits)
     if args.discover:
         try:
-            payload = discover_seeds(
-                max_results=max(1, args.max_results),
-                include_broader=args.include_broader,
-                sleep_s=max(0.0, args.sleep),
-            )
+            if args.partition_for_scale:
+                seed_files = [Path(p) for p in args.exclude_seeds]
+                shard_dirs = [Path(p) for p in args.exclude_shards]
+                excluded = load_excluded_repo_paths(seed_files, shard_dirs)
+                max_new = max(args.min_new_seeds, args.max_results, 1)
+                payload = discover_seeds_partitioned(
+                    max_new=max_new,
+                    min_new=max(1, args.min_new_seeds),
+                    excluded=excluded,
+                    sleep_s=max(0.0, args.sleep),
+                )
+                if args.union_out:
+                    base_doc = None
+                    if seed_files:
+                        for sf in seed_files:
+                            if sf.is_file():
+                                base_doc = json.loads(sf.read_text(encoding="utf-8"))
+                                break
+                    union = merge_seed_documents(base_doc, payload)
+                    write_seeds(union, Path(args.union_out))
+                    print(
+                        f"Union {union['n_seeds']} seeds → {args.union_out}",
+                        flush=True,
+                    )
+            else:
+                payload = discover_seeds(
+                    max_results=max(1, args.max_results),
+                    include_broader=args.include_broader,
+                    sleep_s=max(0.0, args.sleep),
+                )
         except Exception as exc:  # noqa: BLE001 — CLI boundary
             print(f"error: {exc}", file=sys.stderr)
             return 1
         out = Path(args.out)
         write_seeds(payload, out)
-        print(f"\nWrote {payload['n_seeds']} seeds → {out}")
+        label = "new" if args.partition_for_scale else ""
+        print(f"\nWrote {payload['n_seeds']} {label} seeds → {out}")
+        if args.partition_for_scale:
+            print(
+                f"partitions_executed={payload.get('n_partitions_executed')} "
+                f"min_new_target={payload.get('min_new_target')}",
+                flush=True,
+            )
         return 0 if payload["n_seeds"] > 0 else 2
     print_planned_queries(include_broader=args.include_broader)
     return 0

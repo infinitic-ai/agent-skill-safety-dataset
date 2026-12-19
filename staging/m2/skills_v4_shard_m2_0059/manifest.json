@@ -1,0 +1,77 @@
+{
+  "shard_name": "skills_v4_shard_m2_0059",
+  "created_at": "2026-12-18T18:35:41Z",
+  "n_records": 11,
+  "total_token_count": 53471,
+  "truncated_count": 0,
+  "license_unknown_count": 0,
+  "jsonl_file": "skills_v4_shard_m2_0059.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0059.sha256",
+  "sha256": "61f8adde8e0540cf5b8a562776f80d86e1d65a6e3a90d6103cb37d94b6b2fb6b",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:markmhendrickson/neotoma@5096f02c1c4f:.cursor/skills/audit/SKILL.md",
+    "gh:aide-family/moon-web@17bd06a2ae93:.cursor/skills/antd/SKILL.md",
+    "gh:ADevillers/Pupil@c51ee893e23b:.cursor/skills/pupil/SKILL.md",
+    "gh:pidifa/rhctl@11583fc4edda:.cursor/skills/rhctl/SKILL.md",
+    "gh:aide-family/moon-web@17bd06a2ae93:.cursor/skills/ahooks/SKILL.md",
+    "gh:giang6283623/minimal-vibe-coding-kit@e36eee672f27:.cursor/skills/claim/SKILL.md",
+    "gh:tiansivive/yap@b994e7f7245c:.cursor/skills/load/SKILL.md",
+    "gh:MohamedAbdallah-14/prompt-to-asset@1e66880c2a2a:.cursor/skills/logo/SKILL.md",
+    "gh:yaralahruthik/find-me-a-job@94494fd89af0:.cursor/skills/fh/SKILL.md",
+    "gh:giang6283623/minimal-vibe-coding-kit@e36eee672f27:.cursor/skills/tutien/SKILL.md",
+    "gh:ertra/pm-brain-for-cursor@2aa7ac7d50dc:.cursor/skills/start/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 59,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "customerio/gist-web",
+        "path": ".cursor/skills/pr/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/customerio/gist-web/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "mako-ai/mako",
+        "path": ".cursor/skills/pr/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/mako-ai/mako/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "queen-of-code/alexa-recipe-app",
+        "path": ".cursor/skills/plan/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/queen-of-code/alexa-recipe-app/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "queen-of-code/alexa-recipe-app",
+        "path": ".cursor/skills/ship/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/queen-of-code/alexa-recipe-app/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "queen-of-code/alexa-recipe-app",
+        "path": ".cursor/skills/build/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/queen-of-code/alexa-recipe-app/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": []
+}

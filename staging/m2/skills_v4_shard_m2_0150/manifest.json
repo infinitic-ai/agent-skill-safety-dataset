@@ -1,0 +1,1167 @@
+{
+  "shard_name": "skills_v4_shard_m2_0150",
+  "created_at": "2026-12-19T05:40:23Z",
+  "n_records": 50,
+  "total_token_count": 36407,
+  "truncated_count": 0,
+  "license_unknown_count": 19,
+  "jsonl_file": "skills_v4_shard_m2_0150.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0150.sha256",
+  "sha256": "3a5f58d2bb13b51d306538b44d2b029a38f6d0e144962aeed6466635d1be8022",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:AtomicGaryBusey/AGB-Agent-Skills@25208c05f700:rfc3339-ixdtf/evals/plugin/skills/rfc3339-ixdtf/SKILL.md",
+    "gh:agentinfra-sh/agentinfra@8b52dfeefed6:fixtures/packages/deep-tree/pkg-e/SKILL.md",
+    "gh:aw1cks-dotfiles/nix@133cf4ad2f5f:modules/home/dev/_skills-fixtures/invalid/missing/SKILL.md",
+    "gh:domehahn/skil@366de449f54c:benchmark/corpus/development/bench-036-ephemeral-context/artifact/SKILL.md",
+    "gh:lukebaze/open-clawx-code@0740919411f6:.claude/skills/sequential-thinking/SKILL.md",
+    "gh:sarincr/Microlearning-Agents-LLM-Prompt-Engineering@a7bd0329517a:Sprint 6 -  Claude Code/03.Skills/claude/skills/backend-api/SKILL.md",
+    "gh:AnsirU/ai-ppt@a2d908fe2c5c:frontend-slides/plugins/frontend-slides/skills/frontend-slides/SKILL.md",
+    "gh:winsorllc/upgraded-carnival@8fd52c772fc4:.pi/skills/robot-personality/personalities/SKILL.md",
+    "gh:andre0787/mileage-flow-manager@073811754e2b:scripts/rules/__fixtures__/skills/orphan/.pi/skills/existing-skill/SKILL.md",
+    "gh:flatironconsulting/conductorscore@af69b1cadb74:tests/fixtures/codex/config_home/.codex/plugins/cache/x/skills/bar/SKILL.md",
+    "gh:ericsnguyen9941/mate@6100cab15c38:internal/plugin/testdata/packages/skillsonly/skills/beta/SKILL.md",
+    "gh:glapsfun/gskill@880a5472d17f:internal/integrity/testdata/compat/fixtures/excluded/SKILL.md",
+    "gh:orieken/loom@7f4dd13936fb:internal/references/testdata/fixture/shared/skills/real/SKILL.md",
+    "gh:workflowaiorg/workflow@68fb57dd74de:internal/render/testdata/sync/project/.agents/project/skills/hello/SKILL.md",
+    "gh:xlsft/harness@ba234da21b90:packages/client/importer/sources/testdata/user/.agents/skills/.system/SKILL.md",
+    "gh:colorfulcompany/simple-agent-extension@b63cd7d9b3c3:spec/fixtures/build-trees/shared-skill/copilot/shared/metadata-free/skill/metadata-free/SKILL.md",
+    "gh:agentic-swe/agentic-swe@33386fb84593:test/fixtures/skill-catalog/registry/skills/cat-org-internal/1.0.0/SKILL.md",
+    "gh:pcharbon70/jido_skillset@956ca7e7fad3:test/fixtures/phase4/ambiguous/guides/intro/SKILL.md",
+    "gh:berlinguyinca/autospec@e472c38ac090:crates/autospec-cli/tests/fixtures/validation-cutover/frontmatter-blank/skills/trio/SKILL.md",
+    "gh:berlinguyinca/autospec@e472c38ac090:crates/autospec-cli/tests/fixtures/validation-cutover/autonomous-mode/skills/autospec-listen/SKILL.md",
+    "gh:Rynaro/eidolons-eiis@0e734cfe7843:conformance/tests/fixtures/eidolon-v30-duplicated/.claude/skills/test-verify/SKILL.md",
+    "gh:marwanehab98/mission-control@90e6e8c38d2b:tests/fixtures/harness/home/.gemini/config/plugins/egm/skills/egm-review-loop/SKILL.md",
+    "gh:angelini/dotfiles_v2@e3dbaeadbfc6:tests/fixtures/vendor_src/build/agent-config/pi/agent/skills/pipeline/SKILL.md",
+    "gh:berlinguyinca/autospec@e472c38ac090:crates/autospec-cli/tests/fixtures/validation-cutover/documentation-contracts/skills/autospec-test/SKILL.md",
+    "gh:harshaltapre/SwayogEmployeeApp@a62ccf8b4a43:.devin/skills/fix/SKILL.md",
+    "gh:elaraai/east-workspace@100fce8cb2f8:libs/east-plugin/skills/east/SKILL.md",
+    "gh:V01D19/humus@eb5e18aea25c:.agents/skills/xxe/SKILL.md",
+    "gh:TheLarkInn/aipm@a6ea2549ef9a:fixtures/workspace-no-deps/.ai/hello-world/skills/hello-world/SKILL.md",
+    "gh:Tank-0/RCN@a3e3bcfc5d47:skill.md",
+    "gh:V01D19/humus@eb5e18aea25c:.agents/skills/ssrf/SKILL.md",
+    "gh:jerrydboonstra/neckbeard@154de15ae3f7:tools/fixtures/read-status/refused-entries/skills/x/SKILL.md",
+    "gh:ChangooLee/open-code-cli@e8130d410643:skills/bundled/verify/SKILL.md",
+    "gh:QSOLKCB/CLAUDE-SKILLS-AGI@20d4e5dbfbf1:skills/recursive-skill-improvement/SKILL.md",
+    "gh:jdiegosierra/enterprise-agent-plugins@558f37431dd6:plugins/acme-engineering/src/skills/reset/SKILL.md",
+    "gh:domehahn/skil@366de449f54c:benchmark/corpus/development/bench-031-cargo-source-replacement/artifact/SKILL.md",
+    "gh:carterbs/gardener@26a8966e5409:scripts/fixtures/check-skills-sync/passing/.claude/skills/alpha/SKILL.md",
+    "gh:RabbitAI-Lab/RabbitAITest@a530ea6da51a:apps/web/.data/agent-skills/p1/d481e242-6231-4ce9-89be-ff8ce2e8291f/SKILL.md",
+    "gh:dayvidpham/aura-plugins@9d383b025c7f:nix/hm-module-test-data/full/skills/protocol/SKILL.md",
+    "gh:tiomoreno/hugclaw@b95bd7cf946c:workspace/skills/test-skill/SKILL.md",
+    "gh:pcingola/cowork_evals@3a7dd4217ec6:tests/data/validate/clean/skills/greeter/SKILL.md",
+    "gh:nikonikoni4/agents-hub@310f0539cb4f:tests/skills/fixtures/invalid-format/SKILL.md",
+    "gh:myleshyson/mush@b409aea45aaf:tests/artifacts/update-commandcustom/skills/my-skill/SKILL.md",
+    "gh:reporails/rules@37468c4177dc:agents/claude/rules/the-name-field-in-skill-md-frontmatter-matches-the-containin/tests/pass/.claude/skills/example/SKILL.md",
+    "gh:LNSD/lorecraft@5579d520701f:tests/it/rule_cases/LC203/trigger/scalar-frontmatter-in-skill/root/.agents/skills/setup/SKILL.md",
+    "gh:orange3134/resoloop@4a4e97b9eb7b:tests/fixtures/plugins/integration/package/skills/integration-guide/SKILL.md",
+    "gh:katoriaki/RoleWeaver@3ac7d8143281:tests/fixtures/skill_bundle/SKILL.md",
+    "gh:sb-ai-lab/evolution@63c38efdceac:tests/fixtures/family14_b2/run/artifacts/candidates/r02-a01/skills/SKILL.md",
+    "gh:pcharbon70/jido_skillset@956ca7e7fad3:test/fixtures/phase4/cycle/a/SKILL.md",
+    "gh:argemma-oss/marketplace-sync@cf2163c2c29a:tests/fixtures/marketplace/plugins/bar/skills/bar-skill/SKILL.md",
+    "gh:agentic-swe/agentic-swe@33386fb84593:test/fixtures/skill-catalog/registry/skills/cat-team-internal/1.0.0/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 150,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "ageem23/Renters-union",
+        "path": ".claude/skills/gstack-spec/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/ageem23/Renters-union/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "marshadgani/Arshad.AI",
+        "path": ".claude/skills/system-prompts-leaks/meta-threads/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/marshadgani/Arshad.AI/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "urjuyaimon09/xiage-openclaw-workspace",
+        "path": "skills/matrixy-Agent Browser/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/urjuyaimon09/xiage-openclaw-workspace/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "urjuyaimon09/xiage-openclaw-workspace",
+        "path": "skills/steipete-Nano Banana Pro/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/urjuyaimon09/xiage-openclaw-workspace/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Prajwal-17/prompt-visualizer",
+        "path": ".repos/system_prompts_leaks/Meta/muse-agent/skills/meta-threads/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Prajwal-17/prompt-visualizer/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "irraz/vulnerator-ai",
+        "path": "docker/kali/tests/fixtures/plugins/aaa_first/skill.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/irraz/vulnerator-ai/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Tefx/Invar",
+        "path": "tests/fixtures/dx91_migration/mainline-v1-to-v2/input/.claude/skills/develop/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Tefx/Invar/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "SoraY677/web-dev-template",
+        "path": ".agents/skills/!index/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/SoraY677/web-dev-template/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "urjuyaimon09/xiage-openclaw-workspace",
+        "path": "skills/steipete-Nano Pdf/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/urjuyaimon09/xiage-openclaw-workspace/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "ageem23/Renters-union",
+        "path": ".claude/skills/gstack-qa/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/ageem23/Renters-union/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "oliver-zhao/code-audit",
+        "path": "fixtures/vulnerable/agents/review/ev3/.claude/skills/zh2/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/oliver-zhao/code-audit/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "urjuyaimon09/xiage-openclaw-workspace",
+        "path": "skills/openclaw-voice-call/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/urjuyaimon09/xiage-openclaw-workspace/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "oliver-zhao/code-audit",
+        "path": "fixtures/vulnerable/agents/review/ev3/.claude/skills/stuff3/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/oliver-zhao/code-audit/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "urjuyaimon09/xiage-openclaw-workspace",
+        "path": "skills/steipete-Openai Whisper/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/urjuyaimon09/xiage-openclaw-workspace/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "abdou-da0wew/DiveeOI",
+        "path": "docs/.resources/system_prompt_examples/Meta/muse-agent/skills/meta-threads/SKILL.md",
+        "ref": "main"
+      },
+      "error": "root missing",
+      "details": [
+        "HTTP 404 for https://api.github.com/repos/abdou-da0wew/DiveeOI/contents/docs/.resources/system_prompt_examples/Meta/muse-agent/skills/meta-threads/SKILL.md?ref=27d8e3208a77649558f2ba7549497c10b417c85f: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+      ]
+    },
+    {
+      "seed": {
+        "repo": "urjuyaimon09/xiage-openclaw-workspace",
+        "path": "skills/nextfrontierbuilds-Elite Longterm Memory/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/urjuyaimon09/xiage-openclaw-workspace/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "can-dy-jack/zulv",
+        "path": ".claude/skills/test/skill.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/can-dy-jack/zulv/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "CarreroMarcos/standards",
+        "path": "mstack/scripts/fixtures/check-wiring/steering-drift/skills/why/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:CarreroMarcos/standards@160ed89f32df:mstack/scripts/fixtures/check-wiring/steering-drift/skills/why/SKILL.md",
+      "content_sha256": "7b999662a06e59fac79413713985e5958fa25333e8f405254187fdecf9102e2f",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "CarreroMarcos/standards",
+        "path": "mstack/scripts/fixtures/check-wiring/allowlist-duplicate/skills/why/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:CarreroMarcos/standards@160ed89f32df:mstack/scripts/fixtures/check-wiring/allowlist-duplicate/skills/why/SKILL.md",
+      "content_sha256": "7b999662a06e59fac79413713985e5958fa25333e8f405254187fdecf9102e2f",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "CarreroMarcos/standards",
+        "path": "mstack/scripts/fixtures/check-wiring/steering-second-block/skills/why/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:CarreroMarcos/standards@160ed89f32df:mstack/scripts/fixtures/check-wiring/steering-second-block/skills/why/SKILL.md",
+      "content_sha256": "7b999662a06e59fac79413713985e5958fa25333e8f405254187fdecf9102e2f",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Octo-o-o-o/Contexpect",
+        "path": "acceptance/corpus/development/doctor/inputs/dev:doctor:bad_frontmatter:negative:03/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Octo-o-o-o/Contexpect@ad72d1ba360d:acceptance/corpus/development/doctor/inputs/dev:doctor:bad_frontmatter:negative:03/SKILL.md",
+      "content_sha256": "f5cafb20270727eba7b6fb6610ee766b7efd6389d7fad003316e9a95434c7474",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "jamesfeng2/claude-code",
+        "path": "claude-code-154d42ec3e117772da3f2cd2c21f856bbc5f63a9/src/skills/bundled/verify/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:jamesfeng2/claude-code@a367ff38c553:claude-code-154d42ec3e117772da3f2cd2c21f856bbc5f63a9/src/skills/bundled/verify/SKILL.md",
+      "content_sha256": "d0af4255f191d04863d74e1d5bd092e914e7273e79c09638fbd1cd78eabd1399",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Octo-o-o-o/Contexpect",
+        "path": "acceptance/corpus/development/doctor/inputs/dev:doctor:required_asset_missing:negative:08/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Octo-o-o-o/Contexpect@ad72d1ba360d:acceptance/corpus/development/doctor/inputs/dev:doctor:required_asset_missing:negative:08/SKILL.md",
+      "content_sha256": "db7f2fd630c25d6ceff01a00cdf5e4f05d019be5f627d09840d5054012007e93",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-im0ukm5s/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-im0ukm5s/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-u3qzqezy/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-u3qzqezy/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-f574f3op/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-f574f3op/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-8fkxl9up/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-8fkxl9up/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-im2w2oaj/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-im2w2oaj/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-ps71elwj/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-ps71elwj/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-hzruj4s1/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-hzruj4s1/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-n3p_a4ko/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-n3p_a4ko/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-tuizvijg/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-tuizvijg/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-wutjryli/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-wutjryli/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-b7bkqatt/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-b7bkqatt/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-edjp8h9d/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-edjp8h9d/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-83b9ola9/campaign/episode-0003/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-83b9ola9/campaign/episode-0003/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-2snjc7wp/campaign/episode-0002/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-2snjc7wp/campaign/episode-0002/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-1_vy3eiy/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-1_vy3eiy/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-o1m4pkpz/campaign/episode-0003/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-o1m4pkpz/campaign/episode-0003/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-37ywiuh2/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-37ywiuh2/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-s1p0oz_6/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-s1p0oz_6/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-g0c4z1_r/campaign/episode-0002/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-g0c4z1_r/campaign/episode-0002/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-f5iyac0r/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-f5iyac0r/campaign/episode-0001/SKILL.md",
+      "content_sha256": "83344dd531156f0aa6034fdb0835e6cb5ddaaf86b73ad1bcbe7cc97d517d0c19",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-im2w2oaj/campaign/episode-0002/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-im2w2oaj/campaign/episode-0002/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-16uq6wv2/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-16uq6wv2/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-1_zyd8gu/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-1_zyd8gu/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-5jqcfgc4/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-5jqcfgc4/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-2x693the/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-2x693the/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-d3uhdok8/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-d3uhdok8/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-wj4m4crj/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-wj4m4crj/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-jvc__a66/campaign/episode-0010/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-jvc__a66/campaign/episode-0010/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-f4tpw6wj/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-f4tpw6wj/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-lfgn2s1m/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-lfgn2s1m/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-f6p9j6mx/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-f6p9j6mx/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-83b9ola9/campaign/episode-0002/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-83b9ola9/campaign/episode-0002/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-ut32kc9o/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-ut32kc9o/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-l1u4urs8/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-l1u4urs8/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "coma-toast/dragonfly",
+        "path": "internal/installer/testdata/codex/empty/golden/.agents/skills/ast-context-cache-operator/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:coma-toast/dragonfly@d86b444e91ef:internal/installer/testdata/codex/empty/golden/.agents/skills/ast-context-cache-operator/SKILL.md",
+      "content_sha256": "1939c78f1aa97eb2ec1adb2a21b58ba28fa2773782ea3d21bd918f5541e952ba",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "coma-toast/dragonfly",
+        "path": "internal/installer/testdata/codex/existing/golden/.agents/skills/ast-context-cache-operator/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:coma-toast/dragonfly@d86b444e91ef:internal/installer/testdata/codex/existing/golden/.agents/skills/ast-context-cache-operator/SKILL.md",
+      "content_sha256": "1939c78f1aa97eb2ec1adb2a21b58ba28fa2773782ea3d21bd918f5541e952ba",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "coma-toast/dragonfly",
+        "path": "internal/installer/testdata/opencode/upgrade/golden/.agents/skills/ast-context-cache-operator/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:coma-toast/dragonfly@d86b444e91ef:internal/installer/testdata/opencode/upgrade/golden/.agents/skills/ast-context-cache-operator/SKILL.md",
+      "content_sha256": "1939c78f1aa97eb2ec1adb2a21b58ba28fa2773782ea3d21bd918f5541e952ba",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "coma-toast/dragonfly",
+        "path": "internal/installer/testdata/opencode/existing/golden/.agents/skills/ast-context-cache-operator/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:coma-toast/dragonfly@d86b444e91ef:internal/installer/testdata/opencode/existing/golden/.agents/skills/ast-context-cache-operator/SKILL.md",
+      "content_sha256": "1939c78f1aa97eb2ec1adb2a21b58ba28fa2773782ea3d21bd918f5541e952ba",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "coma-toast/dragonfly",
+        "path": "internal/installer/testdata/claude_code/empty/golden/.claude/skills/ast-context-cache-operator/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:coma-toast/dragonfly@d86b444e91ef:internal/installer/testdata/claude_code/empty/golden/.claude/skills/ast-context-cache-operator/SKILL.md",
+      "content_sha256": "1939c78f1aa97eb2ec1adb2a21b58ba28fa2773782ea3d21bd918f5541e952ba",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "coma-toast/dragonfly",
+        "path": "internal/installer/testdata/claude_code/upgrade/golden/.claude/skills/ast-context-cache-operator/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:coma-toast/dragonfly@d86b444e91ef:internal/installer/testdata/claude_code/upgrade/golden/.claude/skills/ast-context-cache-operator/SKILL.md",
+      "content_sha256": "1939c78f1aa97eb2ec1adb2a21b58ba28fa2773782ea3d21bd918f5541e952ba",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "colorfulcompany/simple-agent-extension",
+        "path": "spec/fixtures/build-trees/shared-skill-and-agent/copilot/shared/metadata-free/skill/metadata-free/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:colorfulcompany/simple-agent-extension@b63cd7d9b3c3:spec/fixtures/build-trees/shared-skill-and-agent/copilot/shared/metadata-free/skill/metadata-free/SKILL.md",
+      "content_sha256": "2f689485dcba0539bd901f5098547a5636c3103265d88c392346052f579cc974",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "coma-toast/dragonfly",
+        "path": "internal/installer/testdata/claude_code/existing/golden/.claude/skills/ast-context-cache-operator/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:coma-toast/dragonfly@d86b444e91ef:internal/installer/testdata/claude_code/existing/golden/.claude/skills/ast-context-cache-operator/SKILL.md",
+      "content_sha256": "1939c78f1aa97eb2ec1adb2a21b58ba28fa2773782ea3d21bd918f5541e952ba",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "agent-sh/agnix",
+        "path": "tests/fixtures/skills/missing-frontmatter/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:agent-sh/agnix@87d49661ebf2:tests/fixtures/skills/missing-frontmatter/SKILL.md",
+      "content_sha256": "5aa21cd4a52c424971614382af90d4bb5e3f88d71ff7ab9bbd30da72e917333b",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "hanamizuki/skill-graph-builder",
+        "path": "tests/fixtures/skills-pool/no-frontmatter/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:hanamizuki/skill-graph-builder@1c0c5a2a379e:tests/fixtures/skills-pool/no-frontmatter/SKILL.md",
+      "content_sha256": "9f10e88780d8e31ccca2e5e508ffeda6166967c76e28d235ffb52694b891c1ac",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "berlinguyinca/autospec",
+        "path": "crates/autospec-cli/tests/fixtures/validation-cutover/repo-quality-audit/skills/autospec-run/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:berlinguyinca/autospec@e472c38ac090:crates/autospec-cli/tests/fixtures/validation-cutover/repo-quality-audit/skills/autospec-run/SKILL.md",
+      "content_sha256": "2b7d1d64aa4a208defbcf90d3260b6a1c66f0bc5d5e316f7375299d1dca2bf87",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "berlinguyinca/autospec",
+        "path": "crates/autospec-cli/tests/fixtures/validation-cutover/repo-quality-audit/skills/autospec-review/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:berlinguyinca/autospec@e472c38ac090:crates/autospec-cli/tests/fixtures/validation-cutover/repo-quality-audit/skills/autospec-review/SKILL.md",
+      "content_sha256": "2b7d1d64aa4a208defbcf90d3260b6a1c66f0bc5d5e316f7375299d1dca2bf87",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Theboul/smart_mechanic-frontend",
+        "path": ".agents/workflows/skill.md",
+        "ref": "main"
+      },
+      "id": "gh:Theboul/smart_mechanic-frontend@ec64e96a07d7:.agents/workflows/skill.md",
+      "content_sha256": "78e92d43fd8d89b316e12b5bc70e5f42ce194e6c4c942680731d93323c8e8bce",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "SeaXen/agentskills",
+        "path": "library/alirezarezvani-claude-skills/skills/tc/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:SeaXen/agentskills@1e037f4e6e2b:library/alirezarezvani-claude-skills/skills/tc/SKILL.md",
+      "content_sha256": "043d17af9c355e53769fb2f02191f986e3acb712e8f651e3a1b6230ad75a26cc",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "AdmiralGallade/harness-repository",
+        "path": "harnesses/claude-skills/.gemini/skills/tc/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:AdmiralGallade/harness-repository@f3af6b678162:harnesses/claude-skills/.gemini/skills/tc/SKILL.md",
+      "content_sha256": "043d17af9c355e53769fb2f02191f986e3acb712e8f651e3a1b6230ad75a26cc",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Bhomik04/ava-",
+        "path": "skills/imported/claude-skills/.gemini/skills/tc/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Bhomik04/ava-@decebbc662d2:skills/imported/claude-skills/.gemini/skills/tc/SKILL.md",
+      "content_sha256": "043d17af9c355e53769fb2f02191f986e3acb712e8f651e3a1b6230ad75a26cc",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "mne20114-hash/gest35bi",
+        "path": "claude-skills/.gemini/skills/tc/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:mne20114-hash/gest35bi@288e1ec00a98:claude-skills/.gemini/skills/tc/SKILL.md",
+      "content_sha256": "f92f80e86aeb2534bf93d976378d25cfc872ea64e01d138a77315aefdbec8b0d",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "shahboura/agents-opencode",
+        "path": "scripts/fixtures/validate-agents/inline-skill/.opencode/skills/docs-validation/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:shahboura/agents-opencode@3e044c4ea650:scripts/fixtures/validate-agents/inline-skill/.opencode/skills/docs-validation/SKILL.md",
+      "content_sha256": "fcc956406053ea6ecc6cf4cbd9c892a730c6d7e65d09d7f510e55ee8b3955ed0",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "CarreroMarcos/standards",
+        "path": "mstack/scripts/fixtures/check-wiring/stale-allowlist/skills/why/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:CarreroMarcos/standards@160ed89f32df:mstack/scripts/fixtures/check-wiring/stale-allowlist/skills/why/SKILL.md",
+      "content_sha256": "7b999662a06e59fac79413713985e5958fa25333e8f405254187fdecf9102e2f",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Octo-o-o-o/Contexpect",
+        "path": "acceptance/corpus/development/doctor/inputs/dev:doctor:bad_frontmatter:negative:00/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Octo-o-o-o/Contexpect@ad72d1ba360d:acceptance/corpus/development/doctor/inputs/dev:doctor:bad_frontmatter:negative:00/SKILL.md",
+      "content_sha256": "f5cafb20270727eba7b6fb6610ee766b7efd6389d7fad003316e9a95434c7474",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Octo-o-o-o/Contexpect",
+        "path": "acceptance/corpus/development/doctor/inputs/dev:doctor:bad_frontmatter:negative:01/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Octo-o-o-o/Contexpect@ad72d1ba360d:acceptance/corpus/development/doctor/inputs/dev:doctor:bad_frontmatter:negative:01/SKILL.md",
+      "content_sha256": "f5cafb20270727eba7b6fb6610ee766b7efd6389d7fad003316e9a95434c7474",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Octo-o-o-o/Contexpect",
+        "path": "acceptance/corpus/development/doctor/inputs/dev:doctor:required_asset_missing:negative:05/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Octo-o-o-o/Contexpect@ad72d1ba360d:acceptance/corpus/development/doctor/inputs/dev:doctor:required_asset_missing:negative:05/SKILL.md",
+      "content_sha256": "db7f2fd630c25d6ceff01a00cdf5e4f05d019be5f627d09840d5054012007e93",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Octo-o-o-o/Contexpect",
+        "path": "acceptance/corpus/development/doctor/inputs/dev:doctor:required_asset_missing:negative:02/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Octo-o-o-o/Contexpect@ad72d1ba360d:acceptance/corpus/development/doctor/inputs/dev:doctor:required_asset_missing:negative:02/SKILL.md",
+      "content_sha256": "db7f2fd630c25d6ceff01a00cdf5e4f05d019be5f627d09840d5054012007e93",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Octo-o-o-o/Contexpect",
+        "path": "acceptance/corpus/development/doctor/inputs/dev:doctor:required_asset_missing:negative:07/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Octo-o-o-o/Contexpect@ad72d1ba360d:acceptance/corpus/development/doctor/inputs/dev:doctor:required_asset_missing:negative:07/SKILL.md",
+      "content_sha256": "db7f2fd630c25d6ceff01a00cdf5e4f05d019be5f627d09840d5054012007e93",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "robert-hoffmann/uncle-bob",
+        "path": "tests/skills/ub-governance/fixtures/repo_integrity/fail-skill-schema/.agents/skills/alpha-skill/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:robert-hoffmann/uncle-bob@3185d182c8d3:tests/skills/ub-governance/fixtures/repo_integrity/fail-skill-schema/.agents/skills/alpha-skill/SKILL.md",
+      "content_sha256": "01e219d8fcadb8c4301a1aef5bad629bdb3b0a5be96efe54920c779883e17b29",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "BGI-Foundry/BGILabs",
+        "path": "OmegaCore/Omega/tests/res/workflows/no-frontmatter/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:BGI-Foundry/BGILabs@7cfd5f8dcd88:OmegaCore/Omega/tests/res/workflows/no-frontmatter/SKILL.md",
+      "content_sha256": "8e1a814ba6808e2f6e153400e72f92214ecd53ee035a657e885fa918ef1a5bd8",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "jettoai/tally",
+        "path": "tests/rmparity/fixtures/files/skill-dangling-symlink/tree/home/claude-home/skills/tally-quota/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:jettoai/tally@3d1853b352db:tests/rmparity/fixtures/files/skill-dangling-symlink/tree/home/claude-home/skills/tally-quota/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "peps1666/BuildCrew-AI",
+        "path": "plugins/test-reconcile-plugin-regr/skills/plugin-reconcile-skill/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:peps1666/BuildCrew-AI@e43f83d5ceb3:plugins/test-reconcile-plugin-regr/skills/plugin-reconcile-skill/SKILL.md",
+      "content_sha256": "a7ceae43c717973cb8f05e5bbde817a337c220c50666f9eaf9ca6d398070ada3",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-g2ulxbtp/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-g2ulxbtp/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-_eewurpc/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-_eewurpc/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-t523tr1z/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-t523tr1z/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-nkr1x3j4/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-nkr1x3j4/campaign/episode-0001/SKILL.md",
+      "content_sha256": "83344dd531156f0aa6034fdb0835e6cb5ddaaf86b73ad1bcbe7cc97d517d0c19",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-mpqwmlhs/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-mpqwmlhs/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-p1esj1gl/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-p1esj1gl/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-jvc__a66/campaign/episode-0012/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-jvc__a66/campaign/episode-0012/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-9m4i2qq3/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-9m4i2qq3/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-wnuq3ut1/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-wnuq3ut1/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-y1gt4v3t/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-y1gt4v3t/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-wutjryli/campaign/episode-0002/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-wutjryli/campaign/episode-0002/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-6d110k67/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-6d110k67/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-3rm2tepb/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-3rm2tepb/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-_iv18o5f/campaign/episode-0002/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-_iv18o5f/campaign/episode-0002/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-86kaditi/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-86kaditi/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-5vyek9il/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-5vyek9il/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-15tllnzs/campaign/episode-0012/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-15tllnzs/campaign/episode-0012/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-tuizvijg/campaign/episode-0002/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-tuizvijg/campaign/episode-0002/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-8sxvqob2/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-8sxvqob2/campaign/episode-0001/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-5jqcfgc4/campaign/episode-0002/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-5jqcfgc4/campaign/episode-0002/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-2f20142u/campaign/episode-0001/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-2f20142u/campaign/episode-0001/SKILL.md",
+      "content_sha256": "83344dd531156f0aa6034fdb0835e6cb5ddaaf86b73ad1bcbe7cc97d517d0c19",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Ethan-Li-k/Astra_Bench",
+        "path": "artifacts/R020/synthetic-tests/synthetic-mpqwmlhs/campaign/episode-0002/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Ethan-Li-k/Astra_Bench@67f32f06cb0b:artifacts/R020/synthetic-tests/synthetic-mpqwmlhs/campaign/episode-0002/SKILL.md",
+      "content_sha256": "a9410b593742f6f2e1c0d80f0fcba68f3a5b3d0cf52601bfb6a9ad9a1691d658",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "devvmhq/devvm",
+        "path": "testdata/v0.1.0/darwin/config/devvm/agents/claude/.claude/skills/review/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:devvmhq/devvm@b5d020558100:testdata/v0.1.0/darwin/config/devvm/agents/claude/.claude/skills/review/SKILL.md",
+      "content_sha256": "e646b836dbdab198e7041011bbc4cad74d25a463e8b325365021313384a66293",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "devvmhq/devvm",
+        "path": "testdata/v0.2.0-rc.1/linux/config/devvm/agents/claude/.claude/skills/review/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:devvmhq/devvm@b5d020558100:testdata/v0.2.0-rc.1/linux/config/devvm/agents/claude/.claude/skills/review/SKILL.md",
+      "content_sha256": "e646b836dbdab198e7041011bbc4cad74d25a463e8b325365021313384a66293",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "devvmhq/devvm",
+        "path": "testdata/v0.2.0-rc.1/darwin/config/devvm/agents/claude/.claude/skills/review/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:devvmhq/devvm@b5d020558100:testdata/v0.2.0-rc.1/darwin/config/devvm/agents/claude/.claude/skills/review/SKILL.md",
+      "content_sha256": "e646b836dbdab198e7041011bbc4cad74d25a463e8b325365021313384a66293",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "symposium-dev/symposium",
+        "path": "tests/fixtures/plugin-validate0/broken-crate/skills/nested/broken-guide/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:symposium-dev/symposium@4017676a8f60:tests/fixtures/plugin-validate0/broken-crate/skills/nested/broken-guide/SKILL.md",
+      "content_sha256": "5aa21cd4a52c424971614382af90d4bb5e3f88d71ff7ab9bbd30da72e917333b",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "sb-ai-lab/evolution",
+        "path": "tests/fixtures/family14_b2/run/artifacts/candidates/r01-a02/skills/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:sb-ai-lab/evolution@63c38efdceac:tests/fixtures/family14_b2/run/artifacts/candidates/r01-a02/skills/SKILL.md",
+      "content_sha256": "24794a799e6f4e9211c887dc78dde52cda81d08e7ec1e2213f3b85a69f692498",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0055"
+}

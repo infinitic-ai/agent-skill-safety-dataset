@@ -1,0 +1,89 @@
+{
+  "shard_name": "skills_v4_shard_m2_0088",
+  "created_at": "2026-12-18T19:20:39Z",
+  "n_records": 24,
+  "total_token_count": 49431,
+  "truncated_count": 0,
+  "license_unknown_count": 2,
+  "jsonl_file": "skills_v4_shard_m2_0088.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0088.sha256",
+  "sha256": "5232fb582bdf466af8f61ebe49265631d2bbf41a83ee276c10bbd454310d0eea",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:Rabneba/skate-threejs@7251d3c6fac5:.cursor/skills/genex-ai-sfx/SKILL.md",
+    "gh:baijum/ukulele-companion@4540d30f0244:.cursor/skills/add-translations/SKILL.md",
+    "gh:Friz-zy/ai-capability-registry@56dc60a42e28:.cursor/skills/skill-inspector/SKILL.md",
+    "gh:waynesutton/agent-ready-component@a86238ff39cd:.cursor/skills/convex-auth/SKILL.md",
+    "gh:4NaNBo1/psd-to-figma@25a3ad6d2b70:.cursor/skills/sync-rules/SKILL.md",
+    "gh:vaibe-studio/vaibe-os@fdcdd2280eeb:.cursor/skills/weekly-review/SKILL.md",
+    "gh:charlieviettq/awesome-agent-skill@c567ae426d55:.cursor/skills/asgard-ai-platform/grad-info-economics/SKILL.md",
+    "gh:cemini23/Cybersecurity-wiki@5ea7630c92d7:.cursor/skills/auto-mode-redteam-precheck/SKILL.md",
+    "gh:ma1orek/replay@32ef5b0307e2:.cursor/skills/icon-design/SKILL.md",
+    "gh:zotoio/CRUX-Compress@a5530ce1590a:.cursor/skills/crux-skill-memory-meditation-report/SKILL.md",
+    "gh:michael-muir/software-factory@5dc5d37f01b4:.cursor/skills/retro/SKILL.md",
+    "gh:behl1anmol/MediatorLite@5eef6c0293e3:.cursor/skills/mediatorlite-observability/SKILL.md",
+    "gh:orieken/saturday-monorepo@6d08da9cf209:.cursor/skills/mcp-add/SKILL.md",
+    "gh:nicabarnimble/patina-mct@4c0479265df7:.cursor/skills/ub-mode/SKILL.md",
+    "gh:wuyilun/harness_engineering_for_cursor@01ed9307f5bc:.cursor/skills/quieter/SKILL.md",
+    "gh:AuraHQ-ai/aura@af9910a7e921:.cursor/skills/langfuse/SKILL.md",
+    "gh:Dragoon0x/meridian@9cfa5ce626dd:.cursor/skills/m-harden/SKILL.md",
+    "gh:BrokenLinc/quacker@575c9ba89903:.cursor/skills/quacker-ops/SKILL.md",
+    "gh:surya-manne/banana-universe@38b43dd2a468:.cursor/skills/coding-flow/SKILL.md",
+    "gh:d4rkpr10r-Labs/krellbot@b43be3cd02d6:.cursor/skills/krellbot-mcp/SKILL.md",
+    "gh:surya-manne/banana-universe@38b43dd2a468:.cursor/skills/load-context/SKILL.md",
+    "gh:mattpsvreis/mattpsvreis-portfolio@bf1f7844b8c5:.cursor/skills/add-component/SKILL.md",
+    "gh:dneprokos/ai-toolkit@ce1856b6e32d:.cursor/skills/educational-resource-searcher/SKILL.md",
+    "gh:tiffz/labs@8dc5e477983f:.cursor/skills/labs-url-state/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 88,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "doraemonkeys/sloc-guard",
+        "path": ".cursor/skills/docs-maintenance/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/doraemonkeys/sloc-guard/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "lgzarturo/frontend-fundamentals-lab",
+        "path": ".cursor/skills/android/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:lgzarturo/frontend-fundamentals-lab@09afc26480a4:.cursor/skills/android/SKILL.md",
+      "content_sha256": "eada334fa4610d3e7c1f80a00ef11ef216661c48d802f16288aab7cd3c118ebe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "lgzarturo/codeconductor",
+        "path": ".cursor/skills/android/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:lgzarturo/codeconductor@0f740c149f86:.cursor/skills/android/SKILL.md",
+      "content_sha256": "eada334fa4610d3e7c1f80a00ef11ef216661c48d802f16288aab7cd3c118ebe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "AGIBuild/dotnet.CI.template",
+        "path": ".cursor/skills/bootstrap5-ui/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:AGIBuild/dotnet.CI.template@5a645b71f914:.cursor/skills/bootstrap5-ui/SKILL.md",
+      "content_sha256": "4dc1655e01e8eb2ccb9835dee16dea010b07ab59e99ba96dbb7b1b5799f3acb2",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

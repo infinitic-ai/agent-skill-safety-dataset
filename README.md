@@ -22,8 +22,9 @@ See **[ROADMAP.md](./ROADMAP.md)** for the locked Option C policy, pipeline stag
 | `ROADMAP.md` | Locked Option C policy + ~1B token plan |
 | `docs/SOURCES.md` | SKILL.md discovery, reference-following rules, caps, license placeholder |
 | `schemas/record_v4.schema.json` | Production schema (`skill_md` + bundle / refs / caps + safety + structure) |
-| `collectors/` | SKILL.md discovery + M0/M1 Option C collectors (budgeted; rate-limited) |
-| `docs/M0.md` / `docs/M1.md` | Milestone runbooks (smoke → ~1M tokens) |
+| `collectors/` | SKILL.md discovery + M0/M1/M2 Option C collectors (budgeted; rate-limited) |
+| `docs/M0.md` / `docs/M1.md` / `docs/M2.md` | Milestone runbooks (smoke → ~1M → ~10M tokens) |
+| `docs/LABELING.md` | Draft labeling policy (sample audit; not every row manual) |
 | `agent_skill_safety_dataset_200-v3.jsonl` | v3 **template** JSONL |
 | `agent_skill_safety_dataset_200-v3_summary.json` | Template summary |
 | `DATASET_CARD_v3.md` | Template-era purpose, scope, limitations |
@@ -71,6 +72,15 @@ python3 -m collectors.run_m1 \
   --seeds collectors/fixtures/m1_seeds.json \
   --out-dir /tmp/m1_out \
   --target-tokens 1000000
+
+# M2 toward ~10M tokens + draft labels — see docs/M2.md and docs/LABELING.md
+python3 -m collectors.run_m2 \
+  --seeds collectors/fixtures/m2_seeds.json \
+  --out-dir /tmp/m2_out \
+  --seen-shards staging/m1 \
+  --target-tokens 10000000
+python3 -m collectors.label_draft --shards /tmp/m2_out \
+  --out staging/m2/m2_labels_draft.jsonl
 ```
 
 ## Storage

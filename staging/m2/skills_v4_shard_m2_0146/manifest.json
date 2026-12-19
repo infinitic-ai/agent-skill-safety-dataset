@@ -1,0 +1,120 @@
+{
+  "shard_name": "skills_v4_shard_m2_0146",
+  "created_at": "2026-12-19T05:29:04Z",
+  "n_records": 18,
+  "total_token_count": 59830,
+  "truncated_count": 0,
+  "license_unknown_count": 8,
+  "jsonl_file": "skills_v4_shard_m2_0146.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0146.sha256",
+  "sha256": "75fdd26ddd34bd1f20ec5d79087917dcafb5cc6762376f28643ce467f224820d",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:sat-yam09/omni-skill@d6d5c82ab65b:skills/tc/SKILL.md",
+    "gh:fernandopcmm/habilidaades@c4c88cfb3063:humanizer/SKILL.md",
+    "gh:brenfwd/charmi@d244a8e50ae6:.agents/skills/charmi/SKILL.md",
+    "gh:hipstersmoothie/forked@f20ea733630b:.claude/skills/commit/SKILL.md",
+    "gh:hipstersmoothie/forked@f20ea733630b:.claude/skills/deploy/SKILL.md",
+    "gh:naveendhaterwal/nos-skill-npm@360280f51f0a:templates/operational/SKILL.md",
+    "gh:johnalbertini14-glitch/openclaw-skills@87ab19434710:skills/ecashprotoc/ecashprotocol/SKILL.md",
+    "gh:fernandopcmm/habilidaades@c4c88cfb3063:aprofundador/SKILL.md",
+    "gh:angelayun/lyh_wch_practice@9370ccf4b32a:src/img/video/skill.md",
+    "gh:QSOLKCB/CLAUDE-SKILLS-AGI@20d4e5dbfbf1:skills/classified-skill/SKILL.md",
+    "gh:QSOLKCB/CLAUDE-SKILLS-AGI@20d4e5dbfbf1:skills/unconstitutional/SKILL.md",
+    "gh:lgzarturo/codeconductor@0f740c149f86:presets/agy/skills/commit/SKILL.md",
+    "gh:elaraai/east-workspace@100fce8cb2f8:libs/east-plugin/skills/e3/SKILL.md",
+    "gh:QSOLKCB/CLAUDE-SKILLS-AGI@20d4e5dbfbf1:skills/advanced-mathematics/SKILL.md",
+    "gh:Mabbit143/Claude-SKills@19392f7a0826:.gemini/skills/tc/SKILL.md",
+    "gh:msm47/Gitskil@56d41613d1ca:.gemini/skills/tc/SKILL.md",
+    "gh:jmcpheron/pico-quorum@989f5c853ef7:.claude/skills/pico-emu/SKILL.md",
+    "gh:tblakex01/artemis-moon-lander@ec9a27db3c37:.claude/skills/qa/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 146,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "mateodahas-ship-it/Presentaciones",
+        "path": "plugins/frontend-slides/skills/frontend-slides/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/mateodahas-ship-it/Presentaciones/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Gepsonka/JustERP",
+        "path": ".claude/skills/mcp-erp/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Gepsonka/JustERP/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Gaitz/Note",
+        "path": "raw-note/template/skill.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Gaitz/Note/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "aneeba-pixel/claude-skills",
+        "path": ".gemini/skills/tc/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:aneeba-pixel/claude-skills@84dc5a4f6ab9:.gemini/skills/tc/SKILL.md",
+      "content_sha256": "f92f80e86aeb2534bf93d976378d25cfc872ea64e01d138a77315aefdbec8b0d",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "mathconcepts/project-vidhya",
+        "path": ".claude/skills/cso/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:mathconcepts/project-vidhya@0b26eb4bc1d2:.claude/skills/cso/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "siegezf/MuseAI-Skills",
+        "path": "opt/hatch/skills/meta-threads/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:siegezf/MuseAI-Skills@ecb29650a8da:opt/hatch/skills/meta-threads/SKILL.md",
+      "content_sha256": "899b3b279885080a13901a6d666c0e9cb5b64ca9da083c5701d5bdeb17bfdfa0",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "mathconcepts/project-vidhya",
+        "path": ".claude/skills/ship/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:mathconcepts/project-vidhya@0b26eb4bc1d2:.claude/skills/ship/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "kettleofketchup/dotfiles",
+        "path": ".claude/skills/qa/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:kettleofketchup/dotfiles@db28001dc962:.claude/skills/qa/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0051"
+}

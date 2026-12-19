@@ -1,0 +1,75 @@
+{
+  "shard_name": "skills_v4_shard_m2_0028",
+  "created_at": "2026-12-18T18:19:41Z",
+  "n_records": 17,
+  "total_token_count": 40805,
+  "truncated_count": 0,
+  "license_unknown_count": 8,
+  "jsonl_file": "skills_v4_shard_m2_0028.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0028.sha256",
+  "sha256": "5ae4f4db518572feefd5a7b4d481653fd95a53f93aa85f7828cdcefa2b2d9870",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:TimLai666/installed-skills@c23df53bf5f6:scientific-skills_K-Dense-AI/protocolsio-integration/SKILL.md",
+    "gh:SirNosh/bmad-ml@803216b16b6b:bmad-ml/bmad-ml-pi/skills/ai-lab/research/bmad-ml-sage/SKILL.md",
+    "gh:Lucas-Belucci-Bellini/All-Skills-for-the-claude-code@8c4772eaf7d7:plugins/all-skills-collection/skills/otel-resource-detection-precedence/SKILL.md",
+    "gh:David-Li0406/meta-skill-evloving@ca3a33562898:skill-flow/data/skills-refined-autoskill-36k/skillsmp/thought-leadership/SKILL.md",
+    "gh:DerechoVirtual/jurisprudenciator@d13bab799f97:skills-individuales/seguridad-social-y-accidentes-de-trabajo/ingreso-minimo-vital-denegado-demanda-inss-154/SKILL.md",
+    "gh:dataroaring/skills@96c29154b26d:plugins/developer-writing/skills/writing-for-developer/SKILL.md",
+    "gh:anzihenry/script-writing@c416a639e0ef:docs/validation/v0.3.0/context/development/N02-context-r2/input/context/rules/ai-short-drama-continuity-update/SKILL.md",
+    "gh:majiayu000/claude-skill-registry@07cd5d8057c8:skills/other/agent-prompt-audit/SKILL.md",
+    "gh:brycewang-stanford/Awesome-Journal-Skills@9ee9df24ca6d:FSE-Skills/skills/fse-experiments/SKILL.md",
+    "gh:majiayu000/claude-skill-registry@07cd5d8057c8:skills/testing/pypict-skill-andre-sugai-cine-explorer-mvp-bl/SKILL.md",
+    "gh:guguzea/MC-AI-Coding-Assistant-Tool@cd7384e9fe0f:forge/1.19.4/.cursor/skills/mc-particle/SKILL.md",
+    "gh:majiayu000/claude-skill-registry-data@bdf69ad20809:other/mac-cleanup/SKILL.md",
+    "gh:ThomasMoreAI/legal-skills-open@2896ce4c0ca1:de/military/skills/soldatinnen-und-kdv/SKILL.md",
+    "gh:majiayu000/claude-skill-registry-data@bdf69ad20809:other/singular-report/SKILL.md",
+    "gh:CSlawyer1985/legal-skillhub@06595ae32013:skills/labor-law-kb-zh/SKILL.md",
+    "gh:ShulkwiSEC/bb-huge@ce33432c4817:skills/curated/bola-idor/SKILL.md",
+    "gh:Lonsdale201/wp-agent-skills@7eac3b10c3b5:acf/acf-custom-field-type/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 28,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "MaksymilianCzadowski/skills",
+        "path": "skills/engineering/setup-maks-skills/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/MaksymilianCzadowski/skills/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "SSZcreate/Pentab_server",
+        "path": ".agents/skills/cybersecurity/skills/performing-subdomain-enumeration-with-subfinder/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/SSZcreate/Pentab_server/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "SSZcreate/Pentab",
+        "path": ".agents/skills/cybersecurity/skills/performing-subdomain-enumeration-with-subfinder/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/SSZcreate/Pentab/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "liferay/liferay-portal",
+        "path": "workspaces/liferay-testray-workspace/.agents/skills/liferay-managed-manage-environments/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/liferay/liferay-portal/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": []
+}

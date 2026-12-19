@@ -1,0 +1,51 @@
+{
+  "shard_name": "skills_v4_shard_m2_0081",
+  "created_at": "2026-12-18T19:16:32Z",
+  "n_records": 6,
+  "total_token_count": 42201,
+  "truncated_count": 0,
+  "license_unknown_count": 6,
+  "jsonl_file": "skills_v4_shard_m2_0081.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0081.sha256",
+  "sha256": "7dc94fbe206d4af917f10a738e069e28bcf17bd104cc5611915f25f4c4c05cf2",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:ciptacodeteam/quantum-sport-backend@ee7ad527f104:.cursor/skills/midtrans-core-sandbox-testing/SKILL.md",
+    "gh:adthomps/adthomps.github.io@52f51bf05c8c:.cursor/skills/ecommerce/invoice-payments-review/SKILL.md",
+    "gh:gupta-builds/safereach@781d4a1b86ff:.cursor/skills/safereach-agent-boundary-reviewer/SKILL.md",
+    "gh:longlong007/decisive-skill@25e11ddc0c63:.cursor/skills/model-thinker/SKILL.md",
+    "gh:HebertFreitas/portfolio@f9b7af75b522:.cursor/skills/ui-ux-pro-max/SKILL.md",
+    "gh:jagodabie/body-harmony-BE@1cc1898871f3:.cursor/skills/add-domain-module/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 81,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "LuizBacaro/projetoRPG",
+        "path": ".cursor/skills/gurps-4e-requisitos-ficha-arena/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/LuizBacaro/projetoRPG/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "adthomps/apt-anet-integration-toolbox",
+        "path": ".cursor/skills/ecommerce/invoice-payments-review/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:adthomps/apt-anet-integration-toolbox@427736f365c7:.cursor/skills/ecommerce/invoice-payments-review/SKILL.md",
+      "content_sha256": "6593ea7bc09b27d2859793c07374c731fb0122741f921b2ec0b4d9240ceae901",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

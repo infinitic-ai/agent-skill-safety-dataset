@@ -1,0 +1,77 @@
+{
+  "shard_name": "skills_v4_shard_m2_0181",
+  "created_at": "2026-12-19T06:40:41Z",
+  "n_records": 15,
+  "total_token_count": 52019,
+  "truncated_count": 0,
+  "license_unknown_count": 1,
+  "jsonl_file": "skills_v4_shard_m2_0181.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0181.sha256",
+  "sha256": "4839f7cf51d3c304957a317ad487386e99cbad86a1261a42ec5df2ba67942c1d",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:brandonroberts/graft@ea9152c91590:.claude/skills/graft-sync/SKILL.md",
+    "gh:chawyehsu/clawcode@1c72c06d6ffe:res/src/skills/bundled/verify/SKILL.md",
+    "gh:bdsqqq/dots@2b6d423a28e5:modules/agents/skills/agent-desktop/SKILL.md",
+    "gh:DeskLabs-OpenSource/DeskVoice@ffda2e40aeb9:fences/__fixtures__/skills-mirror-is-in-sync/.claude/skills/deskvoice-gone/SKILL.md",
+    "gh:CharlyCst/spadebox@626e3b571a82:.claude/skills/maintain-docs/SKILL.md",
+    "gh:bitomule/musts@c3516e9ebfdb:plugin/skills/musts/SKILL.md",
+    "gh:fertile-org/coppice@5d19d23224d6:fixtures/plugins/builder-check/fail-portable-no-frontmatter/skills/hello/SKILL.md",
+    "gh:openshift-hyperfleet/kartograph@e91a4b4d34a4:.claude/skills/develop/SKILL.md",
+    "gh:pawbz/Interactive-Seismology.jl@898e2e210ec1:.claude/skills/pluto-widget-style/SKILL.md",
+    "gh:BayramAnnakov/followthrough@beee730daa67:skill/followthrough/SKILL.md",
+    "gh:amd-enterprise-ai/aim-engine@0a4a44346bee:.cursor/skills/release/SKILL.md",
+    "gh:olaservo/skilljack-mcp@7654952fd1f1:src/__fixtures__/skills/no-frontmatter/SKILL.md",
+    "gh:Kernel8901/ai-agent-skills-classification@f4cb2d49f766:\u5176\u4ed6/jeanclaw-arena/SKILL.md",
+    "gh:gram-data/tree-sitter-gram@fc44a5e9c8a5:tools/gram/skills/gram/SKILL.md",
+    "gh:dezkareid/ai-team@69c028966873:plugins/web-quality/skills/seo/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 181,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "NitorCreations/vault",
+        "path": ".agents/skills/plan-workflow/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/NitorCreations/vault/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "mtford90/httap",
+        "path": ".claude/skills/procsi/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/mtford90/httap/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "redplanetlabs/rama-ai-learn",
+        "path": ".claude/skills/lcb-complete/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/redplanetlabs/rama-ai-learn/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "JantonioFC/skillsbank",
+        "path": "skills/skills-run/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:JantonioFC/skillsbank@ca2a323c65f3:skills/skills-run/SKILL.md",
+      "content_sha256": "3d800bdaaeb8f804159cfbef5b62b5bb8f1e274615521fc08cf5790a7c89607b",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0086"
+}

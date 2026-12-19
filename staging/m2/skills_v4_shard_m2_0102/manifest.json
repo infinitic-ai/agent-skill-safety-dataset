@@ -1,0 +1,35 @@
+{
+  "shard_name": "skills_v4_shard_m2_0102",
+  "created_at": "2026-12-19T04:36:16Z",
+  "n_records": 9,
+  "total_token_count": 40822,
+  "truncated_count": 1,
+  "license_unknown_count": 8,
+  "jsonl_file": "skills_v4_shard_m2_0102.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0102.sha256",
+  "sha256": "f5ca15e8f0fab837f01a4be851786b74cdf1efc1625cbd349ea3849039a460ff",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:BedaBeda-Growth/bedabeda-growth-site@e497c3724230:skills/slug/SKILL.md",
+    "gh:k20050215/Research-Agent@a6b630eb1c2d:research-tool/tmp1lf5sw3v/runtime_skills/demo/SKILL.md",
+    "gh:sergical/skill-studio@275b91682320:fixtures/tree-hash/skills/nested/SKILL.md",
+    "gh:rektide/rekon@332896813b8e:praxis/beads/SKILL.md",
+    "gh:null0NULL123/finlab-astock@3b6bd21095ec:skills/technical-analysis/SKILL.md",
+    "gh:k20050215/Research-Agent@a6b630eb1c2d:research-tool/tmpanf1bx2d/runtime_skills/new-skill/SKILL.md",
+    "gh:dgca/mai@6fe9e3e5f422:plugins/assume-persona/skills/list/SKILL.md",
+    "gh:dgca/mai@6fe9e3e5f422:plugins/assume-persona/skills/status/SKILL.md",
+    "gh:valohai/valohai-skills@c9504e38572e:valohai-debug/skills/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 102,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [],
+  "dedup_dropped": [],
+  "renumbered_from": "skills_v4_shard_m2_0007"
+}

@@ -1,0 +1,81 @@
+{
+  "shard_name": "skills_v4_shard_m2_0133",
+  "created_at": "2026-12-19T05:01:11Z",
+  "n_records": 4,
+  "total_token_count": 42305,
+  "truncated_count": 0,
+  "license_unknown_count": 3,
+  "jsonl_file": "skills_v4_shard_m2_0133.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0133.sha256",
+  "sha256": "26dc02d9349a83e6088f42e44e71625fefd6759a150ba6976610d7568594df2f",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:Subash-08/martechrise-analytics@3b6211bba336:.claude/skills/schema-markup/SKILL.md",
+    "gh:vicyap/design-sprites@0a098df3dc37:.claude/skills/design-sprites/SKILL.md",
+    "gh:studyinbit/studyinbit.github.io@1af629e2715d:.claude/skills/frontend-design/SKILL.md",
+    "gh:hermes-max100/browser-harness-custom@422f52f27760:browser-harness-upstream/src/browser_harness/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 133,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "jkstudio99/typetojson",
+        "path": ".claude/skills/release/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:jkstudio99/typetojson@2fca8cd56a8b:.claude/skills/release/SKILL.md",
+      "content_sha256": "0990acc3955e3a6d662413d049ff7434833fdefd2be87ae7e45c024acc155104",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "jkstudio99/launchly",
+        "path": ".claude/skills/release/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:jkstudio99/launchly@a10bf067edd4:.claude/skills/release/SKILL.md",
+      "content_sha256": "0990acc3955e3a6d662413d049ff7434833fdefd2be87ae7e45c024acc155104",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "marktantongco/opencode-accomplishments",
+        "path": "skills/react-native-skills/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:marktantongco/opencode-accomplishments@3b1bf229e011:skills/react-native-skills/SKILL.md",
+      "content_sha256": "2f73349cfc4630255319c6c8dfc1b46a8996ace9d14d8e07563b165915918ec2",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "wangdong233/media-gen-mcp",
+        "path": ".doc-archive-snapshot/doc_v11/archify-investigation/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:wangdong233/media-gen-mcp@297326264ce1:.doc-archive-snapshot/doc_v11/archify-investigation/SKILL.md",
+      "content_sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "leduxro-prog/erp-dashboard",
+        "path": ".claude/skills/trailofbits-skills/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:leduxro-prog/erp-dashboard@6a943e1ac699:.claude/skills/trailofbits-skills/SKILL.md",
+      "content_sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0038"
+}

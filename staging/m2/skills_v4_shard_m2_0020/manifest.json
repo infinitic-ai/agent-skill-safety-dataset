@@ -1,0 +1,50 @@
+{
+  "shard_name": "skills_v4_shard_m2_0020",
+  "created_at": "2026-12-18T18:14:42Z",
+  "n_records": 8,
+  "total_token_count": 44799,
+  "truncated_count": 0,
+  "license_unknown_count": 7,
+  "jsonl_file": "skills_v4_shard_m2_0020.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0020.sha256",
+  "sha256": "f1f138a2b4813ee97c37e57d3053f8a79cc282c5b03b2e6de168dedeac7e2435",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:Kensan196948G/Construction-Enterprise-Operating-Platform@e85abb5a1a52:integrations/Civil-Construction-IMS/.claude/skills/swift-concurrency-6-2/SKILL.md",
+    "gh:David-Li0406/meta-skill-evloving@ca3a33562898:skill-flow/data/skills-refined-autoskill-36k/skillsmp/code-review-94/SKILL.md",
+    "gh:sbarteau2022/MetaSuperIntelligenceLabs-GlobalHack-A-thon-SoloDevTrack@3a2ceca9f113:CapabilityTreeSitter/03-AgenticRuntime/huggingface-skills-transformers-js/SKILL.md",
+    "gh:Auto-Skiller/plugboot@2c3838c68c47:_os/os-inbox/.os-inbox_gateway/engineering_methodologies/Architecture/gsd/skills/forensics/SKILL.md",
+    "gh:Zalamancer/autoStudio@1dce336729a4:AutoAnimation/.claude/worktrees/agent-af0a2f78/.claude/skills/repo-workflows/SKILL.md",
+    "gh:keenanario/3d-generated-ai-evaluation@eb82078fcad2:runs/gemini-3.8-flash/S3_robot_arm/rep_04/v2_fallback_hermes_home/skills/creative/humanizer/SKILL.md",
+    "gh:ibragimov-oasis/vibe-coder@bdd9f958d7bb:vc-kit/content/COMBINED/COMBINED/skills/skills-antigravity/source-antigravity-awesome-skills/plugins/antigravity-awesome-skills/skills/onboarding-cro/SKILL.md",
+    "gh:xtofuub/openrecon-ios@e1c6ace94816:skills/_upstream/anthropic-cybersecurity-skills/skills/performing-windows-artifact-analysis-with-eric-zimmerman-tools/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 20,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "FISCFED9/CLI",
+        "path": ".codex/skills/skills/lightning-channel-factories/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/FISCFED9/CLI/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "speakmancip/speakmanai-cc",
+        "path": "desktop-skills/org-plugins/speakmanai-sdlc/skills/generate-speakmanai-code/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/speakmancip/speakmanai-cc/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": []
+}

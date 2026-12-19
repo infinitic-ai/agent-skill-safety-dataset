@@ -1,0 +1,30 @@
+{
+  "shard_name": "skills_v4_shard_m2_0009",
+  "created_at": "2026-12-18T18:09:59Z",
+  "n_records": 5,
+  "total_token_count": 42667,
+  "truncated_count": 0,
+  "license_unknown_count": 0,
+  "jsonl_file": "skills_v4_shard_m2_0009.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0009.sha256",
+  "sha256": "4689ce02cb4e18c098e4265ba9326d7215d8b6e6ab927a9c380a89258a2bcd0f",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:shivamchopra7/claude-skill-directory@4eef67c9d815:skills/skills/axel-skill/SKILL.md",
+    "gh:cassiossousa/career-hub@85a31af53570:.agents/skills/hill-climb/SKILL.md",
+    "gh:sakamoto-family-smile/agent_monorepo@9ba9850d8b0d:.claude/skills/ecc/videodb/SKILL.md",
+    "gh:rosendolu/canvas-studio@6fcaa0854264:.cursor/skills/code-review/SKILL.md",
+    "gh:Catalyst-Astro/Catalyst-Blockchain-Structural-Token-@fbfd14526247:.claude/skills/swap-planner/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 9,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [],
+  "dedup_dropped": []
+}

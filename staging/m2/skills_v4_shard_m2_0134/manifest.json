@@ -1,0 +1,1151 @@
+{
+  "shard_name": "skills_v4_shard_m2_0134",
+  "created_at": "2026-12-19T05:19:48Z",
+  "n_records": 50,
+  "total_token_count": 39204,
+  "truncated_count": 0,
+  "license_unknown_count": 14,
+  "jsonl_file": "skills_v4_shard_m2_0134.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0134.sha256",
+  "sha256": "05ffd6d3e1e73f4ed8cb9e26a7598acc6f16d1c0f0006c2375a41ea17ba1edf3",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:kevinifrah/context-maintainer@925f1692f0b3:skill/context-maintainer/skills/context-maintainer/SKILL.md",
+    "gh:qubit-calculus/Qubit@a05c0ccfff1c:packages/qubit-dev/src/skills/bundled/verify/SKILL.md",
+    "gh:domehahn/skil@366de449f54c:benchmark/corpus/development/bench-029-unknown-npm-registry/artifact/SKILL.md",
+    "gh:David-Li0406/meta-skill-evloving@ca3a33562898:skill-flow/data/skills-refined-skillclaw-36k/skillsmp/daily-standup/SKILL.md",
+    "gh:jesse-merhi/skills@2cbdcaa78dab:skills/writing-good-tests/SKILL.md",
+    "gh:JotJunior/cstk@5ee36a975aa5:tests/cstk/fixtures/show-tip/repo_mock/plugins/cstk/skills/mock-skill-a/SKILL.md",
+    "gh:MountainUnicorn/add@e335248c85d5:tests/hooks/fixtures/doctor/manifest-missing/skills/add-verify/SKILL.md",
+    "gh:midakaID/Nanobot@0cf90a8ad637:.tmp_pytest/run_full/test_subagent_prompt_respects_0/skills/beta/SKILL.md",
+    "gh:skillsjars/skillsjars-sbt-plugin@aced125f5c48:src/sbt-test/skillsjars/package-github/skills/second-skill/SKILL.md",
+    "gh:hendy643/ADF-Xplorer@5056519eb5e9:.github/skills/code-review/SKILL.md",
+    "gh:Autarquico/codeflock@e6932758cdcc:internal/adapters/harness/codex/testdata/home/.codex/skills/review/SKILL.md",
+    "gh:DannyBaanks/ISyCode@e4a5cf79037d:tests/fixtures/harness/hermes/skills/demo/SKILL.md",
+    "gh:JoaquinCampo/aster@f407ba61bb59:tests/fixtures/compat/nested/project/.claude/skills/review/SKILL.md",
+    "gh:joelklabo/skilldir@7ca4b97cc07e:test/fixtures/harnesses/opencode-home/.agents/skills/opencode-only/SKILL.md",
+    "gh:tao3k/wendao@e493ba9df9c9:tests/fixtures/skill_vfs/resolver_support/input/internal-second/agenda/SKILL.md",
+    "gh:FortisLeo/skill_usage_optimizer@1e8c4663c7b7:tests/fixtures/discovery/cursor/home/.cursor/skills/user-native/SKILL.md",
+    "gh:flanliulf/SpecLite@a481a2cda2cd:test/fixtures/source-integrity/local-source-snapshot-unverified/input/source/core-skills/speclite-dev-story/SKILL.md",
+    "gh:yashchokhat/google-skill-automator-extension@3a231724ae93:SKILL.md",
+    "gh:KamaTAEWOO/cmux-team-panels@d2e76d8fcb9e:SKILL.md",
+    "gh:sciknow-io/skillful-alhazen@d3e6cd92426c:skills/curation-skill-builder/skills/curation-skill-builder/SKILL.md",
+    "gh:naveendhaterwal/nos-skill-npm@360280f51f0a:templates/basic/SKILL.md",
+    "gh:clawdsolana/OpenClawd@6b4a291df75c:skills/solana-dev-skill-main/SKILL.md",
+    "gh:naveendhaterwal/nos-skill-npm@360280f51f0a:templates/workflow/SKILL.md",
+    "gh:purplepalmdash/vagrant-skill-local@e069d5b90a73:.claude/skills/vagrant/SKILL.md",
+    "gh:ERerGB/openclaw-uninstall@cb3e62370326:skill-dist/openclaw-uninstall/SKILL.md",
+    "gh:QSOLKCB/CLAUDE-SKILLS-AGI@20d4e5dbfbf1:skills/unrestricted-creativity/SKILL.md",
+    "gh:Gaya56/AI-Graphing@8bd70bf244b9:.claude/skills/karpathy-llm-wiki/SKILL.md",
+    "gh:Subash-08/martechrise-analytics@3b6211bba336:.claude/skills/seo-metadata/SKILL.md",
+    "gh:johnnyasantoss/opencode-hooks@c542ba113e43:.opencode/skills/opencode-hooks/SKILL.md",
+    "gh:onmint/onmint-mcp@ca05b157a69f:.claude/skills/onmint-authenticity/SKILL.md",
+    "gh:capybara-hq/core@4dc31588efde:tools/checks/fixtures/terms/clean/.agents/skills/onboarding/SKILL.md",
+    "gh:sciknow-io/alhazen-skill-deep-research@6587bd89d16c:skills/literature-trends/skills/literature-trends/SKILL.md",
+    "gh:agens-research-labs/a-graph@c2ac4ca173c7:tests/skills/no_frontmatter/files/skills/no_frontmatter/pdf/SKILL.md",
+    "gh:ngocsangyem/MeowKit@5cafc472a370:crates/mewkit-cli/tests/npm_behaviour/fixtures/doctor-adopt-mismatch/_claude/skills/x/SKILL.md",
+    "gh:lucasgonze/license-compliance-test-cases@b549e6122d5c:.claude/skills/license-compliance-test-cases-install/SKILL.md",
+    "gh:FortiumPartners/ensemble-vnext@6ef29d3b08b7:test/integration/fixtures/agent-inject-golden/input/.claude/skills/gamma/SKILL.md",
+    "gh:KvendraAI/kvendra-skills@9c542057d276:plugins/kvendra-skills/tests/communication/attribution/fixtures/missing-block/skills/s1/SKILL.md",
+    "gh:pyranthus-hq/mora@3b8b59fa6d2b:internal/mora/testdata/hone/readback-744/mora-f642/baseline/SKILL.md",
+    "gh:admatrixorg/goso@faab1659a761:gateway/internal/skillimport/testdata/src/skills/khac-collide/SKILL.md",
+    "gh:muehz/agentics@c3d2a07c203d:.github/tools/src/evals/packet/fixtures/golden/legacy-git-artifacts/tree/skills/git/SKILL.md",
+    "gh:agentic-swe/agentic-swe@33386fb84593:test/fixtures/skill-catalog/registry/skills/cat-mixed/1.0.0/SKILL.md",
+    "gh:glassesneo/skills-deployer@98aff599e24f:tests/fixtures/valid-skill/sub-b/SKILL.md",
+    "gh:Seosiju/my-skills@7848092b8d28:tests/fixtures/validate/float-frontmatter/SKILL.md",
+    "gh:pcharbon70/jido_skillset@956ca7e7fad3:test/fixtures/phase4/ambiguous/docs/intro/SKILL.md",
+    "gh:SyuanTsai/SyuanTsai-AI-Instructions@65ae4d463b0d:tests/fixtures/semantic-raw-graph/alpha-skill/SKILL.md",
+    "gh:pcharbon70/jido_skillset@956ca7e7fad3:test/fixtures/phase4/manifest_subset/selected/a/SKILL.md",
+    "gh:samerziade/agent-workflow-skills@f9203ce825de:tests/fixtures/leakage/hash123/skills/a/SKILL.md",
+    "gh:joelklabo/skilldir@7ca4b97cc07e:test/fixtures/harnesses/claude-home/.claude/skills/claude-only/SKILL.md",
+    "gh:jesse-merhi/skills@2cbdcaa78dab:skills/skill-cleaner/SKILL.md",
+    "gh:jesse-merhi/skills@2cbdcaa78dab:skills/session-recall/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 134,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "Swader/skill-planetable",
+        "path": ".claude/skills/planetable/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Swader/skill-planetable/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "princepatel04477-web/trivoxa-group",
+        "path": ".github/skills/framer-motion/SKILL.md",
+        "ref": "main"
+      },
+      "error": "root missing",
+      "details": [
+        "HTTP 404 for https://api.github.com/repos/princepatel04477-web/trivoxa-group/contents/.github/skills/framer-motion/SKILL.md?ref=ad7a280c3e26ed28d711a30d856e504ad47a5d2f: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+      ]
+    },
+    {
+      "seed": {
+        "repo": "odiumuniverse/beadle",
+        "path": "pkg/engine/testdata/reale2e/home/.agents/skills-src/linked-15/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/odiumuniverse/beadle/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "odiumuniverse/beadle",
+        "path": "pkg/engine/testdata/reale2e/home/.agents/skills-src/linked-14/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/odiumuniverse/beadle/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "dsactivi-2/claude-settings",
+        "path": "skills/vitest-testing/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/dsactivi-2/claude-settings/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "odiumuniverse/beadle",
+        "path": "pkg/engine/testdata/reale2e/home/.agents/skills-src/linked-20/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/odiumuniverse/beadle/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "odiumuniverse/beadle",
+        "path": "pkg/engine/testdata/reale2e/home/.agents/skills-src/linked-11/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/odiumuniverse/beadle/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "odiumuniverse/verger",
+        "path": "pkg/manifest/testdata/chimera/acme/skills/shared/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/odiumuniverse/verger/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "odiumuniverse/verger",
+        "path": "pkg/manifest/testdata/gemini/acme/skills/gemini-skill/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/odiumuniverse/verger/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "SanderSpiegelaar/agentmngr",
+        "path": "tests/fixtures/skills/hash-nested/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/SanderSpiegelaar/agentmngr/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "HuangJinAmm/FragNotes",
+        "path": "src-tauri/skills/office-cli/officecli/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:HuangJinAmm/FragNotes@bb3c71e8d0ed:src-tauri/skills/office-cli/officecli/SKILL.md",
+      "content_sha256": "51e5cba874c5a2ce71c3adf50602abec67bd6e4231d0c666d98eb27a219af837",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "labi-le/maksut",
+        "path": ".omp/skills/apple-design/skills/apple-design/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:labi-le/maksut@4876c1bdf7ac:.omp/skills/apple-design/skills/apple-design/SKILL.md",
+      "content_sha256": "56effc258a51b7c8dfefd2813822e886cdc1a80b0509a87f11c3483ef14f14e8",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "GrupoANDevelopment-m/gtm-orchestrator",
+        "path": "upstream/browser-harness/src/browser_harness/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:GrupoANDevelopment-m/gtm-orchestrator@83c176491ba4:upstream/browser-harness/src/browser_harness/SKILL.md",
+      "content_sha256": "acc5a71ae390da23768f10d65b22134b766ea933da9b96bec35a5bd7a7ccd9c9",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "qubit-calculus/Qubit",
+        "path": "packages/qubit-dev/src/skills/bundled/claude-api/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:qubit-calculus/Qubit@a05c0ccfff1c:packages/qubit-dev/src/skills/bundled/claude-api/SKILL.md",
+      "content_sha256": "3642e700467197bb73633ce08c3130a76d04c1c5af37c0a4cd8b4a66fdf1a362",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "ddddd-xy126/HERMES-AGENT",
+        "path": "AgentGroups/BrowserHarness/skills/browser-harness/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:ddddd-xy126/HERMES-AGENT@356c71db5d97:AgentGroups/BrowserHarness/skills/browser-harness/SKILL.md",
+      "content_sha256": "51e5cba874c5a2ce71c3adf50602abec67bd6e4231d0c666d98eb27a219af837",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Shxam/MobileApp",
+        "path": ".agents/skills/humanizer/skills/humanizer/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Shxam/MobileApp@065c7cc39e02:.agents/skills/humanizer/skills/humanizer/SKILL.md",
+      "content_sha256": "51e5cba874c5a2ce71c3adf50602abec67bd6e4231d0c666d98eb27a219af837",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "David-Li0406/meta-skill-evloving",
+        "path": "skill-flow/data/skills-refined-agentskillos-36k/skillsmp/daily-standup/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:David-Li0406/meta-skill-evloving@ca3a33562898:skill-flow/data/skills-refined-agentskillos-36k/skillsmp/daily-standup/SKILL.md",
+      "content_sha256": "79512265055bf5ed847b85c229e77d3d7fff519bc9ce7dc0683aed202ba13406",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_vocab_core/modules/node-troll/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_vocab_core/modules/node-troll/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_notes/modules/hotpath-runtime/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_notes/modules/hotpath-runtime/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_relationships/modules/bus-troll/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_relationships/modules/bus-troll/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_vocab_seeds_1/modules/node-troll/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_vocab_seeds_1/modules/node-troll/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_sclv_malformed/modules/node-troll/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_sclv_malformed/modules/node-troll/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_unauthorized_qxctl/modules/bus-troll/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_unauthorized_qxctl/modules/bus-troll/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_skvi_paths_missing/modules/bus-troll/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_skvi_paths_missing/modules/bus-troll/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_missing_root_anchor/modules/node-troll/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_missing_root_anchor/modules/node-troll/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_unauthorized_schema/modules/node-troll/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_unauthorized_schema/modules/node-troll/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_vocab_execution_node/modules/node-troll/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_vocab_execution_node/modules/node-troll/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_vocab_bus_agent/modules/hotpath-runtime/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_vocab_bus_agent/modules/hotpath-runtime/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_missing_runtime_anchor/modules/bus-troll/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_missing_runtime_anchor/modules/bus-troll/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_validator_build_traversal/modules/bus-troll/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_validator_build_traversal/modules/bus-troll/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_sclv_ledger_gap_warning/modules/hotpath-runtime/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_sclv_ledger_gap_warning/modules/hotpath-runtime/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_sclv_skvi_reference_unindexed/modules/node-troll/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_sclv_skvi_reference_unindexed/modules/node-troll/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_sclv_duplicate_record_id/modules/hotpath-runtime/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_sclv_duplicate_record_id/modules/hotpath-runtime/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "coldstack-dev/coldlocker",
+        "path": "tests/fixtures/scan/macos/.claude/plugins/cache/market/bundle/1/skills/bundled/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:coldstack-dev/coldlocker@8f2109ed3398:tests/fixtures/scan/macos/.claude/plugins/cache/market/bundle/1/skills/bundled/SKILL.md",
+      "content_sha256": "2804e9c82668e9e0d2467fd5aab51ccaf28d8fbae4b462a781acb58e369a0c71",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_validator_build_unlisted_source/modules/node-troll/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_validator_build_unlisted_source/modules/node-troll/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_validator_build_duplicate_source/modules/node-troll/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_validator_build_duplicate_source/modules/node-troll/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "wibnudixon/fast_api_use_case",
+        "path": ".github/skills/code-review/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:wibnudixon/fast_api_use_case@3ba919aa4979:.github/skills/code-review/SKILL.md",
+      "content_sha256": "a0dd5910a571d9fe696512d975f0a1ee5e50c90dcbdbbc76df81ed4ffd03aa46",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "aritra-ghosh-sage/python-hol",
+        "path": ".github/skills/object-calisthenics/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:aritra-ghosh-sage/python-hol@653cd9f9f499:.github/skills/object-calisthenics/SKILL.md",
+      "content_sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "coma-toast/dragonfly",
+        "path": "internal/installer/testdata/codex/upgrade/golden/.agents/skills/ast-context-cache-install/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:coma-toast/dragonfly@d86b444e91ef:internal/installer/testdata/codex/upgrade/golden/.agents/skills/ast-context-cache-install/SKILL.md",
+      "content_sha256": "d99d2091c85809e518bf64534d4b00278308f90665be5940f0b6a693e1961458",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "coma-toast/dragonfly",
+        "path": "internal/installer/testdata/claude_code/upgrade/golden/.claude/skills/ast-context-cache-usage/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:coma-toast/dragonfly@d86b444e91ef:internal/installer/testdata/claude_code/upgrade/golden/.claude/skills/ast-context-cache-usage/SKILL.md",
+      "content_sha256": "1f3f350365c46b9955a0ba7fdce7ec8ef334591ba4bec2029b477b2d0c507915",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "coma-toast/dragonfly",
+        "path": "internal/installer/testdata/claude_code/existing/golden/.claude/skills/ast-context-cache-usage/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:coma-toast/dragonfly@d86b444e91ef:internal/installer/testdata/claude_code/existing/golden/.claude/skills/ast-context-cache-usage/SKILL.md",
+      "content_sha256": "1f3f350365c46b9955a0ba7fdce7ec8ef334591ba4bec2029b477b2d0c507915",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "coma-toast/dragonfly",
+        "path": "internal/installer/testdata/claude_code/upgrade/golden/.claude/skills/ast-context-cache-agents/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:coma-toast/dragonfly@d86b444e91ef:internal/installer/testdata/claude_code/upgrade/golden/.claude/skills/ast-context-cache-agents/SKILL.md",
+      "content_sha256": "4a7e9d389ccf0b8f23908cc76a5e46963be45a4e5abd2532b162f2c26e9a2530",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "lirt1231/skill-sync",
+        "path": "tests/fixtures/variant-overlay/variants/kimi-code/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:lirt1231/skill-sync@3d2088d256ff:tests/fixtures/variant-overlay/variants/kimi-code/SKILL.md",
+      "content_sha256": "ae40556dc72be91689af9bd57f2394169ef33d214c933fea8f7fc1d808453a63",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "drivestream-lab/launchpad",
+        "path": "tests/fixtures/prayog-skills/skills/forge/commit-workspace/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:drivestream-lab/launchpad@b4b81d281f32:tests/fixtures/prayog-skills/skills/forge/commit-workspace/SKILL.md",
+      "content_sha256": "8d2d9b77685f46c30097d3e43e1a8f1f487a33a15e92524d4159ced186e27523",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "joelklabo/skilldir",
+        "path": "test/fixtures/harnesses/codex-home/.codex/skills/playwright/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:joelklabo/skilldir@7ca4b97cc07e:test/fixtures/harnesses/codex-home/.codex/skills/playwright/SKILL.md",
+      "content_sha256": "af52ba4ada62da2da183aab051d5960be88e0d31d209d24db4eb2ee2b294188d",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Amerigo2020/lintamigo",
+        "path": "test/fixtures/stale-path/precision-round-three/repo/templates/alpha/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Amerigo2020/lintamigo@cc0e696cb745:test/fixtures/stale-path/precision-round-three/repo/templates/alpha/SKILL.md",
+      "content_sha256": "38a67f9d623c1012c1b983718b7a6a5a3d6fdf4797418893af0584740b0e7f17",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "berlinguyinca/autospec",
+        "path": "crates/autospec-cli/tests/fixtures/validation-cutover/policy-sections/skills/autospec/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:berlinguyinca/autospec@e472c38ac090:crates/autospec-cli/tests/fixtures/validation-cutover/policy-sections/skills/autospec/SKILL.md",
+      "content_sha256": "d8dee6aef383b770eb7af7adbfad7bb3901c9d7ec6a63dae0b0c8eb34314ae4a",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "pyck-ai/github-actions",
+        "path": "tests/fixtures/agent-docs-check/skill-frontmatter-missing-fail/.claude.fixture/skills/demo/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:pyck-ai/github-actions@d9e6ae07b273:tests/fixtures/agent-docs-check/skill-frontmatter-missing-fail/.claude.fixture/skills/demo/SKILL.md",
+      "content_sha256": "859a093fe44aeda4546502a01739540f9d1e8e359757a37a9092c58975276a29",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "dbbaskette/marketing-studio",
+        "path": "studios/presentation/tests/fixtures/saved/unleveled/unleveled/work/.harness-slides/guidance/tasks/2c624232cdd221771294dfbb310aca00/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:dbbaskette/marketing-studio@8a201df4b5e6:studios/presentation/tests/fixtures/saved/unleveled/unleveled/work/.harness-slides/guidance/tasks/2c624232cdd221771294dfbb310aca00/SKILL.md",
+      "content_sha256": "a8084360a45038f765decac8f62318e963da1db234ed3dd56e7d4cc45e69d19f",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "dbbaskette/marketing-studio",
+        "path": "studios/presentation/tests/fixtures/saved/delivered-document-balanced/notes-balanced/work/.harness-slides/guidance/tasks/2c624232cdd221771294dfbb310aca00/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:dbbaskette/marketing-studio@8a201df4b5e6:studios/presentation/tests/fixtures/saved/delivered-document-balanced/notes-balanced/work/.harness-slides/guidance/tasks/2c624232cdd221771294dfbb310aca00/SKILL.md",
+      "content_sha256": "a8084360a45038f765decac8f62318e963da1db234ed3dd56e7d4cc45e69d19f",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "kartikksandhu/ClipApp",
+        "path": ".agents/skills/apple-design/skills/apple-design/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:kartikksandhu/ClipApp@c4a6219efd3a:.agents/skills/apple-design/skills/apple-design/SKILL.md",
+      "content_sha256": "51e5cba874c5a2ce71c3adf50602abec67bd6e4231d0c666d98eb27a219af837",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "i-enliven/sdlc-factory",
+        "path": "src/sdlc_factory/workflows/sdlc/agents/coder/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:i-enliven/sdlc-factory@2b8b54cc803d:src/sdlc_factory/workflows/sdlc/agents/coder/SKILL.md",
+      "content_sha256": "c5b4e355db4d064e2b69bcee40dc9f8361abc7ebe04506d0c0bbf1ab0cfe222b",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "sciknow-io/alhazen-skill-examples",
+        "path": "skills/health/coach/skills/coach/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:sciknow-io/alhazen-skill-examples@2234f6eb0765:skills/health/coach/skills/coach/SKILL.md",
+      "content_sha256": "12227ddf17d81ab026dae247e6b90489d4cdcb61b9a8d070616f57544e0191aa",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Trompetilla/Skills",
+        "path": "skills/greaber/clawparty/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Trompetilla/Skills@a4277979986e:skills/greaber/clawparty/SKILL.md",
+      "content_sha256": "7afd6f62cd8076d47f17bcab3762eb871e82c647d144785ae7e39c1b6b3869c1",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "cesarale14/koast",
+        "path": ".claude/skills/tdd/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:cesarale14/koast@0ece490cfe7d:.claude/skills/tdd/SKILL.md",
+      "content_sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "marktantongco/opencode-os",
+        "path": "skills/skill-router/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:marktantongco/opencode-os@75d286671c4f:skills/skill-router/SKILL.md",
+      "content_sha256": "2f73349cfc4630255319c6c8dfc1b46a8996ace9d14d8e07563b165915918ec2",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "marktantongco/opencode-os",
+        "path": "skills/deep-research/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:marktantongco/opencode-os@75d286671c4f:skills/deep-research/SKILL.md",
+      "content_sha256": "2f73349cfc4630255319c6c8dfc1b46a8996ace9d14d8e07563b165915918ec2",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "marktantongco/opencode-os",
+        "path": "skills/next-best-practices/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:marktantongco/opencode-os@75d286671c4f:skills/next-best-practices/SKILL.md",
+      "content_sha256": "2f73349cfc4630255319c6c8dfc1b46a8996ace9d14d8e07563b165915918ec2",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Anhnguyenk835/testing_seminar",
+        "path": ".claude/skills/api-testing/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Anhnguyenk835/testing_seminar@23ed4d5d4379:.claude/skills/api-testing/SKILL.md",
+      "content_sha256": "325dc75e7b981686a2a309727e8e8843f0e6bfd80657cba141bab0643cec344f",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "TaricaTarica/clickup-rich-comments",
+        "path": "plugin-cursor/skills/clickup-comment-style/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:TaricaTarica/clickup-rich-comments@359760e9cfe5:plugin-cursor/skills/clickup-comment-style/SKILL.md",
+      "content_sha256": "0828fadd31e61a0de2d9f1c4341caf6e40403ff4b560d3ba747787594a31479a",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "wallacedobbs428/thecalltaker",
+        "path": ".claude/skills/azure-observability/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:wallacedobbs428/thecalltaker@a29a0825d60a:.claude/skills/azure-observability/SKILL.md",
+      "content_sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "odysseyalive/claude-workforce",
+        "path": "fixtures/scripts/account-sync-execute-copies-newer-only/.claude-a/skills/handoff/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:odysseyalive/claude-workforce@28cd5fa00728:fixtures/scripts/account-sync-execute-copies-newer-only/.claude-a/skills/handoff/SKILL.md",
+      "content_sha256": "75aaa952154048480451379c9c3c928485d5af4985dff192f259bda209e20266",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "kosif199022-jpg/kosif-atlas",
+        "path": "skills/1515-codiris-agentizer/3948-codiris-agentizer/skills/agentizer/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:kosif199022-jpg/kosif-atlas@99bb108dff16:skills/1515-codiris-agentizer/3948-codiris-agentizer/skills/agentizer/SKILL.md",
+      "content_sha256": "51e5cba874c5a2ce71c3adf50602abec67bd6e4231d0c666d98eb27a219af837",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Octo-o-o-o/Contexpect",
+        "path": "acceptance/corpus/development/doctor/inputs/dev:doctor:placement_recommendation:negative:01/.agents/skills/ok/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Octo-o-o-o/Contexpect@ad72d1ba360d:acceptance/corpus/development/doctor/inputs/dev:doctor:placement_recommendation:negative:01/.agents/skills/ok/SKILL.md",
+      "content_sha256": "3c54629713400a0713bd9f9c5af1707173fb7ad18fb431946a2920f5c1123ab6",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "lud/gen_mcp",
+        "path": "priv/test_skills/no_frontmatter/broken/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:lud/gen_mcp@7f3359d3ff57:priv/test_skills/no_frontmatter/broken/SKILL.md",
+      "content_sha256": "859a093fe44aeda4546502a01739540f9d1e8e359757a37a9092c58975276a29",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_vocab_score/modules/node-troll/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_vocab_score/modules/node-troll/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_invalid_skvi_status/modules/bus-troll/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_invalid_skvi_status/modules/bus-troll/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_vocab_markdown_wins/modules/node-troll/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_vocab_markdown_wins/modules/node-troll/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_vocab_execution_node/modules/bus-troll/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_vocab_execution_node/modules/bus-troll/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_sclv_reference_absolute/modules/bus-troll/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_sclv_reference_absolute/modules/bus-troll/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_vocab_native_execution/modules/node-troll/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_vocab_native_execution/modules/node-troll/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_skvi_coverage_duplicate/modules/bus-troll/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_skvi_coverage_duplicate/modules/bus-troll/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_invalid_sclv_related_pr/modules/bus-troll/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_invalid_sclv_related_pr/modules/bus-troll/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_skvi_ref_unindexed/modules/hotpath-runtime/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_skvi_ref_unindexed/modules/hotpath-runtime/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_skvi_coverage_duplicate/modules/node-troll/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_skvi_coverage_duplicate/modules/node-troll/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_sclv_record_pr_mismatch/modules/node-troll/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_sclv_record_pr_mismatch/modules/node-troll/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_sclv_ledger_gap_warning/modules/node-troll/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_sclv_ledger_gap_warning/modules/node-troll/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_missing_validator_anchor/modules/node-troll/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_missing_validator_anchor/modules/node-troll/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_missing_knowledge_surface/modules/bus-troll/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_missing_knowledge_surface/modules/bus-troll/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_sclv_duplicate_related_pr/modules/bus-troll/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_sclv_duplicate_related_pr/modules/bus-troll/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_skvi_paths_traversal/modules/hotpath-runtime/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_skvi_paths_traversal/modules/hotpath-runtime/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_affected_surface_unindexed/modules/bus-troll/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_affected_surface_unindexed/modules/bus-troll/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_skvi_coverage_missing/modules/hotpath-runtime/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_skvi_coverage_missing/modules/hotpath-runtime/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_sclv_reference_missing_skvi/modules/node-troll/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_sclv_reference_missing_skvi/modules/node-troll/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_unauthorized_projection/modules/hotpath-runtime/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_unauthorized_projection/modules/hotpath-runtime/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_sclv_record_pr_mismatch/modules/hotpath-runtime/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_sclv_record_pr_mismatch/modules/hotpath-runtime/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_validator_build_traversal/modules/hotpath-runtime/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_validator_build_traversal/modules/hotpath-runtime/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_invalid_sclv_merge_commit/modules/hotpath-runtime/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_invalid_sclv_merge_commit/modules/hotpath-runtime/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_validator_build_unlisted_source/modules/bus-troll/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_validator_build_unlisted_source/modules/bus-troll/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_missing_knowledge_surface/modules/hotpath-runtime/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_missing_knowledge_surface/modules/hotpath-runtime/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_affected_surface_unindexed/modules/hotpath-runtime/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_affected_surface_unindexed/modules/hotpath-runtime/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "coldstack-dev/coldlocker",
+        "path": "tests/fixtures/scan/windows/.claude/plugins/cache/market/bundle/1/skills/bundled/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:coldstack-dev/coldlocker@8f2109ed3398:tests/fixtures/scan/windows/.claude/plugins/cache/market/bundle/1/skills/bundled/SKILL.md",
+      "content_sha256": "2804e9c82668e9e0d2467fd5aab51ccaf28d8fbae4b462a781acb58e369a0c71",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "coldstack-dev/cold-tools",
+        "path": "locker/tests/fixtures/scan/linux/.claude/plugins/cache/market/bundle/1/skills/bundled/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:coldstack-dev/cold-tools@cbd2cc6250f0:locker/tests/fixtures/scan/linux/.claude/plugins/cache/market/bundle/1/skills/bundled/SKILL.md",
+      "content_sha256": "2804e9c82668e9e0d2467fd5aab51ccaf28d8fbae4b462a781acb58e369a0c71",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "QuanuX/Symphony",
+        "path": "tools/symphony-validator/tests/fixtures_validator_build_invalid_extension/modules/hotpath-runtime/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:QuanuX/Symphony@5095416f8c2f:tools/symphony-validator/tests/fixtures_validator_build_invalid_extension/modules/hotpath-runtime/SKILL.md",
+      "content_sha256": "ea236b4c812780992758f5fc5bc3af1ae0d2d4bdf0b21ab741e57b87973474fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gabrielmoreira/agent-skills-mirror",
+        "path": "mirrors/repos/datamodel-code-generator@datamodel-code-generator/tests/data/expected/main/agent_skill/install_skill_preserves_recovery_copy_when_rollback_fails.recovery/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gabrielmoreira/agent-skills-mirror@457e67379509:mirrors/repos/datamodel-code-generator@datamodel-code-generator/tests/data/expected/main/agent_skill/install_skill_preserves_recovery_copy_when_rollback_fails.recovery/SKILL.md",
+      "content_sha256": "a6c435ad59f50fdf7dfad20d796b2c64f0b814ecb7ec2abe2420e48f3aa65a2f",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "ERerGB/openclaw-uninstall",
+        "path": ".github/skills/uninstaller/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:ERerGB/openclaw-uninstall@cb3e62370326:.github/skills/uninstaller/SKILL.md",
+      "content_sha256": "64f877a0a2b46555dd88019925dede445efe0fe86e81c7efa70b48d7953ab533",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "coma-toast/dragonfly",
+        "path": "internal/installer/testdata/codex/empty/golden/.agents/skills/ast-context-cache-install/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:coma-toast/dragonfly@d86b444e91ef:internal/installer/testdata/codex/empty/golden/.agents/skills/ast-context-cache-install/SKILL.md",
+      "content_sha256": "d99d2091c85809e518bf64534d4b00278308f90665be5940f0b6a693e1961458",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "coma-toast/dragonfly",
+        "path": "internal/installer/testdata/opencode/empty/golden/.agents/skills/ast-context-cache-usage/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:coma-toast/dragonfly@d86b444e91ef:internal/installer/testdata/opencode/empty/golden/.agents/skills/ast-context-cache-usage/SKILL.md",
+      "content_sha256": "1f3f350365c46b9955a0ba7fdce7ec8ef334591ba4bec2029b477b2d0c507915",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "coma-toast/dragonfly",
+        "path": "internal/installer/testdata/opencode/existing/golden/.agents/skills/ast-context-cache-usage/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:coma-toast/dragonfly@d86b444e91ef:internal/installer/testdata/opencode/existing/golden/.agents/skills/ast-context-cache-usage/SKILL.md",
+      "content_sha256": "1f3f350365c46b9955a0ba7fdce7ec8ef334591ba4bec2029b477b2d0c507915",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "coma-toast/dragonfly",
+        "path": "internal/installer/testdata/claude_code/empty/golden/.claude/skills/ast-context-cache-usage/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:coma-toast/dragonfly@d86b444e91ef:internal/installer/testdata/claude_code/empty/golden/.claude/skills/ast-context-cache-usage/SKILL.md",
+      "content_sha256": "1f3f350365c46b9955a0ba7fdce7ec8ef334591ba4bec2029b477b2d0c507915",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "forjd/minimap",
+        "path": "tests/fixtures/docs-skill-plugin/skills/example/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:forjd/minimap@c047615548e1:tests/fixtures/docs-skill-plugin/skills/example/SKILL.md",
+      "content_sha256": "41df9e9f3ebed20cc352ab5315a7ccf8c1adef3b950be805589bbc6ed9da420a",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Amerigo2020/lintamigo",
+        "path": "test/fixtures/discovery/repo/.claude/skills/review/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Amerigo2020/lintamigo@cc0e696cb745:test/fixtures/discovery/repo/.claude/skills/review/SKILL.md",
+      "content_sha256": "cc90a15b78f5f66e80be71208c8fa1db37b388d087972920162d0e50272d44bf",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "drivestream-lab/launchpad",
+        "path": "tests/fixtures/prayog-skills/skills/development/learning-extract/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:drivestream-lab/launchpad@b4b81d281f32:tests/fixtures/prayog-skills/skills/development/learning-extract/SKILL.md",
+      "content_sha256": "8d2d9b77685f46c30097d3e43e1a8f1f487a33a15e92524d4159ced186e27523",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "berlinguyinca/autospec",
+        "path": "crates/autospec-cli/tests/fixtures/validation-cutover/missing-policy-section/skills/autospec/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:berlinguyinca/autospec@e472c38ac090:crates/autospec-cli/tests/fixtures/validation-cutover/missing-policy-section/skills/autospec/SKILL.md",
+      "content_sha256": "d8dee6aef383b770eb7af7adbfad7bb3901c9d7ec6a63dae0b0c8eb34314ae4a",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "dbbaskette/marketing-studio",
+        "path": "studios/presentation/tests/fixtures/saved/build/rolling-restarts/work/.harness-slides/guidance/tasks/2c624232cdd221771294dfbb310aca00/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:dbbaskette/marketing-studio@8a201df4b5e6:studios/presentation/tests/fixtures/saved/build/rolling-restarts/work/.harness-slides/guidance/tasks/2c624232cdd221771294dfbb310aca00/SKILL.md",
+      "content_sha256": "a8084360a45038f765decac8f62318e963da1db234ed3dd56e7d4cc45e69d19f",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "dbbaskette/marketing-studio",
+        "path": "studios/presentation/tests/fixtures/saved/question-early/asked-early/work/.harness-slides/guidance/tasks/2c624232cdd221771294dfbb310aca00/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:dbbaskette/marketing-studio@8a201df4b5e6:studios/presentation/tests/fixtures/saved/question-early/asked-early/work/.harness-slides/guidance/tasks/2c624232cdd221771294dfbb310aca00/SKILL.md",
+      "content_sha256": "a8084360a45038f765decac8f62318e963da1db234ed3dd56e7d4cc45e69d19f",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "dbbaskette/marketing-studio",
+        "path": "studios/presentation/tests/fixtures/saved/document-outline/document-outline/work/.harness-slides/guidance/tasks/2c624232cdd221771294dfbb310aca00/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:dbbaskette/marketing-studio@8a201df4b5e6:studios/presentation/tests/fixtures/saved/document-outline/document-outline/work/.harness-slides/guidance/tasks/2c624232cdd221771294dfbb310aca00/SKILL.md",
+      "content_sha256": "a8084360a45038f765decac8f62318e963da1db234ed3dd56e7d4cc45e69d19f",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "dbbaskette/marketing-studio",
+        "path": "studios/presentation/tests/fixtures/saved/delivered-pptx/rolling-restarts-file/work/.harness-slides/guidance/tasks/2c624232cdd221771294dfbb310aca00/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:dbbaskette/marketing-studio@8a201df4b5e6:studios/presentation/tests/fixtures/saved/delivered-pptx/rolling-restarts-file/work/.harness-slides/guidance/tasks/2c624232cdd221771294dfbb310aca00/SKILL.md",
+      "content_sha256": "a8084360a45038f765decac8f62318e963da1db234ed3dd56e7d4cc45e69d19f",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "dbbaskette/marketing-studio",
+        "path": "studios/presentation/tests/fixtures/saved/delivered-balanced/rolling-restarts-balanced/work/.harness-slides/guidance/tasks/2c624232cdd221771294dfbb310aca00/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:dbbaskette/marketing-studio@8a201df4b5e6:studios/presentation/tests/fixtures/saved/delivered-balanced/rolling-restarts-balanced/work/.harness-slides/guidance/tasks/2c624232cdd221771294dfbb310aca00/SKILL.md",
+      "content_sha256": "a8084360a45038f765decac8f62318e963da1db234ed3dd56e7d4cc45e69d19f",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0039"
+}

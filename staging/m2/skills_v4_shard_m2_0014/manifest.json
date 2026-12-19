@@ -1,0 +1,48 @@
+{
+  "shard_name": "skills_v4_shard_m2_0014",
+  "created_at": "2026-12-18T18:12:37Z",
+  "n_records": 14,
+  "total_token_count": 43870,
+  "truncated_count": 0,
+  "license_unknown_count": 5,
+  "jsonl_file": "skills_v4_shard_m2_0014.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0014.sha256",
+  "sha256": "4e1b7e2c69072d159458efffc836e0c912fbb0c7ee72eccf508893c9ac7b1e7e",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:tinh2/skills-hub-registry@256bc3f6ac5b:integration/acp-agent-setup/SKILL.md",
+    "gh:lza6/Armor-piercing-system-prompts@d69096e239f2:10-\u8fd0\u7ef4\u4e0e\u4e91\u539f\u751f/zenkraft/SKILL.md",
+    "gh:mochistudio-vn/kitviet@06b3d8b47f27:san-xuat-nha-may/codex/.agents/skills/kv-ghi-chu-hop/SKILL.md",
+    "gh:mouadja02/skills@70dce87f14e6:skills/cloud-aws/analytics/connecting-to-data-source/SKILL.md",
+    "gh:trevorotts1/openclaw-onboarding@1b3828565d16:16-summarize-youtube/SKILL.md",
+    "gh:DangQuangSE/team-development-skills@cf4941d7c285:.agents/skills/problem-solving/inversion-exercise/SKILL.md",
+    "gh:jordanhubbard/literate-ai@570906b29ef7:labs/08-native-adoption-desk/project/litai/skills/specification-to-source/repo-man-build-system/SKILL.md",
+    "gh:johnalbertini14-glitch/openclaw-skills@87ab19434710:skills/kelvincai522/comfyui/SKILL.md",
+    "gh:uiuc-kang-lab/rlvr_generalization_bounds@a5f5a978015c:tinker-cookbook/.claude/skills/hyperparams/SKILL.md",
+    "gh:cloudthinker-ai/CloudSkills@07669a84e5d3:skills/connections/managing-filestack/SKILL.md",
+    "gh:Expecho/Agent42@d63836af5dee:.claude/skills/plan/SKILL.md",
+    "gh:garochee33/DSH@ce9de4c54660:agents/skills/cto-build-framework-validator/SKILL.md",
+    "gh:n2g7/agent-skills@672902569fc7:azure-eventgrid-java/SKILL.md",
+    "gh:nota-america/forgecat-agent-profiles@0814e6144124:profiles/microsoft/azure-skills/microsoft-azure_skills/for-claude/.claude/skills/azure-ai/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 14,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "lttr/claude-marketplace",
+        "path": "plugins/cc/skills/plugin-creator/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/lttr/claude-marketplace/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": []
+}

@@ -1,0 +1,87 @@
+{
+  "shard_name": "skills_v4_shard_m2_0053",
+  "created_at": "2026-12-18T18:33:43Z",
+  "n_records": 14,
+  "total_token_count": 73313,
+  "truncated_count": 1,
+  "license_unknown_count": 7,
+  "jsonl_file": "skills_v4_shard_m2_0053.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0053.sha256",
+  "sha256": "3d980ac7fce6ce5aaca57fe32dc581d474813804632f6c691140870744b9aa2f",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:feliksness/Quartzite-Prompt-Library@e2c0b5e0b02b:skills/02_finance/quantitative-valuation/SKILL.md",
+    "gh:8eeth0ven/skillfit@cfa99770bbfa:used-archive/pre-rename-1020/\u672c\u5730\u5e93/ruvnet__RuView/github-code-review/SKILL.md",
+    "gh:David-Li0406/meta-skill-evloving@ca3a33562898:skill-flow/data/skills-refined-skillclaw-36k/skillsmp/obsidian-links/SKILL.md",
+    "gh:hubgunter4-ops/content-skills-framework@12a5eb18216a:toolkit/phase-4-automatizacion/gestor-de-fuentes-empresariales/SKILL.md",
+    "gh:shivamchopra7/claude-skill-directory@4eef67c9d815:skills/development/android-kotlin-development-aj-geddes-useful-ai-prompts/SKILL.md",
+    "gh:nota-america/forgecat-agent-profiles@0814e6144124:profiles/anthropics/claude-plugins-official/anthropics_claude-plugins-official_plugin-dev/for-forgecat/platforms/codex/.agents/skills/hook-development/SKILL.md",
+    "gh:udacity/harness-eng-c2-cd15570-exercises@6d751fb09c1e:module-6-prod-harness/exercise-prod-harness-starter/python/components/skill/SKILL.md",
+    "gh:David-Li0406/meta-skill-evloving@ca3a33562898:skill-flow/data/skills-refined-skillclaw-36k/skillsmp/skill-development-4/SKILL.md",
+    "gh:SeaXen/agentskills@1e037f4e6e2b:library/reason-machines-trending-skills/skills/git-city-3d-github-visualization/SKILL.md",
+    "gh:gabrielmoreira/agent-skills-mirror@adce9037cc9b:mirrors/repos/brycewang-stanford@Awesome-Journal-Skills/Journal-of-Personality-and-Social-Psychology-Skills/skills/jpsp-review-process/SKILL.md",
+    "gh:Unkownboy0/geetorus2.0@53fbf3375214:geetorus-companies/geetorus-companies/aeon-intelligence/skills/wallet-digest/SKILL.md",
+    "gh:sha25x/vexor@abea65af590b:.vexor-skills/skill/CIS_benchmarks/Operating_Systems/Ubuntu/CIS_Ubuntu_Linux_14.04_LTS_Benchmark_v2.1.0/cis-ubuntu1404-v210-3-2-3/SKILL.md",
+    "gh:standard-envs/standard-environments@d550b2558246:packages/plugins/code-review/evals/team-tasks/ge-x540/environment/skills/review-orchestrator/SKILL.md",
+    "gh:justinchuby/inference-runtime-skills@bce8965bf626:skills/platforms/mobile-npu-arm-cpu/arm-kleidiai-sme-sve-and-big-little-scheduling/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 53,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "popey/claude-code-skills",
+        "path": "plugins/antigravity-awesome-skills/skills/c4-architecture-c4-architecture/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/popey/claude-code-skills/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "micsapp/micstec-skills",
+        "path": "claude-code/plugins-plus-skills/plugins/saas-packs/clerk-pack/skills/clerk-hello-world/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/micsapp/micstec-skills/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "iamanacarolinarezende/antigravity-awesome-skills",
+        "path": "plugins/antigravity-awesome-skills/skills/c4-architecture-c4-architecture/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:iamanacarolinarezende/antigravity-awesome-skills@f750d92713bc:plugins/antigravity-awesome-skills/skills/c4-architecture-c4-architecture/SKILL.md",
+      "content_sha256": "cfa4b6fd41035e4f297ecfd4241ae941bdc050ae1a050e1a04b49b933583d0be",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "BennerCas/antigravity-awesome-skills",
+        "path": "plugins/antigravity-awesome-skills/skills/c4-architecture-c4-architecture/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:BennerCas/antigravity-awesome-skills@8c8a888a9c87:plugins/antigravity-awesome-skills/skills/c4-architecture-c4-architecture/SKILL.md",
+      "content_sha256": "cfa4b6fd41035e4f297ecfd4241ae941bdc050ae1a050e1a04b49b933583d0be",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "eery1677-lab/Antigravity-Awesome-Skills",
+        "path": "plugins/antigravity-awesome-skills/skills/c4-architecture-c4-architecture/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:eery1677-lab/Antigravity-Awesome-Skills@dc1c94a02ce9:plugins/antigravity-awesome-skills/skills/c4-architecture-c4-architecture/SKILL.md",
+      "content_sha256": "cfa4b6fd41035e4f297ecfd4241ae941bdc050ae1a050e1a04b49b933583d0be",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "shard_name": "skills_v4_shard_m2_0011",
+  "created_at": "2026-12-18T18:10:23Z",
+  "n_records": 6,
+  "total_token_count": 40275,
+  "truncated_count": 0,
+  "license_unknown_count": 3,
+  "jsonl_file": "skills_v4_shard_m2_0011.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0011.sha256",
+  "sha256": "e146ec7b6c9df2e2464b2cf224c81ed0c987de3b8473597c411f0f9208d65f76",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:JoshuaShepherd/my-skills@656e6183051e:claude/infrastructure/tenant-check/SKILL.md",
+    "gh:shivamchopra7/claude-skill-directory@4eef67c9d815:skills/data/moai-icons-vector/SKILL.md",
+    "gh:MichelRojo86WPP/copilot-config@720195116fe0:skills/data-analyst/SKILL.md",
+    "gh:luokai0/ai-agent-skills-by-luo-kai@0b9a51a3dee7:ai-agent-skills/21-external-registries/03-agent-skills-hub/bash-linux/SKILL.md",
+    "gh:momo-land/PHD-management-skills@2c99e6e2c549:skills/github-statistical-analysis/SKILL.md",
+    "gh:callmetechnophile/skills@c157016be82b:skills/community/advanced-evaluation/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 11,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "turkishtechnology/takeoff-v2",
+        "path": ".agents/skills/takeoff-split-button/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/turkishtechnology/takeoff-v2/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "kbarbel640-del/skills",
+        "path": "skills/ty-teo/nvidia-image-gen/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:kbarbel640-del/skills@e7e336ac628c:skills/ty-teo/nvidia-image-gen/SKILL.md",
+      "content_sha256": "b6637038c6b77b54164c95ea688293c8b1f9acf372d32849cf9e9326e51f0047",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Trompetilla/Skills",
+        "path": "skills/ty-teo/nvidia-image-gen/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Trompetilla/Skills@a4277979986e:skills/ty-teo/nvidia-image-gen/SKILL.md",
+      "content_sha256": "b6637038c6b77b54164c95ea688293c8b1f9acf372d32849cf9e9326e51f0047",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "nimoqup046-collab/agora-test01",
+        "path": ".claude/skills/loki-mode/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:nimoqup046-collab/agora-test01@466264adef50:.claude/skills/loki-mode/SKILL.md",
+      "content_sha256": "626c7a932b05e132b6aa20e4c8b6de241a90d8ac3f1e150e60599ea625f838e4",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

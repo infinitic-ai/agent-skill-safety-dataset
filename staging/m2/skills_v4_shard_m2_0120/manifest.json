@@ -1,0 +1,90 @@
+{
+  "shard_name": "skills_v4_shard_m2_0120",
+  "created_at": "2026-12-19T04:50:25Z",
+  "n_records": 12,
+  "total_token_count": 47157,
+  "truncated_count": 0,
+  "license_unknown_count": 0,
+  "jsonl_file": "skills_v4_shard_m2_0120.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0120.sha256",
+  "sha256": "45eb9db130fd6828d9c02673cb0b4b97d11aa252e0dc473e5998c04075adf231",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:sciknow-io/skillful-alhazen@d3e6cd92426c:skills/web-search/skills/web-search/SKILL.md",
+    "gh:jesse-merhi/skills@2cbdcaa78dab:skills/design/SKILL.md",
+    "gh:wevm/monoshot@d9c584d1734c:app/public/SKILL.md",
+    "gh:GenAI-Security-Project/GenAI-Security-Advisor@64ac29cdfb65:skills/genai-security-advisor/SKILL.md",
+    "gh:jesse-merhi/skills@2cbdcaa78dab:skills/cleanup/SKILL.md",
+    "gh:jesse-merhi/skills@2cbdcaa78dab:skills/handoff/SKILL.md",
+    "gh:ashkanRmk/reel-factory@e66e50bd9a83:.agents/skills/reel-factory/SKILL.md",
+    "gh:jesse-merhi/skills@2cbdcaa78dab:skills/grilling/SKILL.md",
+    "gh:LF-Decentralized-Trust-labs/gitmesh@54a16b2d24f0:lib/workspace-adapters/fixtures/opencode/plural-dirs/input-repo/.opencode/skills/deploy/SKILL.md",
+    "gh:leshchenko1979/pageplate@c8ff40720000:skills/pageplate/SKILL.md",
+    "gh:sciknow-io/skillful-alhazen@d3e6cd92426c:skills/alhazen-core/skills/alhazen-core/SKILL.md",
+    "gh:jesse-merhi/skills@2cbdcaa78dab:skills/just-do-it/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 120,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "ZethRise/ReadyDesign-Skill",
+        "path": ".grok/skills/readydesign-skill/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/ZethRise/ReadyDesign-Skill/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "ZethRise/ReadyDesign-Skill",
+        "path": ".agent/skills/readydesign-skill/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/ZethRise/ReadyDesign-Skill/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "ZethRise/ReadyDesign-Skill",
+        "path": ".codex/skills/readydesign-skill/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/ZethRise/ReadyDesign-Skill/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "ZethRise/ReadyDesign-Skill",
+        "path": ".claude/skills/readydesign-skill/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/ZethRise/ReadyDesign-Skill/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "ZethRise/ReadyDesign-Skill",
+        "path": ".agents/skills/readydesign-skill/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/ZethRise/ReadyDesign-Skill/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "LF-Decentralized-Trust-labs/gitmesh",
+        "path": "lib/workspace-adapters/fixtures/opencode/full-surface/input-repo/.opencode/skill/lint/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:LF-Decentralized-Trust-labs/gitmesh@54a16b2d24f0:lib/workspace-adapters/fixtures/opencode/full-surface/input-repo/.opencode/skill/lint/SKILL.md",
+      "content_sha256": "4601affc0aa78aefab1dcaf64f601071184c9470fee6a3fc37c71f12ce6de9e6",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0025"
+}

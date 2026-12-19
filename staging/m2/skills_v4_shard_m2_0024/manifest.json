@@ -1,0 +1,218 @@
+{
+  "shard_name": "skills_v4_shard_m2_0024",
+  "created_at": "2026-12-18T18:17:18Z",
+  "n_records": 19,
+  "total_token_count": 53771,
+  "truncated_count": 0,
+  "license_unknown_count": 5,
+  "jsonl_file": "skills_v4_shard_m2_0024.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0024.sha256",
+  "sha256": "931ef3dc0f04733ae4095a65b2f581280785805c24fdd561d4d98253ab02cd0d",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:issdandavis/scbe-aethermoore-demo@5a1e0369b69e:research/sphere-grid/skills/aether-phone-lane-ops/SKILL.md",
+    "gh:STE-FalconSoftware/apeiron-agent@88c15f347dc8:plugins/apeiron-web/skills/recipe-play-step-verify/SKILL.md",
+    "gh:Yoshi-404/Antigravity-agent-teams@681865b1a78b:teams/game-studio/.agents/skills/game-feel-checklist/SKILL.md",
+    "gh:majiayu000/claude-skill-registry@07cd5d8057c8:skills/ai-ml/scientific-pennylane/SKILL.md",
+    "gh:majiayu000/claude-skill-registry@07cd5d8057c8:skills/development/llm-wiki-yyc-cube-yyc3-ai-agent-archiv/SKILL.md",
+    "gh:majiayu000/claude-skill-registry@07cd5d8057c8:skills/analysis/swot-pestle-analysis-prorise-cool-claude-code-multi-ag-2/SKILL.md",
+    "gh:hyperlane-xyz/hyperlane-monorepo@d45ac60ef9be:.agents/skills/build-docker-image/SKILL.md",
+    "gh:kairyou/agent-tools@c2140fa57c94:skills/workflow/at-daily-log/SKILL.md",
+    "gh:majiayu000/claude-skill-registry-data@bdf69ad20809:design/uiverse/SKILL.md",
+    "gh:oyi77/1ai-skills@9b03eb54e450:integrations/kalodata/integrations/SKILL.md",
+    "gh:diegosouzapw/awesome-omni-skill@a6b3c3005ced:skills/development/ui-ux-pro-max-hongbietcode/SKILL.md",
+    "gh:Guild-Agents/guild@07cea3c40dea:.claude/skills/create-pr/SKILL.md",
+    "gh:mirkosertic/Megahub@bf8c33650929:.claude/skills/frontend/SKILL.md",
+    "gh:Dadmin88/hermes-profile-packs@6a28c68a8dc0:hermes-council/profiles/council-recreation-guide/skills/play-and-novelty/SKILL.md",
+    "gh:balsm-health/website@20e4f0eb3ce7:.claude/skills/seo-technical/SKILL.md",
+    "gh:karlorz/llm-wiki@b7080e25316c:packages/skills/wiki-query/SKILL.md",
+    "gh:Amon20044/Agent-MnC@ef07eca7c5f7:skills/mnc-chaos/SKILL.md",
+    "gh:nicksalt/skills@66ad976dadd9:skills/code-review/SKILL.md",
+    "gh:0xAidan/polymarket-bot-test@80645dbf7549:.cursor/skills/vercel-optimize/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 24,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "EmanuProds/dotfiles",
+        "path": "skills/skills/irpf-investimentos-bolsa/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/EmanuProds/dotfiles/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "baneeishaque/ljt-520_openclaw-backup",
+        "path": "skills/kelvincai522/comfyui/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/baneeishaque/ljt-520_openclaw-backup/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "jpgart/Mi-Backup-Workspace",
+        "path": ".agent/skills/audio-transcriber/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/jpgart/Mi-Backup-Workspace/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "SethZwicker/AI-Skills",
+        "path": "claude-code/plugins-plus-skills/plugins/testing/chaos-engineering-toolkit/skills/running-chaos-tests/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/SethZwicker/AI-Skills/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "huuanh20/awesome-ai-agent-skills",
+        "path": ".agents/skills/problem-solving/inversion-exercise/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:huuanh20/awesome-ai-agent-skills@659b7a01f6a8:.agents/skills/problem-solving/inversion-exercise/SKILL.md",
+      "content_sha256": "a4ed3faa295997db594d08e815e0fe8333834f9fa2acfec8766f3a672906e6f7",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "NeuralBlitz/buggy",
+        "path": "ncx/.opencode/skills/data-mining-interpretation-fundamental/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:NeuralBlitz/buggy@1c1305409da9:ncx/.opencode/skills/data-mining-interpretation-fundamental/SKILL.md",
+      "content_sha256": "d922bf55f411e474b4005c8ef1094400e04a7fffe46cf46ee2ad82759fc15a66",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "NeuralBlitz/buggy",
+        "path": "ncx/.opencode/skills/practical-classical-mechanics-simulation/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:NeuralBlitz/buggy@1c1305409da9:ncx/.opencode/skills/practical-classical-mechanics-simulation/SKILL.md",
+      "content_sha256": "f2eed949605c44664e541374c5d841570f7239dee8fd82d464279eec4ab3107c",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "jacksonemmerich/farmapub",
+        "path": ".agents/skills/seo-forensic-incident-response/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:jacksonemmerich/farmapub@dd1d83d84fed:.agents/skills/seo-forensic-incident-response/SKILL.md",
+      "content_sha256": "674bba110f1acc21a3ce3ee0a40f63e90c47bcdf432629752e5bb92cb95dd5fa",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "pratyushdeosingh/mdp",
+        "path": ".agents/skills/seo-forensic-incident-response/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:pratyushdeosingh/mdp@799a460f2c02:.agents/skills/seo-forensic-incident-response/SKILL.md",
+      "content_sha256": "674bba110f1acc21a3ce3ee0a40f63e90c47bcdf432629752e5bb92cb95dd5fa",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "seethinajayadileep/PlayForge",
+        "path": ".agents/skills/seo-forensic-incident-response/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:seethinajayadileep/PlayForge@5e7c5828e94d:.agents/skills/seo-forensic-incident-response/SKILL.md",
+      "content_sha256": "674bba110f1acc21a3ce3ee0a40f63e90c47bcdf432629752e5bb92cb95dd5fa",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Cyrax321/project-kibo",
+        "path": ".agents/skills/seo-forensic-incident-response/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Cyrax321/project-kibo@849923288b76:.agents/skills/seo-forensic-incident-response/SKILL.md",
+      "content_sha256": "674bba110f1acc21a3ce3ee0a40f63e90c47bcdf432629752e5bb92cb95dd5fa",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "darrenak403/beyond8-mfa",
+        "path": ".agents/skills/problem-solving/inversion-exercise/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:darrenak403/beyond8-mfa@d75b7854b564:.agents/skills/problem-solving/inversion-exercise/SKILL.md",
+      "content_sha256": "a4ed3faa295997db594d08e815e0fe8333834f9fa2acfec8766f3a672906e6f7",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "GalacticVraj/Vraj-Portfolio",
+        "path": ".agent/skills/audio-transcriber/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:GalacticVraj/Vraj-Portfolio@2b6f17d71f4c:.agent/skills/audio-transcriber/SKILL.md",
+      "content_sha256": "b23ab83db80dc431a4d2e374787836c2f1f66f41c82d7eb68a6c9e0b1c2f2dda",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "RakameNouya/MR-Bab_10_and_Kel_3",
+        "path": ".gemini/skills/assets-prefab-open/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:RakameNouya/MR-Bab_10_and_Kel_3@da3a5ebea9f3:.gemini/skills/assets-prefab-open/SKILL.md",
+      "content_sha256": "8d0c6b3eee7372665eac194057ab128111d383f61aecc75236109accbe03b87b",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Venkat-Padimi/MRPCBuild",
+        "path": ".gemini/skills/assets-prefab-open/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Venkat-Padimi/MRPCBuild@94f319b5439d:.gemini/skills/assets-prefab-open/SKILL.md",
+      "content_sha256": "8d0c6b3eee7372665eac194057ab128111d383f61aecc75236109accbe03b87b",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "PhamTheAn123/Demon-King-VS-Rambo-Frog-Hand_tracking-",
+        "path": ".gemini/skills/assets-prefab-open/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:PhamTheAn123/Demon-King-VS-Rambo-Frog-Hand_tracking-@a3b4c641e349:.gemini/skills/assets-prefab-open/SKILL.md",
+      "content_sha256": "8d0c6b3eee7372665eac194057ab128111d383f61aecc75236109accbe03b87b",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "InvDog567/NSCwordwolf",
+        "path": ".gemini/skills/assets-prefab-open/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:InvDog567/NSCwordwolf@269349d6cc77:.gemini/skills/assets-prefab-open/SKILL.md",
+      "content_sha256": "8d0c6b3eee7372665eac194057ab128111d383f61aecc75236109accbe03b87b",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "HabitaNexus/monorepo",
+        "path": "skills/flutter/firebase/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:HabitaNexus/monorepo@69c9c7bce58c:skills/flutter/firebase/SKILL.md",
+      "content_sha256": "6fe5427604d7085b0fdc0b0de53754d0b6e8ee344e09822fc4b4e73cf4e45155",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

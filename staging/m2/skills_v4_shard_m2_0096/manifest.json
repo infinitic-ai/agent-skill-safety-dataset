@@ -1,0 +1,38 @@
+{
+  "shard_name": "skills_v4_shard_m2_0096",
+  "created_at": "2026-12-19T04:30:27Z",
+  "n_records": 3,
+  "total_token_count": 52986,
+  "truncated_count": 0,
+  "license_unknown_count": 0,
+  "jsonl_file": "skills_v4_shard_m2_0096.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0096.sha256",
+  "sha256": "71e9a46f47643eecac2c151f4d519184929784bfb1cc91c3dd2707dfcf385c6e",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:borghei/Claude-Skills@8af464db1719:engineering/skill-tester/assets/flawed-skill/SKILL.md",
+    "gh:Enderfga/claw-orchestrator@e9f197c94718:skills/claw-orchestrator/SKILL.md",
+    "gh:CHSZLab/AgenticAlgorithmEngineering@af40c30bd76c:SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 96,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "ThePrimeagen/99",
+        "path": "scratch/custom_rules_2/vim/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/ThePrimeagen/99/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [],
+  "renumbered_from": "skills_v4_shard_m2_0001"
+}

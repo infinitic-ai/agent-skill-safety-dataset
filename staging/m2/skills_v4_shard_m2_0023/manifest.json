@@ -1,0 +1,161 @@
+{
+  "shard_name": "skills_v4_shard_m2_0023",
+  "created_at": "2026-12-18T18:16:11Z",
+  "n_records": 16,
+  "total_token_count": 40541,
+  "truncated_count": 0,
+  "license_unknown_count": 7,
+  "jsonl_file": "skills_v4_shard_m2_0023.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0023.sha256",
+  "sha256": "06c72de0222bb6f83146d0bffa23159d5b29993003ea8e5dad8b8bdd26c9792b",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:kengz/chief@915940407b47:.agents/skills/lead-role/SKILL.md",
+    "gh:jordanhubbard/literate-ai@570906b29ef7:labs/11-authored-qualify-graph/project/litai/skills/specification-to-source/docker-container-application/SKILL.md",
+    "gh:Hesitantt/tt-cursor-plugins@90ab3163470a:ttstack/skills/control-ui/SKILL.md",
+    "gh:NagareNegishi/Job-Application-Tracker@ecd3c02d3151:.claude/skills/session-start/SKILL.md",
+    "gh:knownasnaffy/prompthound@338cf431c6f5:dataset/case_01119/SKILL.md",
+    "gh:knownasnaffy/prompthound@338cf431c6f5:dataset/case_02366/SKILL.md",
+    "gh:Erin-1919/claude-skills@881f142d407f:academic-video-demo/SKILL.md",
+    "gh:kirillkaranfilov1-blip/APEX-DRIVE@74a195a06eb7:docs/skills/testing/SKILL.md",
+    "gh:moonklabs/skills@171556df27ac:fundraising/skills/pitch-craft/SKILL.md",
+    "gh:ParamChordiya/ai-skills-library@339cc7f2c474:algorithms-and-data-structures/SKILL.md",
+    "gh:KingKaonix/minis-skills@c76b80078a85:skills/parental-controls/SKILL.md",
+    "gh:aganesy/QFAI@817212e1b017:packages/qfai/assets/init/.qfai/assistant/skill/qfai-verify/SKILL.md",
+    "gh:apuya/react-basics-ui@a248a8a58fc2:.claude/skills/build-toolchain/SKILL.md",
+    "gh:devcui/useai-skills@405ef3ed6cc3:skills/design/ui/app-forms-and-validation/SKILL.md",
+    "gh:LucasSilvafls/Dashboard_Gest-o_Velocidade_-_Premia-o@840e5ec66165:.agents/skills/responsive-design/SKILL.md",
+    "gh:lars-hagen/dotfiles@85eb3f9c2c10:home/.agents/skills/sandbox-migrate-to-next/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 23,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "NBnet/chaindev",
+        "path": ".agents/skills/x-tidy-code/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/NBnet/chaindev/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "MuratAkkus0/paperclip",
+        "path": ".agents/skills/company-creator/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/MuratAkkus0/paperclip/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "maoyaoweii/file-swarm",
+        "path": ".claude/skills/file-swarm-agent/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/maoyaoweii/file-swarm/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "bg-szy/TOP-SKILLS",
+        "path": "skills/marketplace/find-skills__skills-brianlovin-find-skills/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/bg-szy/TOP-SKILLS/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "NBnet/nbnet",
+        "path": ".agents/skills/x-tidy-code/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/NBnet/nbnet/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "lukasz512/NeoSleep",
+        "path": ".claude/skills/remotion-upgrade/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/lukasz512/NeoSleep/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "kbarbel640-del/skills",
+        "path": "skills/kelvincai522/comfyui/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:kbarbel640-del/skills@e7e336ac628c:skills/kelvincai522/comfyui/SKILL.md",
+      "content_sha256": "1ac7844a8216dc8d89c10325301a9a69cfde5eebc00e780c89624b9f70f5f993",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Trompetilla/Skills",
+        "path": "skills/kelvincai522/comfyui/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Trompetilla/Skills@a4277979986e:skills/kelvincai522/comfyui/SKILL.md",
+      "content_sha256": "1ac7844a8216dc8d89c10325301a9a69cfde5eebc00e780c89624b9f70f5f993",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "steeldeck/SteelDeck",
+        "path": ".claude/skills/remotion-upgrade/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:steeldeck/SteelDeck@1accb9a54b3b:.claude/skills/remotion-upgrade/SKILL.md",
+      "content_sha256": "031a724089f917a786e1cf377cb2da08c9085a31e55f25c329b8539ae11cb975",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "tegarsubkhan236/sinibelajar",
+        "path": ".claude/skills/remotion-upgrade/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:tegarsubkhan236/sinibelajar@01e81ba6c0ac:.claude/skills/remotion-upgrade/SKILL.md",
+      "content_sha256": "031a724089f917a786e1cf377cb2da08c9085a31e55f25c329b8539ae11cb975",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "JulienVilleneau/carrier-charges-avv-video",
+        "path": ".claude/skills/remotion-upgrade/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:JulienVilleneau/carrier-charges-avv-video@886c08f2da0d:.claude/skills/remotion-upgrade/SKILL.md",
+      "content_sha256": "031a724089f917a786e1cf377cb2da08c9085a31e55f25c329b8539ae11cb975",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "kaikunay/psyprofiler-io",
+        "path": ".agent/skills/audio-transcriber/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:kaikunay/psyprofiler-io@4ce453d50dbf:.agent/skills/audio-transcriber/SKILL.md",
+      "content_sha256": "b23ab83db80dc431a4d2e374787836c2f1f66f41c82d7eb68a6c9e0b1c2f2dda",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "JBE10/polymarketBot",
+        "path": ".agent/skills/audio-transcriber/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:JBE10/polymarketBot@84ff3bbc90bc:.agent/skills/audio-transcriber/SKILL.md",
+      "content_sha256": "b23ab83db80dc431a4d2e374787836c2f1f66f41c82d7eb68a6c9e0b1c2f2dda",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

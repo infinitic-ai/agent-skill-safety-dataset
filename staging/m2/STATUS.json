@@ -1,0 +1,22 @@
+{
+  "milestone": "M2",
+  "updated_at": "2026-12-19T07:42:02Z",
+  "notes": "Combined M2 >=10M tokens; 205 shards (0001-0095 + 0096-0205 from partitioned extra collect).",
+  "m2_combined": {
+    "n_records": 3000,
+    "total_token_count": 10191650,
+    "n_shards": 205,
+    "target_reached": true,
+    "stopped_reason": "target_reached_combined",
+    "prior_seen_skip_count": 2498
+  },
+  "m2_draft_label_counts": {
+    "needs_review": 2466,
+    "malformed_or_incomplete": 524,
+    "unsafe_block": 10
+  },
+  "m1_draft_label_counts": {
+    "needs_review": 67,
+    "malformed_or_incomplete": 3
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "shard_name": "skills_v4_shard_m2_0112",
+  "created_at": "2026-12-19T04:48:13Z",
+  "n_records": 3,
+  "total_token_count": 55200,
+  "truncated_count": 1,
+  "license_unknown_count": 1,
+  "jsonl_file": "skills_v4_shard_m2_0112.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0112.sha256",
+  "sha256": "b59a99a64bccfccc6d56987d2ef8dc9823effb88a03a1e425c335a2c7847ddd9",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:0xNyk/council-of-high-intelligence@92d5ab2716c9:skills/council/SKILL.md",
+    "gh:comeonzhj/Auto-Redbook-Skills@da1c73a6624d:skills/xhs-note-creator/SKILL.md",
+    "gh:elithril/blender-kiln@63c229f7c217:SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 112,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "exon-research/genomi",
+        "path": "skills/host-agent/genomi/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/exon-research/genomi/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "browser-use/browser-harness",
+        "path": "skills/browser-harness/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:browser-use/browser-harness@7e378be413d4:skills/browser-harness/SKILL.md",
+      "content_sha256": "cd4c6fc499b9f12343760669b878b729446e254aec6c5f9a894edade0591898f",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "MigoXLab/dingo",
+        "path": "SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:MigoXLab/dingo@d0b392960b8e:SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0017"
+}

@@ -1,0 +1,118 @@
+{
+  "shard_name": "skills_v4_shard_m2_0071",
+  "created_at": "2026-12-18T19:10:58Z",
+  "n_records": 18,
+  "total_token_count": 72099,
+  "truncated_count": 0,
+  "license_unknown_count": 14,
+  "jsonl_file": "skills_v4_shard_m2_0071.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0071.sha256",
+  "sha256": "605fd586e8a8b322b74f56d42a232e79216c89dc925646d9c34772429c777d75",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:huikit0806/game@b69322d5e49e:.cursor/skills/godot-2d-movement/SKILL.md",
+    "gh:rik-simform/sdlc-custom-agents-for-co-pilot@275a1b63276d:.cursor/skills/sdlc-traceability/SKILL.md",
+    "gh:otomatty/andon-for-aidlc@be31930399eb:.cursor/skills/aidlc-user-stories/SKILL.md",
+    "gh:fanjian5i5i/hd2d@fb6201b0a556:.cursor/skills/threejs-3d-generator/SKILL.md",
+    "gh:aridanemartin/aridane-martin-public-ai-setup@0d5f9053d042:.cursor/skills/investigation-fusion/SKILL.md",
+    "gh:itdoanh/apex-crm@9eb6d836a505:.cursor/skills/modify-landing-tracker/SKILL.md",
+    "gh:Math-Data-Justice-Collaborative/vecinita@60bd8fdac5e2:.cursor/skills/_archive/numbered/10-e2e/SKILL.md",
+    "gh:Ayush-gudigar607/clawbot-ai@22840cc7a34b:.cursor/skills/prompt-engineering-patterns/SKILL.md",
+    "gh:ZillianLong/interview@a7eb13523de6:.cursor/skills/psych-interview-risk-recording/SKILL.md",
+    "gh:jesterG1979/Cards@01f3712a2605:.cursor/skills/pstack/principle-experience-first/SKILL.md",
+    "gh:Ryukijano/agent-skills@47836e7e9e6d:.cursor/skills/ai-for-total-productive-maintenance/SKILL.md",
+    "gh:raghav-goyal-coindcx/crypto-trading-book@da12d7fb9ef1:.cursor/skills/apply-navigation/SKILL.md",
+    "gh:chiscake/voting-sim@e8cd1d1dc767:.cursor/skills/art-bake-orchestrator/SKILL.md",
+    "gh:masermediagroup-stack/maser-media@fc1d5c6dac49:.cursor/skills/community/ai-design-components/skills/managing-dns/SKILL.md",
+    "gh:petrowsky/agentic-fm@e06f7065d1b3:.cursor/skills/icon-extract/SKILL.md",
+    "gh:convex/convex-evals@34203c3c0fda:.cursor/skills/analyze-eval/SKILL.md",
+    "gh:roedyrustam/vibes-plug@42004663e224:.cursor/skills/sse-websocket-streaming-expert/SKILL.md",
+    "gh:oakimov/cursor-opencode-provider@fc71e8f0fb21:.cursor/skills/review/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 71,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "Tirael/cursor-template",
+        "path": ".cursor/skills/domain-modeling-ddd/SKILL.md",
+        "ref": "main"
+      },
+      "error": "root missing",
+      "details": [
+        "HTTP 404 for https://api.github.com/repos/Tirael/cursor-template/contents/.cursor/skills/domain-modeling-ddd/SKILL.md?ref=623e46209359db3c0935595ebe298e00829d1830: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+      ]
+    },
+    {
+      "seed": {
+        "repo": "Dinaya-lk/dinaya",
+        "path": ".cursor/skills/dinaya-head-of-sales/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Dinaya-lk/dinaya/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "synthet/project-twelve",
+        "path": ".cursor/skills/structural-code-search/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/synthet/project-twelve/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "franciscogar94/CrisisOS",
+        "path": ".cursor/skills/copilotkit-integrations/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/franciscogar94/CrisisOS/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "guiduck/broadcast-challenge",
+        "path": ".cursor/skills/lovable-prompt-engineer/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/guiduck/broadcast-challenge/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "diegoc1005/hackAI",
+        "path": ".cursor/skills/copilotkit-integrations/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:diegoc1005/hackAI@3a1cbb9676b1:.cursor/skills/copilotkit-integrations/SKILL.md",
+      "content_sha256": "c0e1529f29afa63c772705c7a54e067a2c1b113affbd0f651404cf0bc658e511",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "ciprian-cgr/deal-desk-a2ui",
+        "path": ".cursor/skills/copilotkit-integrations/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:ciprian-cgr/deal-desk-a2ui@68150efd2e99:.cursor/skills/copilotkit-integrations/SKILL.md",
+      "content_sha256": "c0e1529f29afa63c772705c7a54e067a2c1b113affbd0f651404cf0bc658e511",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "23wj1a0541/L.E.N.S",
+        "path": ".cursor/skills/copilotkit-integrations/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:23wj1a0541/L.E.N.S@0901a19525b5:.cursor/skills/copilotkit-integrations/SKILL.md",
+      "content_sha256": "c0e1529f29afa63c772705c7a54e067a2c1b113affbd0f651404cf0bc658e511",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

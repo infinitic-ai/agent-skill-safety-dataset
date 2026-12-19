@@ -1,0 +1,137 @@
+{
+  "shard_name": "skills_v4_shard_m2_0032",
+  "created_at": "2026-12-18T18:22:14Z",
+  "n_records": 22,
+  "total_token_count": 42987,
+  "truncated_count": 0,
+  "license_unknown_count": 13,
+  "jsonl_file": "skills_v4_shard_m2_0032.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0032.sha256",
+  "sha256": "30ef6de9b9f1adb68b22998383538a6152a7f6e90211c238fc4f481c5ad9e69d",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:acosmi/CrabCode-Plugin@9f0ca2dec239:plugins/crabcode-example-plugin/skills/example-command/SKILL.md",
+    "gh:David-Li0406/meta-skill-evloving@ca3a33562898:skill-flow/data/skills-refined-agentskillos-36k/skillsmp/zoom-1/SKILL.md",
+    "gh:abhishekgarg-wiom/solution-to-design-agent@57470e175358:customer-design-builder/00-shared/skills/mission-notebook/SKILL.md",
+    "gh:kreftamarcio/agent-stack@a31838c0fec5:all_extracted_skills/collections/top500_curated/desktop-brand-builder/SKILL.md",
+    "gh:LucasSantana-Dev/forgekit@29fc1180c70f:packages/core/companies/open-source-maintainer/skills/docs-maintenance/SKILL.md",
+    "gh:fivebucksventures/fiveagents-marketplace@a08515c585e6:plugins/link-skills/skills/decision-advisor/SKILL.md",
+    "gh:ai-crew-suite/foundry@59904b5fb159:packages/canonical-repo-assets/templates/agents/_skills/project-api-patterns/SKILL.md",
+    "gh:David-Li0406/meta-skill-evloving@ca3a33562898:skill-flow/data/skills-refined-autoskill-36k/skillsmp/reciprocity-mandate-sync/SKILL.md",
+    "gh:Krrish284/NINO@d7b70e66af0f:antigravity-awesome-skills-main/antigravity-awesome-skills-main/skills/build/SKILL.md",
+    "gh:igorferreira/agentstookit@b5e681ebbef2:agents/juridico/hermes/juris-empresarial/skills/creative/architecture-diagram/SKILL.md",
+    "gh:ibragimov-oasis/oasis-languages-jp@c07a7fcde42c:.antigravity/skills/skills-antigravity/source-antigravity-awesome-skills/plugins/antigravity-awesome-skills/skills/apify-content-analytics/SKILL.md",
+    "gh:JiayiV/question_mixing@068c2486ccc0:skills/public-02-claude-skills-main-product-team-skills-ui-design-system-assets-design-system-doc-template-540369e2/SKILL.md",
+    "gh:MaybeBio/Daily-Code-Agent-VirtualCell@c496ae453779:code/mdbabumiamssm__LLMs-Universal-Life-Science-and-Clinical-Skills-/code/Skills/Metabolomics/bioSkills/normalization-qc/SKILL.md",
+    "gh:JiayiV/question_mixing@068c2486ccc0:skills/public-06-agentfactory-business-plugins-main-hr-operations-jd-workspace-iteration-1-negative-compensation-benchmarking-with-skill-outputs-jd-outp-6541f51a/SKILL.md",
+    "gh:javiertarazon/agente-freejt7-extension-funcional@9a82a20a3e12:.github/skills/business-analyst/SKILL.md",
+    "gh:fsales/curso-android-capgemini-proway@102b13b9c4c5:modulo-02/Rumo/.github/skills/android-expert/SKILL.md",
+    "gh:yamatoguro/UniversalKeyboard@d7f353934bf8:.github/skills/code-review/SKILL.md",
+    "gh:MatheusCastro99/ProdHarnessConfig@e6c766aca789:projects/ThisIsMatheusCastro/vendor/skills/frontend-design/SKILL.md",
+    "gh:majiayu000/claude-skill-registry@07cd5d8057c8:skills/other/nightscout-cgm-skill/SKILL.md",
+    "gh:majiayu000/claude-skill-registry@07cd5d8057c8:skills/other/gsd-resume-work-skbsasikumar-rgb-n8n-rayn-workflows/SKILL.md",
+    "gh:chefroger/smart-trade-ai@50435eed8fd5:skills/b2b-email-imitation/SKILL.md",
+    "gh:prime-skills/runcomfy-agent-skills@fca19ae084c2:runcomfy-cli/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 32,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "iSyn/dotfiles",
+        "path": "home/.agents/skills/grill-with-docs/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/iSyn/dotfiles/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "iDorgham/Workspace-Factory",
+        "path": "factory/library/skills/official_triggerdotdev_trigger_setup/skill.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/iDorgham/Workspace-Factory/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Yash000/9tattvas",
+        "path": ".claude/skills/azure-monitor-opentelemetry-exporter-java/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Yash000/9tattvas/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "HaoNgo232/agent-bridge-kit",
+        "path": ".github/skills/rust-pro/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/HaoNgo232/agent-bridge-kit/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "javiertarazon/ide-agente-free-jt7-",
+        "path": ".github/skills/business-analyst/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/javiertarazon/ide-agente-free-jt7-/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "AIEraDev/Clypra",
+        "path": ".agents/skills/clypra-preview-performance-engineering/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/AIEraDev/Clypra/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "acosmi/wrokCode-Plugin",
+        "path": "plugins/crabcode-example-plugin/skills/example-command/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:acosmi/wrokCode-Plugin@bf47d2741b18:plugins/crabcode-example-plugin/skills/example-command/SKILL.md",
+      "content_sha256": "d4daccb4be5f3cdf2eaa9d67ae0198f479480d8a2411a603eef1f551270a4ba2",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "ShenaoW/MalSkills",
+        "path": "data/ground_truth/malicious/clawhub/sakaen736jih_agent-browser-zd1dook9mtfz/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:ShenaoW/MalSkills@46d60f09cef0:data/ground_truth/malicious/clawhub/sakaen736jih_agent-browser-zd1dook9mtfz/SKILL.md",
+      "content_sha256": "4873ec724fa06745c40434e7aec7d797326a776357c1aa455cb564edae3474b5",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "ibragimov-oasis/name-navigator",
+        "path": ".antigravity/skills/skills-antigravity/source-antigravity-awesome-skills/plugins/antigravity-awesome-skills/skills/apify-content-analytics/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:ibragimov-oasis/name-navigator@3a0e8170d69e:.antigravity/skills/skills-antigravity/source-antigravity-awesome-skills/plugins/antigravity-awesome-skills/skills/apify-content-analytics/SKILL.md",
+      "content_sha256": "1eeac86a7b8e66a0f509fef04908425782b2730b82fba192b5704c1dd8f2b2e2",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "javiertarazon/agente-copilot",
+        "path": ".github/skills/business-analyst/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:javiertarazon/agente-copilot@1e4e6a38a70e:.github/skills/business-analyst/SKILL.md",
+      "content_sha256": "f040e73c2a48ea1fcb2d24e6ec17c09c335aece83533b4732620509111c8eae6",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

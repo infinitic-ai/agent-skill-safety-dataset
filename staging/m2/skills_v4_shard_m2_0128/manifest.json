@@ -1,0 +1,58 @@
+{
+  "shard_name": "skills_v4_shard_m2_0128",
+  "created_at": "2026-12-19T04:55:56Z",
+  "n_records": 11,
+  "total_token_count": 49290,
+  "truncated_count": 0,
+  "license_unknown_count": 1,
+  "jsonl_file": "skills_v4_shard_m2_0128.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0128.sha256",
+  "sha256": "e0fc237af1f06d4ef250bff0e590e46691b553dc67d7a9b36533794433c58762",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:betterclever/zimppy@05aaeaec70af:examples/llm-summarizer/opencode/SKILL.md",
+    "gh:jesse-merhi/skills@2cbdcaa78dab:skills/speak-fking-english/SKILL.md",
+    "gh:zning1994/brainharness-autoresearch@0db20f309132:skills/brainharness-autoresearch/SKILL.md",
+    "gh:Zalos-io/zalos-sheetops@d7634c41c106:skills/claude/SKILL.md",
+    "gh:aaltamimi2/gromacs-claudecode-skill@5abc26eb557a:.claude/skills/gromacs-skill/SKILL.md",
+    "gh:a83017083-lab/OpenWAaa@459b1a473faf:skills/officecli/SKILL.md",
+    "gh:Rupali59/propagate@bf6df204c1bb:skills/propagate/SKILL.md",
+    "gh:nicola/specarena@208834948884:leaderboard/public/SKILL.md",
+    "gh:michelgoni/cyii-cli@66f58cfd666e:.agents/skills/cyii/SKILL.md",
+    "gh:Abdulqudduz/claude-anvil@f6f3133da90d:.opencode/skills/anvil/SKILL.md",
+    "gh:sciknow-io/alhazen-skill-examples@2234f6eb0765:skills/demo/jobhunt/skills/jobhunt/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 128,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "ObunagaLabs/OfficeCLI",
+        "path": "skills/officecli/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:ObunagaLabs/OfficeCLI@e7916a2ca5c6:skills/officecli/SKILL.md",
+      "content_sha256": "c950d285ce60021712b4753fb2d9f592308d5622bab776229061dfecb1ce55d4",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "i-enliven/sdlc-factory",
+        "path": "src/sdlc_factory/workflows/sdlc/agents/deployer/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:i-enliven/sdlc-factory@2b8b54cc803d:src/sdlc_factory/workflows/sdlc/agents/deployer/SKILL.md",
+      "content_sha256": "c5b4e355db4d064e2b69bcee40dc9f8361abc7ebe04506d0c0bbf1ab0cfe222b",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0033"
+}

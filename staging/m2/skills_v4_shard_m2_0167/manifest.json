@@ -1,0 +1,156 @@
+{
+  "shard_name": "skills_v4_shard_m2_0167",
+  "created_at": "2026-12-19T06:26:53Z",
+  "n_records": 34,
+  "total_token_count": 46654,
+  "truncated_count": 0,
+  "license_unknown_count": 10,
+  "jsonl_file": "skills_v4_shard_m2_0167.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0167.sha256",
+  "sha256": "0fb5ffb9b87a6294e0a2d66f807f38006d9a6b7b1bf9708e1fc71b13340a9fe9",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:kkkiio/agconf@0364a37868d4:testdata/skill-only/skills/web/SKILL.md",
+    "gh:admatrixorg/goso@faab1659a761:gateway/internal/skillimport/testdata/src/skills/system/SKILL.md",
+    "gh:xlsft/harness@ba234da21b90:packages/client/importer/sources/testdata/user/.cursor/skills/notes/SKILL.md",
+    "gh:Prokud1n/ai-agents@aae4ed2bd44a:internal/agents/testdata/invalid/shared_skill_invalid/skills/tone/SKILL.md",
+    "gh:katoriaki/RoleWeaver@3ac7d8143281:tests/fixtures/skill_single/SKILL.md",
+    "gh:EpochTX/skillbench@62c80ef1b888:tests/fixtures/bad-skill/SKILL.md",
+    "gh:kaiser-data/kogitsune@b3db896a6b7a:tests/fixtures/skills/sc-analyze/SKILL.md",
+    "gh:steve-piece/skilltags@a30b37517c52:test/fixtures/skills/no-description/SKILL.md",
+    "gh:domehahn/skil@366de449f54c:tests/fixtures/security/mcp-poisoned/SKILL.md",
+    "gh:pcharbon70/jido_skillset@956ca7e7fad3:test/fixtures/phase4/ambiguous/entry/SKILL.md",
+    "gh:rakib-nyc/skillassay@3877296fd29b:test/fixtures/adversarial/.claude/skills/frontmatter-list/SKILL.md",
+    "gh:Seosiju/my-skills@7848092b8d28:tests/fixtures/validate/empty-frontmatter/SKILL.md",
+    "gh:jenksed/ocode-harness@56500d6107ee:test/fixtures/m6-skills/valid-basic/SKILL.md",
+    "gh:TenofHearts/SkillBrowser@3374be7adedf:tests/fixtures/duplicate_skills/one/skill.md",
+    "gh:TenofHearts/SkillBrowser@3374be7adedf:tests/fixtures/duplicate_skills/two/skill.md",
+    "gh:PalkoNazar/devdigest-ai-marketplace@352277eee7ae:site/test/fixtures/broken/plugins/bad/skills/x/SKILL.md",
+    "gh:MegaWiz-Dev-Team/Asgard@e0d749a93bb6:tools/skill-check/tests/fixtures/missing-frontmatter/skills/public/alpha/SKILL.md",
+    "gh:samerziade/agent-workflow-skills@f9203ce825de:tests/fixtures/namespacing/skills/init/SKILL.md",
+    "gh:bart-g/Flowbook@eadec1938828:tests/fixtures/config_valid/.flowbook/skills/understand/SKILL.md",
+    "gh:SurveyMonkey/eslint-plugin-claude@40a3be454d9a:tests/fixtures/skill-name-unique/fallback/.claude/skills/num/SKILL.md",
+    "gh:SurveyMonkey/eslint-plugin-claude@40a3be454d9a:tests/fixtures/skill-name-unique/fallback/.claude/skills/blank/SKILL.md",
+    "gh:Koell/lunchbox@97149ebd09f9:backup/bento/bento/tests/fixtures/machine/claude/skills/synced/remote/SKILL.md",
+    "gh:suarja/omni@4b61769cd326:tests/fixtures/make-compatible/claude-only/packages/skills-only/skills/review/SKILL.md",
+    "gh:morikazu1119/Medi-Beacon-AI@c3e10f81e7c5:.agents/skills/medi-beacon-core/SKILL.md",
+    "gh:agentic-swe/agentic-swe@33386fb84593:test/fixtures/skill-catalog/registry/skills/cat-private-secret/1.0.0/SKILL.md",
+    "gh:youngjin39/mir-yoke@97f5fee92eb5:native/handoff-packet/tests/fixtures/derivatives/obsolete-mirrors/project/.agents/skills/example/SKILL.md",
+    "gh:asgeirtj/system_prompts_leaks@b57717ff367f:Meta/muse-agent/skills/artifacts/testing/SKILL.md",
+    "gh:sundial-org/awesome-openclaw-skills@b80cde2ef852:skills/web-search-exa/SKILL.md",
+    "gh:win4r/MuseAI-Skills@089cae286446:opt/hatch/skills/podcast/SKILL.md",
+    "gh:cobusgreyling/Jev@be55db38cbc9:.grok/skills/jev/SKILL.md",
+    "gh:DanConwayDev/ngit-cli@288b2a0a82a4:.agents/skills/ngit/SKILL.md",
+    "gh:djfksjd/sole-search@f6fd9e8ec43a:SKILL.md",
+    "gh:aigengame/godot-agent@ae208aebd47b:src/gda/skill/SKILL.md",
+    "gh:Autonomous-Scientific-Agents/IQC@6c4f9605bffe:SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 167,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "micsapp/micstec-skills",
+        "path": "claude-code/claude-skills-192/.gemini/skills/retro/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/micsapp/micstec-skills/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "SethZwicker/AI-Skills",
+        "path": "claude-code/claude-skills-192/.gemini/skills/okr/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/SethZwicker/AI-Skills/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "SethZwicker/AI-Skills",
+        "path": "claude-code/claude-skills-192/.gemini/skills/retro/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/SethZwicker/AI-Skills/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "coldstack-dev/coldlocker",
+        "path": "tests/fixtures/scan/windows/.codex/skills/.system/vendor/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:coldstack-dev/coldlocker@8f2109ed3398:tests/fixtures/scan/windows/.codex/skills/.system/vendor/SKILL.md",
+      "content_sha256": "0202eca491253d15068a1774f2203f4d8f6f3c7eafa1dc7d3eccc5acb712ee26",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "coldstack-dev/cold-tools",
+        "path": "locker/tests/fixtures/scan/macos/.codex/skills/.system/vendor/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:coldstack-dev/cold-tools@cbd2cc6250f0:locker/tests/fixtures/scan/macos/.codex/skills/.system/vendor/SKILL.md",
+      "content_sha256": "0202eca491253d15068a1774f2203f4d8f6f3c7eafa1dc7d3eccc5acb712ee26",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "coldstack-dev/cold-tools",
+        "path": "locker/tests/fixtures/scan/linux/.codex/skills/.system/vendor/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:coldstack-dev/cold-tools@cbd2cc6250f0:locker/tests/fixtures/scan/linux/.codex/skills/.system/vendor/SKILL.md",
+      "content_sha256": "0202eca491253d15068a1774f2203f4d8f6f3c7eafa1dc7d3eccc5acb712ee26",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "marwanehab98/mission-control",
+        "path": "tests/fixtures/harness/home/.gemini/config/plugins/superpowers/skills/test-driven-development/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:marwanehab98/mission-control@90e6e8c38d2b:tests/fixtures/harness/home/.gemini/config/plugins/superpowers/skills/test-driven-development/SKILL.md",
+      "content_sha256": "fe3dbe23aa3a1b0bf118401ead0752a9e9ecfb0bd17e6a314643ad3ed675c849",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "SeaXen/agentskills",
+        "path": "library/alirezarezvani-claude-skills/skills/retro/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:SeaXen/agentskills@1e037f4e6e2b:library/alirezarezvani-claude-skills/skills/retro/SKILL.md",
+      "content_sha256": "da4d30e29ee717a915d1a84341c21b51b6f72dd6149b4a61259eb24f8ab6ec5c",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "ibragimov-oasis/vibe-coder",
+        "path": "vc-kit/content/COMBINED/COMBINED/skills/skills-claude/claude-skills/unhidden_gemini/skills/tdd/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:ibragimov-oasis/vibe-coder@bdd9f958d7bb:vc-kit/content/COMBINED/COMBINED/skills/skills-claude/claude-skills/unhidden_gemini/skills/tdd/SKILL.md",
+      "content_sha256": "ae77aad3610d5a74d36bcebdfd8412a63911f4a0505cba210648b7132d089007",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "DanConwayDev/ngit-cli",
+        "path": ".claude/skills/ngit/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:DanConwayDev/ngit-cli@288b2a0a82a4:.claude/skills/ngit/SKILL.md",
+      "content_sha256": "183fa27264501a0c4acea6bccb3efe35c1b2c82269079eaf2ce1e1c0cdb53a40",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0072"
+}

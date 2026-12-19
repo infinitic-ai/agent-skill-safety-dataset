@@ -1,0 +1,47 @@
+{
+  "shard_name": "skills_v4_shard_m2_0144",
+  "created_at": "2026-12-19T05:28:11Z",
+  "n_records": 10,
+  "total_token_count": 62890,
+  "truncated_count": 0,
+  "license_unknown_count": 7,
+  "jsonl_file": "skills_v4_shard_m2_0144.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0144.sha256",
+  "sha256": "65a6d5ffdfd1ecf8ac239e45976f89c930a9cbcbb4f1c69702e539afbdcb37a3",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:sangramrawal/javascript_framwork@c5ddf9c081cf:skill.md",
+    "gh:jeffkimbal5-design/eve-prime@229019b26992:SKILL.md",
+    "gh:lemos999/Useful-Antigravity-skills-and-workflows@a4480ba08ae1:.agent/workflows/skill.md",
+    "gh:xvary-research/claude-code-stock-analysis-skill@6323f19c3e61:plugins/xvary-stock-research/skills/xvary-stock-research/SKILL.md",
+    "gh:pursuingf/CyberEvolver@948c5ad03b7f:mini_cyberagent/skills/skill_example/SKILL.md",
+    "gh:tarun-khatri/tvfetch@1c57615d7233:skills/tvfetch/SKILL.md",
+    "gh:justinstimatze/onsetter@413c5d878f6e:skills/onsetter/SKILL.md",
+    "gh:bluminal/emberai@9d6b1619ec04:cisco/SKILL.md",
+    "gh:bluminal/emberai@9d6b1619ec04:netex/SKILL.md",
+    "gh:bluminal/emberai@9d6b1619ec04:unifi/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 144,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "ShadowNearby/ADS-26-spring-lab0",
+        "path": "skills/range_query_skill/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:ShadowNearby/ADS-26-spring-lab0@6c225e747e62:skills/range_query_skill/SKILL.md",
+      "content_sha256": "15b6c0501bbfac283fdfeb0feee760fb585cb5f64f2d0e10998287c520ab24a4",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0049"
+}

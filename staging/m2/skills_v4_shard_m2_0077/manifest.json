@@ -1,0 +1,51 @@
+{
+  "shard_name": "skills_v4_shard_m2_0077",
+  "created_at": "2026-12-18T19:14:01Z",
+  "n_records": 9,
+  "total_token_count": 68857,
+  "truncated_count": 0,
+  "license_unknown_count": 2,
+  "jsonl_file": "skills_v4_shard_m2_0077.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0077.sha256",
+  "sha256": "934e013565903a61627789cf9622b2aa1c506cc0e0612cc83f3fbb8c3c9177b3",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:logosur/openspec-skills-toolkit@eb2b9120aea2:.cursor/skills/rune-specs/SKILL.md",
+    "gh:hgchrre/finserv-webinar@813b14adf227:.cursor/skills/verify-changes/SKILL.md",
+    "gh:jt-09/uci-adult-data-ml@0c4767022375:.cursor/skills/mlp/SKILL.md",
+    "gh:adamdroberts/NeuralFn@8470fe3ab5af:.cursor/skills/neuralfn-editor/SKILL.md",
+    "gh:cskwork/superpm-skill@4651e43fb7ed:.cursor/skills/superpm/SKILL.md",
+    "gh:Tuya-Community/miniapp-smart-ui@db72fdac4ebb:.cursor/skills/changelog-from-plans/SKILL.md",
+    "gh:heyAyushh/stacc@fea9ca246d78:.cursor/skills/run-learning-retrospective/SKILL.md",
+    "gh:rongxuning/timia@a82e5e801974:.cursor/skills/timia-plans/SKILL.md",
+    "gh:rbtkhn/grace-mar@78a5234e1820:.cursor/skills/lane-survey/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 77,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "rizwan2004cs/finboom",
+        "path": ".cursor/skills/impeccable/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/rizwan2004cs/finboom/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "wtthornton/TheStudio",
+        "path": ".cursor/skills/tapps-score/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/wtthornton/TheStudio/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": []
+}

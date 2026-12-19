@@ -1,0 +1,87 @@
+{
+  "shard_name": "skills_v4_shard_m2_0043",
+  "created_at": "2026-12-18T18:28:03Z",
+  "n_records": 14,
+  "total_token_count": 40717,
+  "truncated_count": 0,
+  "license_unknown_count": 9,
+  "jsonl_file": "skills_v4_shard_m2_0043.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0043.sha256",
+  "sha256": "c9335c9facba7c79be658a1109aa16f16b610efd6d345896aaa85248bf9083a8",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:shivamchopra7/claude-skill-directory@4eef67c9d815:skills/analysis/mckinsey-consultant-11-mann1988-awesome-claude-skill/SKILL.md",
+    "gh:heytdep/autospec@5384114660ba:skills/formal-spec-extract-properties/SKILL.md",
+    "gh:David-Li0406/meta-skill-evloving@ca3a33562898:skill-flow/data/skills-refined-autoskill-36k/skillsmp/git-mastery/SKILL.md",
+    "gh:lehuuhau1231/TechJobs@fa8d6aa25c82:tech-job-client/.agent/skills/game-development/mobile-games/SKILL.md",
+    "gh:shivamchopra7/claude-skill-directory@4eef67c9d815:skills/api/api-implementation-patterns-michsindlinger-agent-os-extended-bf8/SKILL.md",
+    "gh:ConcertoNotes/codex-plugins@9ba3c9fadff1:plugins/community/agent-workflow-system/skills/agent-drift-auditor/SKILL.md",
+    "gh:shivamchopra7/claude-skill-directory@4eef67c9d815:skills/design/web-development-skill-pluginagentmarketpla-custom-plugin-nextjs/SKILL.md",
+    "gh:welitonevoc/Biblia-Codex@800ef354f2f5:agente-IA/plugins/antigravity-awesome-skills-claude/skills/hugging-face-trackio/SKILL.md",
+    "gh:tanjcf/NewBrian@7725008cf975:shared/apps/desktop/resources/experts/software-delivery-team/skills/software-delivery-orchestration/SKILL.md",
+    "gh:zwright8/OpenClaw-Code@ec1b3b086161:skills/generated/4101-explainability-narrative-design-for-climate-adaptation-initiatives/SKILL.md",
+    "gh:MHassan0000/Skills@c00c74131481:.workbench-archive/Claude/awesome-claude-skills (compsio hq)/composio-skills/beaconstac-automation/SKILL.md",
+    "gh:keenanario/3d-generated-ai-evaluation@eb82078fcad2:runs/gpt-5.6-terra/S3_robot_arm/rep_03/hermes_home/skills/web/blocked-page-recovery/SKILL.md",
+    "gh:aliasunder/agent-plugins@385998ad0ef5:plugins/ship-check/skills/test-audit/SKILL.md",
+    "gh:Orchestra-Research/AI-Research-SKILLs@773a52944ba4:10-optimization/hqq/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 43,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "z1439527767/claude-config",
+        "path": "skills/imported/multi-agent-architect/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/z1439527767/claude-config/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "prateek/dotfiles",
+        "path": "agent-marketplace/vendor/apm_modules/ar9av/obsidian-wiki/.apm/skills/wiki-dashboard/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/prateek/dotfiles/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "marnixGeerkens/rocketlauncher-claude-code",
+        "path": "components/skills/ai-research/emerging-techniques-speculative-decoding/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:marnixGeerkens/rocketlauncher-claude-code@4e647b68aabe:components/skills/ai-research/emerging-techniques-speculative-decoding/SKILL.md",
+      "content_sha256": "d818b841ffe3e338569ab7caa0d54516f51c649e52fd1af2d5de5d0435b39f99",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "techie829-oss/gn",
+        "path": ".agent/skills/error-debugging-multi-agent-review/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:techie829-oss/gn@1e6c7e3218d4:.agent/skills/error-debugging-multi-agent-review/SKILL.md",
+      "content_sha256": "c6f8811aeb4bebea9bf8b1cb8c02d3faf094b30bb4d2011aa401849d95057849",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "darshansatbhai/PORTFOLIO",
+        "path": ".agent/skills/error-debugging-multi-agent-review/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:darshansatbhai/PORTFOLIO@a4ac31f7689f:.agent/skills/error-debugging-multi-agent-review/SKILL.md",
+      "content_sha256": "c6f8811aeb4bebea9bf8b1cb8c02d3faf094b30bb4d2011aa401849d95057849",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

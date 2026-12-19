@@ -1,0 +1,89 @@
+{
+  "shard_name": "skills_v4_shard_m2_0090",
+  "created_at": "2026-12-18T19:22:59Z",
+  "n_records": 6,
+  "total_token_count": 52691,
+  "truncated_count": 1,
+  "license_unknown_count": 2,
+  "jsonl_file": "skills_v4_shard_m2_0090.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0090.sha256",
+  "sha256": "e70a7adc626ce7f08708ef1c013be2bd9269c4015ac53be7a398b3cc4f64d7c3",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:makemoney2023/queenlynch@3b77e8052cf1:.cursor/skills/claude-skills/org/positions/sales-enablement-lead/SKILL.md",
+    "gh:Prometheus-AGS/universal-agent-runtime@56a489a65895:.cursor/skills/prometheus-entity-skills/entity-graph-crud/skills/entity-crud-table/SKILL.md",
+    "gh:picasso/neuro-hub@f531c6a073a3:.cursor/skills/test-generator/SKILL.md",
+    "gh:onshinpei/ds-markdown@cbbbac3b852e:.cursor/skills/openspec-continue-change/SKILL.md",
+    "gh:weecology/MillionTrees@61e3e06cf2b4:.cursor/skills/milliontrees-training-summary/SKILL.md",
+    "gh:aladicf/better-web-ui@af21dcfa71d8:.cursor/skills/frontend-design/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 90,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "treert/ai-mylua-lsp",
+        "path": ".cursor/skills/test-extension/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/treert/ai-mylua-lsp/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Asymmetric-al/core",
+        "path": ".cursor/skills/principle-explain-the-number/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Asymmetric-al/core/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "makemoney2023/strongfoam",
+        "path": ".cursor/skills/claude-skills/plugins/figma/figma-use-figjam/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:makemoney2023/strongfoam@cdce1a5858e1:.cursor/skills/claude-skills/plugins/figma/figma-use-figjam/SKILL.md",
+      "content_sha256": "16b15da304f777e6bdc79bf425da73fa1ce0ea41af726cab8ddd6f40180acd74",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "makemoney2023/strongfoam",
+        "path": ".cursor/skills/claude-skills/org/positions/sales-enablement-lead/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:makemoney2023/strongfoam@cdce1a5858e1:.cursor/skills/claude-skills/org/positions/sales-enablement-lead/SKILL.md",
+      "content_sha256": "64cdb29c4c6c36d81b8da6267e9486b42fa4add71f236db11098152139bc9ba0",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "VNWA/tracuuhoadon",
+        "path": ".cursor/skills/laravel-permission-development/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:VNWA/tracuuhoadon@b85936461ef4:.cursor/skills/laravel-permission-development/SKILL.md",
+      "content_sha256": "94b0388a9189b8a0f7be4db26e1e7aec8895390dd98e1a954c999e8ad1280120",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "osangayusuf/bidora",
+        "path": ".cursor/skills/laravel-permission-development/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:osangayusuf/bidora@930562eb13ab:.cursor/skills/laravel-permission-development/SKILL.md",
+      "content_sha256": "94b0388a9189b8a0f7be4db26e1e7aec8895390dd98e1a954c999e8ad1280120",
+      "reason": "seen_prior_shard"
+    }
+  ]
+}

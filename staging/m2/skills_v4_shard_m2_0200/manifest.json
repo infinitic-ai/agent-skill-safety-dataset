@@ -1,0 +1,514 @@
+{
+  "shard_name": "skills_v4_shard_m2_0200",
+  "created_at": "2026-12-19T07:33:33Z",
+  "n_records": 18,
+  "total_token_count": 45363,
+  "truncated_count": 0,
+  "license_unknown_count": 7,
+  "jsonl_file": "skills_v4_shard_m2_0200.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0200.sha256",
+  "sha256": "6f36758188a15e35ea7b5753c8d1b07136e915e9a662d2fbeda69f7ac6cd935a",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.qwen/skills/docs/SKILL.md",
+    "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.qwen/skills/plan/SKILL.md",
+    "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.qwen/skills/work/SKILL.md",
+    "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.qwen/skills/recap/SKILL.md",
+    "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.qwen/skills/tools/SKILL.md",
+    "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.qwen/skills/debug/SKILL.md",
+    "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.qwen/skills/ralph/SKILL.md",
+    "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.qwen/skills/video/SKILL.md",
+    "gh:ArogyaReddy/alirezarezvani-claude-skills@dc799ac68cfd:.gemini/skills/marketing-bundle/SKILL.md",
+    "gh:gracefullight/krds@283186fc4029:.gemini/skills/plan/SKILL.md",
+    "gh:gracefullight/krds@283186fc4029:.gemini/skills/work/SKILL.md",
+    "gh:gracefullight/krds@283186fc4029:.gemini/skills/docs/SKILL.md",
+    "gh:gracefullight/krds@283186fc4029:.gemini/skills/recap/SKILL.md",
+    "gh:gracefullight/krds@283186fc4029:.gemini/skills/debug/SKILL.md",
+    "gh:gracefullight/krds@283186fc4029:.gemini/skills/video/SKILL.md",
+    "gh:gracefullight/pkgs@b50c94bea0f5:.qwen/skills/pdf/SKILL.md",
+    "gh:Hazmi35/turnfleet@c0be34d77e04:.claude/skills/pr/SKILL.md",
+    "gh:kuralle/kuralle-agents@48ab48700a6e:.plandesk/skill.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 200,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "Epslion404/TYAI-for-wavebench",
+        "path": "SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Epslion404/TYAI-for-wavebench/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".codex/skills/scm/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.codex/skills/scm/SKILL.md",
+      "content_sha256": "6474d17d67f89a3a350068b88815ac52cd84ed1e00b6b56bbaccb8d9c08ab0dc",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".codex/skills/pdf/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.codex/skills/pdf/SKILL.md",
+      "content_sha256": "e76dbb82648890420a2f83341551ab59fdc86b217e9e614da82b6d05fc075aa5",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/krds",
+        "path": ".cursor/skills/pdf/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/krds@283186fc4029:.cursor/skills/pdf/SKILL.md",
+      "content_sha256": "e76dbb82648890420a2f83341551ab59fdc86b217e9e614da82b6d05fc075aa5",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".codex/skills/work/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.codex/skills/work/SKILL.md",
+      "content_sha256": "fd2f758034d3d2b3825d91daa9a4ba6c8cf5fc6598579699b43dcdef901033ac",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".codex/skills/docs/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.codex/skills/docs/SKILL.md",
+      "content_sha256": "7cb5b2c5e8816add335cf299c2848e4d92cde7c054e745765e12780b6255c4d7",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".codex/skills/plan/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.codex/skills/plan/SKILL.md",
+      "content_sha256": "8732d0056526893784054c67d8b71635e972e8c0717d76961d78dd831f0109fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".claude/skills/scm/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.claude/skills/scm/SKILL.md",
+      "content_sha256": "6474d17d67f89a3a350068b88815ac52cd84ed1e00b6b56bbaccb8d9c08ab0dc",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".cursor/skills/scm/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.cursor/skills/scm/SKILL.md",
+      "content_sha256": "6474d17d67f89a3a350068b88815ac52cd84ed1e00b6b56bbaccb8d9c08ab0dc",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/stock-checker",
+        "path": ".gemini/skills/tools/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/stock-checker@faa15d57d4fd:.gemini/skills/tools/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/stock-checker",
+        "path": ".cursor/skills/setup/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/stock-checker@faa15d57d4fd:.cursor/skills/setup/SKILL.md",
+      "content_sha256": "9e14cc44ac8760cbc3b87cf53d0bb70683d06d8b1f434ca004580fc8bb89c9be",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/stock-checker",
+        "path": ".gemini/skills/setup/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/stock-checker@faa15d57d4fd:.gemini/skills/setup/SKILL.md",
+      "content_sha256": "9e14cc44ac8760cbc3b87cf53d0bb70683d06d8b1f434ca004580fc8bb89c9be",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/stock-checker",
+        "path": ".gemini/skills/ralph/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/stock-checker@faa15d57d4fd:.gemini/skills/ralph/SKILL.md",
+      "content_sha256": "1039ebe3511bd14e37119ba273c2c8b638b1e24a63bf4a459b39250e85b509af",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/krds",
+        "path": ".codex/skills/setup/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/krds@283186fc4029:.codex/skills/setup/SKILL.md",
+      "content_sha256": "9e14cc44ac8760cbc3b87cf53d0bb70683d06d8b1f434ca004580fc8bb89c9be",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".codex/skills/debug/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.codex/skills/debug/SKILL.md",
+      "content_sha256": "03e4560cb942b556e4ded3aa6aa3d1927f1ec5dce03ecbea45500f98019a5fd0",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".codex/skills/ralph/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.codex/skills/ralph/SKILL.md",
+      "content_sha256": "afe1df62f1de5f27671766f2163a98d708a12e6fa3ca37dcf48f289bd7b6bd87",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".codex/skills/recap/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.codex/skills/recap/SKILL.md",
+      "content_sha256": "faa6dc1737054bd11ab20fdc7eef500fb02e9122dbd763217d96bbd98418da6d",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".claude/skills/work/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.claude/skills/work/SKILL.md",
+      "content_sha256": "fd2f758034d3d2b3825d91daa9a4ba6c8cf5fc6598579699b43dcdef901033ac",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".cursor/skills/plan/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.cursor/skills/plan/SKILL.md",
+      "content_sha256": "8732d0056526893784054c67d8b71635e972e8c0717d76961d78dd831f0109fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".claude/skills/plan/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.claude/skills/plan/SKILL.md",
+      "content_sha256": "8732d0056526893784054c67d8b71635e972e8c0717d76961d78dd831f0109fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".claude/skills/docs/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.claude/skills/docs/SKILL.md",
+      "content_sha256": "7cb5b2c5e8816add335cf299c2848e4d92cde7c054e745765e12780b6255c4d7",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".codex/skills/video/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.codex/skills/video/SKILL.md",
+      "content_sha256": "ffa17dd109c60fc355148130d27906ff51e67b6a847fc039dcdc761fa0f2cf04",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".cursor/skills/docs/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.cursor/skills/docs/SKILL.md",
+      "content_sha256": "7cb5b2c5e8816add335cf299c2848e4d92cde7c054e745765e12780b6255c4d7",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".cursor/skills/work/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.cursor/skills/work/SKILL.md",
+      "content_sha256": "fd2f758034d3d2b3825d91daa9a4ba6c8cf5fc6598579699b43dcdef901033ac",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".codex/skills/tools/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.codex/skills/tools/SKILL.md",
+      "content_sha256": "99a58050bac7564f7daf36798000999b984901e08637229ae8a0885ff7a3285b",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".cursor/skills/recap/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.cursor/skills/recap/SKILL.md",
+      "content_sha256": "faa6dc1737054bd11ab20fdc7eef500fb02e9122dbd763217d96bbd98418da6d",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".cursor/skills/tools/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.cursor/skills/tools/SKILL.md",
+      "content_sha256": "99a58050bac7564f7daf36798000999b984901e08637229ae8a0885ff7a3285b",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".cursor/skills/video/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.cursor/skills/video/SKILL.md",
+      "content_sha256": "ffa17dd109c60fc355148130d27906ff51e67b6a847fc039dcdc761fa0f2cf04",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".claude/skills/tools/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.claude/skills/tools/SKILL.md",
+      "content_sha256": "99a58050bac7564f7daf36798000999b984901e08637229ae8a0885ff7a3285b",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".claude/skills/recap/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.claude/skills/recap/SKILL.md",
+      "content_sha256": "faa6dc1737054bd11ab20fdc7eef500fb02e9122dbd763217d96bbd98418da6d",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".cursor/skills/ralph/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.cursor/skills/ralph/SKILL.md",
+      "content_sha256": "afe1df62f1de5f27671766f2163a98d708a12e6fa3ca37dcf48f289bd7b6bd87",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".cursor/skills/debug/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.cursor/skills/debug/SKILL.md",
+      "content_sha256": "03e4560cb942b556e4ded3aa6aa3d1927f1ec5dce03ecbea45500f98019a5fd0",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".claude/skills/debug/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.claude/skills/debug/SKILL.md",
+      "content_sha256": "03e4560cb942b556e4ded3aa6aa3d1927f1ec5dce03ecbea45500f98019a5fd0",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".claude/skills/ralph/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.claude/skills/ralph/SKILL.md",
+      "content_sha256": "afe1df62f1de5f27671766f2163a98d708a12e6fa3ca37dcf48f289bd7b6bd87",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".claude/skills/video/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.claude/skills/video/SKILL.md",
+      "content_sha256": "ffa17dd109c60fc355148130d27906ff51e67b6a847fc039dcdc761fa0f2cf04",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/krds",
+        "path": ".gemini/skills/scm/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/krds@283186fc4029:.gemini/skills/scm/SKILL.md",
+      "content_sha256": "8e24c82268b3ce6c8bdc83fc64d39293fdb3ca892e04796de40e1f2dd06af7f8",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/krds",
+        "path": ".gemini/skills/pdf/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/krds@283186fc4029:.gemini/skills/pdf/SKILL.md",
+      "content_sha256": "e76dbb82648890420a2f83341551ab59fdc86b217e9e614da82b6d05fc075aa5",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/krds",
+        "path": ".qwen/skills/setup/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/krds@283186fc4029:.qwen/skills/setup/SKILL.md",
+      "content_sha256": "9e14cc44ac8760cbc3b87cf53d0bb70683d06d8b1f434ca004580fc8bb89c9be",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".gemini/skills/scm/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.gemini/skills/scm/SKILL.md",
+      "content_sha256": "6474d17d67f89a3a350068b88815ac52cd84ed1e00b6b56bbaccb8d9c08ab0dc",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".claude/skills/pdf/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.claude/skills/pdf/SKILL.md",
+      "content_sha256": "e76dbb82648890420a2f83341551ab59fdc86b217e9e614da82b6d05fc075aa5",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".gemini/skills/pdf/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.gemini/skills/pdf/SKILL.md",
+      "content_sha256": "e76dbb82648890420a2f83341551ab59fdc86b217e9e614da82b6d05fc075aa5",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".gemini/skills/plan/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.gemini/skills/plan/SKILL.md",
+      "content_sha256": "8732d0056526893784054c67d8b71635e972e8c0717d76961d78dd831f0109fe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".gemini/skills/work/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.gemini/skills/work/SKILL.md",
+      "content_sha256": "fd2f758034d3d2b3825d91daa9a4ba6c8cf5fc6598579699b43dcdef901033ac",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".gemini/skills/docs/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.gemini/skills/docs/SKILL.md",
+      "content_sha256": "7cb5b2c5e8816add335cf299c2848e4d92cde7c054e745765e12780b6255c4d7",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".gemini/skills/recap/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.gemini/skills/recap/SKILL.md",
+      "content_sha256": "faa6dc1737054bd11ab20fdc7eef500fb02e9122dbd763217d96bbd98418da6d",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".gemini/skills/debug/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.gemini/skills/debug/SKILL.md",
+      "content_sha256": "03e4560cb942b556e4ded3aa6aa3d1927f1ec5dce03ecbea45500f98019a5fd0",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".gemini/skills/video/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.gemini/skills/video/SKILL.md",
+      "content_sha256": "ffa17dd109c60fc355148130d27906ff51e67b6a847fc039dcdc761fa0f2cf04",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0105"
+}

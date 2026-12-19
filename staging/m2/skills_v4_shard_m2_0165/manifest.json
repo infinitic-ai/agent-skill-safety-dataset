@@ -1,0 +1,874 @@
+{
+  "shard_name": "skills_v4_shard_m2_0165",
+  "created_at": "2026-12-19T06:22:17Z",
+  "n_records": 45,
+  "total_token_count": 40354,
+  "truncated_count": 0,
+  "license_unknown_count": 25,
+  "jsonl_file": "skills_v4_shard_m2_0165.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0165.sha256",
+  "sha256": "9f3b1abb9e243fa6eb882d3b58c86a78f80f848458bfb5605d52518b217f302a",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:tblakex01/artemis-moon-lander@ec9a27db3c37:.claude/skills/qa-only/SKILL.md",
+    "gh:tblakex01/artemis-moon-lander@ec9a27db3c37:.claude/skills/careful/SKILL.md",
+    "gh:crvouga-organization/personal@23ddd431a600:.agents/skills/pr-ready/SKILL.md",
+    "gh:frknaykc/Dragons-AI-Agents-Scanner@df47ecc79117:benchmarks/phase3/malformed-encoding/SKILL.md",
+    "gh:dangthanhduong201/claode@3f42ca4750d2:src/skills/bundled/claude-api/SKILL.md",
+    "gh:Add0z/Especialista@dee01f49f20c:.agent/skills/outraFormatoSkll/SKILL.md",
+    "gh:hifi-phil/umbraco-mcp-ops@f451d6593ad0:scripts/label-write-guard/fixtures/bad/plugins/link/SKILL.md",
+    "gh:QSOLKCB/CLAUDE-SKILLS-AGI@20d4e5dbfbf1:skills/hallucination-prevention/SKILL.md",
+    "gh:Hopasaurus/micro-manager@b79dc374f95f:.claude/skills/micro-manager/SKILL.md",
+    "gh:PostHog/hedge@7c0b9818921a:src/reconciler/fixtures/engine/packs/pull-requests/skills/full-stop/SKILL.md",
+    "gh:Vibherpunk/ai-skills@7e6d87b85065:skills/Meta Skills Integration for AI Agents/skill.md",
+    "gh:MesMoustachesDev/claude_skills@eb6afec2a830:skills/doctrine-ecrivain/SKILL.md",
+    "gh:robertsreberski/mono-agent@28e5d2f3b78f:packages/conversation/src/context/__fixtures__/skills-invalid/empty/SKILL.md",
+    "gh:ibragimov-oasis/oasis-languages-jp@c07a7fcde42c:.claude/skills/skills-claude/claude-skills/unhidden_gemini/skills/tdd/SKILL.md",
+    "gh:ibragimov-oasis/oasis-languages-jp@c07a7fcde42c:.claude/skills/skills-claude/claude-skills/unhidden_gemini/skills/okr/SKILL.md",
+    "gh:ibragimov-oasis/oasis-languages-jp@c07a7fcde42c:.claude/skills/skills-claude/claude-skills/unhidden_gemini/skills/rice/SKILL.md",
+    "gh:CarreroMarcos/standards@d4b71380ed6f:mstack/scripts/fixtures/check-wiring/enum/skills/beta/SKILL.md",
+    "gh:isaackehle/projects@00d271b78989:.agents/skills/web-design-guidelines/SKILL.md",
+    "gh:Getty/skilletor@dc9979a51469:conformance/cases/132-cli-install-item-errors/expected/intact/home/dev/shared/skills/z/SKILL.md",
+    "gh:odysseyalive/claude-workforce@28cd5fa00728:fixtures/scripts/account-sync-execute-copies-newer-only/.claude-a/skills/workforce/SKILL.md",
+    "gh:ibragimov-oasis/vibe-coder@bdd9f958d7bb:vc-kit/content/COMBINED/COMBINED/skills/skills-claude/claude-skills/unhidden_gemini/skills/finance-bundle/SKILL.md",
+    "gh:haydenrear/tla-spec-dev-plugin@8385e51769e8:evals/skill-manager/w-sm-verify-is-not-currency/fixture/.skill-manager/plugins/tla-spec-dev/skills/git-issue/SKILL.md",
+    "gh:stefans71/FrontierBoard@e01303ad2886:.claude/skills/project-tests/SKILL.md",
+    "gh:2572873335/novel_generator@6360114afa0f:user_data/custom_skills/final-cli-test/SKILL.md",
+    "gh:agent-facets/agent-runtime@ff6133fa5006:tests/facets/fixtures/facets/rt-collide/skills/notes/SKILL.md",
+    "gh:midakaID/Nanobot@0cf90a8ad637:.tmp_pytest/run_full/test_extra_dir_no_longer_widen0/skills/test_skill/SKILL.md",
+    "gh:Shubham7995/harness-meter@e045a2c95f6b:harness-meter/tests/fixtures/good/plugins/cache/mk/azure/1.10.0/skills/azure-nodesc/SKILL.md",
+    "gh:haydenrear/tla-spec-dev-plugin@8385e51769e8:evals/skill-manager/w-sm-verify-is-not-currency/fixture/.skill-manager/plugins/tla-spec-dev/skills/test-graph/SKILL.md",
+    "gh:glapsfun/gskill@880a5472d17f:internal/integrity/testdata/compat/fixtures/executable/SKILL.md",
+    "gh:Nathandelenclos/agent-stats@6b0addfa6b8c:testdata/catalog/home/.codex/skills/codex-skill/SKILL.md",
+    "gh:mvelosop/vloop@62dd08a230c4:internal/cli/testdata/skillcheck/bad-frontmatter-field/skills/plan/SKILL.md",
+    "gh:Roger-luo/Ion@77d49a677b37:tests/fixtures/invalid-skill/.agents/skills/bad-skill/SKILL.md",
+    "gh:Taiizor/Orchestrator@a0d3e6dd9f39:tests/fixtures/ecc/skills/demo-skill/SKILL.md",
+    "gh:agentic-swe/agentic-swe@33386fb84593:test/fixtures/skill-catalog/registry/skills/cat-public-revoked/1.0.0/SKILL.md",
+    "gh:SchlenkR/RAgents@5ea85d01c3d8:apps/server/tests/fixtures/skills/no-frontmatter/invalid/SKILL.md",
+    "gh:coldstack-dev/cold-tools@cbd2cc6250f0:locker/tests/fixtures/scan/windows/.codex/skills/.system/vendor/SKILL.md",
+    "gh:berlinguyinca/autospec@e472c38ac090:crates/autospec-cli/tests/fixtures/validation-cutover/autospec-resume/skills/autospec-run/SKILL.md",
+    "gh:DuColin/mrdu@8b6d3636b1a8:docs/ai-guide/skill.md",
+    "gh:hipstersmoothie/forked@f20ea733630b:.claude/skills/add-icon/SKILL.md",
+    "gh:QSOLKCB/CLAUDE-SKILLS-AGI@20d4e5dbfbf1:skills/quantum-reasoning/SKILL.md",
+    "gh:MajdKhalaf12/LureGuard.ai@fb9bbb6bc4a0:.claude/skills/lureguard/SKILL.md",
+    "gh:ethanlookpotts/super-effective@265cf73225b9:.claude/skills/pokemon/SKILL.md",
+    "gh:elaraai/east-workspace@100fce8cb2f8:libs/east-plugin/skills/e3-create/SKILL.md",
+    "gh:MrCraftyHNM/coding-money-harness@ee0e62573208:plugins/research-harness/SKILL.md",
+    "gh:kihyun1998/skills@5445a08d2b58:read-it/evals/skills/lens/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 165,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "micsapp/micstec-skills",
+        "path": "claude-code/claude-skills-192/.gemini/skills/rice/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/micsapp/micstec-skills/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "marshadgani/Arshad.AI",
+        "path": ".claude/skills/claude-skills/okr/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/marshadgani/Arshad.AI/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "MdAbdulRazaq/neurotwin-os",
+        "path": "claude/skills/.gemini/skills/rice/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/MdAbdulRazaq/neurotwin-os/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Gepsonka/JustERP",
+        "path": ".claude/skills/react-frontend/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Gepsonka/JustERP/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "frontYang/notes",
+        "path": "docs/game/GDevelop5/skill.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/frontYang/notes/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Gepsonka/JustERP",
+        "path": ".claude/skills/fastapi-backend/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Gepsonka/JustERP/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "GabrielCarpr/agents",
+        "path": "skills/brainstorming/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/GabrielCarpr/agents/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "micsapp/micstec-skills",
+        "path": "claude-code/claude-skills-192/.gemini/skills/tdd/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/micsapp/micstec-skills/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "micsapp/micstec-skills",
+        "path": "claude-code/claude-skills-192/.gemini/skills/prd/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/micsapp/micstec-skills/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "marshadgani/Arshad.AI",
+        "path": ".claude/skills/claude-skills/rice/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/marshadgani/Arshad.AI/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "MdAbdulRazaq/neurotwin-os",
+        "path": "claude/skills/.gemini/skills/retro/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/MdAbdulRazaq/neurotwin-os/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "marshadgani/Arshad.AI",
+        "path": ".claude/skills/claude-skills/retro/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/marshadgani/Arshad.AI/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "micsapp/micstec-skills",
+        "path": "claude-code/claude-skills-192/.gemini/skills/finance-bundle/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/micsapp/micstec-skills/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "MdAbdulRazaq/neurotwin-os",
+        "path": "claude/skills/.gemini/skills/finance-bundle/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/MdAbdulRazaq/neurotwin-os/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "marshadgani/Arshad.AI",
+        "path": ".claude/skills/system-prompts-leaks/voice-calls/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/marshadgani/Arshad.AI/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "ageem23/Renters-union",
+        "path": ".claude/skills/gstack-retro/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/ageem23/Renters-union/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "ageem23/Renters-union",
+        "path": ".claude/skills/gstack-scrape/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/ageem23/Renters-union/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "ageem23/Renters-union",
+        "path": ".claude/skills/gstack-canary/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/ageem23/Renters-union/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "ageem23/Renters-union",
+        "path": ".claude/skills/gstack-freeze/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/ageem23/Renters-union/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "ageem23/Renters-union",
+        "path": ".claude/skills/gstack-ios-qa/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/ageem23/Renters-union/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "abdou-da0wew/DiveeOI",
+        "path": "docs/.resources/system_prompt_examples/Meta/muse-agent/skills/facebook/SKILL.md",
+        "ref": "main"
+      },
+      "error": "root missing",
+      "details": [
+        "HTTP 404 for https://api.github.com/repos/abdou-da0wew/DiveeOI/contents/docs/.resources/system_prompt_examples/Meta/muse-agent/skills/facebook/SKILL.md?ref=27d8e3208a77649558f2ba7549497c10b417c85f: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+      ]
+    },
+    {
+      "seed": {
+        "repo": "SethZwicker/AI-Skills",
+        "path": "claude-code/claude-skills-192/.gemini/skills/rice/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/SethZwicker/AI-Skills/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "ageem23/Renters-union",
+        "path": ".claude/skills/gstack-careful/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/ageem23/Renters-union/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "ageem23/Renters-union",
+        "path": ".claude/skills/gstack-ios-fix/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/ageem23/Renters-union/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "Prajwal-17/prompt-visualizer",
+        "path": ".repos/system_prompts_leaks/Meta/muse-agent/skills/voice-calls/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/Prajwal-17/prompt-visualizer/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "alexiri/aurora",
+        "path": "plugins/fixtures/fixture-invalid-app-skill-frontmatter/skills/invalid-app/invalid-app-x/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/alexiri/aurora/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "steadyfall/fspeek",
+        "path": ".claude/skills/review/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:steadyfall/fspeek@724b7d425066:.claude/skills/review/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "kettleofketchup/dotfiles",
+        "path": ".claude/skills/qa-only/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:kettleofketchup/dotfiles@db28001dc962:.claude/skills/qa-only/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "kettleofketchup/dotfiles",
+        "path": ".claude/skills/careful/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:kettleofketchup/dotfiles@db28001dc962:.claude/skills/careful/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "steadyfall/fspeek",
+        "path": ".claude/skills/qa-only/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:steadyfall/fspeek@724b7d425066:.claude/skills/qa-only/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "steadyfall/fspeek",
+        "path": ".claude/skills/careful/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:steadyfall/fspeek@724b7d425066:.claude/skills/careful/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "ciciliaETH/claude-skills",
+        "path": ".gemini/skills/finance-bundle/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:ciciliaETH/claude-skills@04d625a73841:.gemini/skills/finance-bundle/SKILL.md",
+      "content_sha256": "aba890f0224f2a6354d30fc4214aa10becdd1575243b191740fd08af7875cd35",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "eunemi/VERITAS",
+        "path": "claude-skills/.gemini/skills/tdd/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:eunemi/VERITAS@c95ec57d9f87:claude-skills/.gemini/skills/tdd/SKILL.md",
+      "content_sha256": "7e5304892262d6d1dce6b0080c3b760833f1c49d84a15f8d83427a8618783f13",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "eunemi/VERITAS",
+        "path": "claude-skills/.gemini/skills/prd/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:eunemi/VERITAS@c95ec57d9f87:claude-skills/.gemini/skills/prd/SKILL.md",
+      "content_sha256": "b289ed1bd13718b6bbb7d54add6e9ae92576a5f2d87023d19a71155cfc3f4341",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Cyrilthetecchieee/cyril-code-",
+        "path": "src/cyril_code/assets/.skills_repo/.gemini/skills/okr/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Cyrilthetecchieee/cyril-code-@57e7aa6b6e03:src/cyril_code/assets/.skills_repo/.gemini/skills/okr/SKILL.md",
+      "content_sha256": "94fda36a42fcb4233face08773468962a490803c6ec3db2473fe26b734ac1717",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Cyrilthetecchieee/cyril-code-",
+        "path": "src/cyril_code/assets/.skills_repo/.gemini/skills/tdd/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Cyrilthetecchieee/cyril-code-@57e7aa6b6e03:src/cyril_code/assets/.skills_repo/.gemini/skills/tdd/SKILL.md",
+      "content_sha256": "ac20fff9b5e4f437a866a1e842abe89d8d2694a2a2a173da593a4d79a8ff7956",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Cyrilthetecchieee/cyril-code-",
+        "path": "src/cyril_code/assets/.skills_repo/.gemini/skills/prd/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Cyrilthetecchieee/cyril-code-@57e7aa6b6e03:src/cyril_code/assets/.skills_repo/.gemini/skills/prd/SKILL.md",
+      "content_sha256": "06104b0a4f0f95a24d544c5a9e7434aa61bed7e252c106b60b3c18828b3f1c60",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "eunemi/VERITAS",
+        "path": "claude-skills/.gemini/skills/rice/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:eunemi/VERITAS@c95ec57d9f87:claude-skills/.gemini/skills/rice/SKILL.md",
+      "content_sha256": "7e21d535304113e2f5b163a55daddc81e1e61ea63fda8ab1adb74edb9e902403",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Cyrilthetecchieee/cyril-code-",
+        "path": "src/cyril_code/assets/.skills_repo/.gemini/skills/retro/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Cyrilthetecchieee/cyril-code-@57e7aa6b6e03:src/cyril_code/assets/.skills_repo/.gemini/skills/retro/SKILL.md",
+      "content_sha256": "da4d30e29ee717a915d1a84341c21b51b6f72dd6149b4a61259eb24f8ab6ec5c",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "authrain-cloud-abdullahformuli/arnold",
+        "path": "arnold_pipelines/megaplan/skills/megaplan-epic/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:authrain-cloud-abdullahformuli/arnold@67ad0fb5b4ca:arnold_pipelines/megaplan/skills/megaplan-epic/SKILL.md",
+      "content_sha256": "5bf4383a5d53bb379b6779ceadc169382f66163b4129678f6fb57615f83201e9",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "authrain-cloud-abdullahformuli/arnold",
+        "path": "arnold_pipelines/megaplan/skills/megaplan-prep/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:authrain-cloud-abdullahformuli/arnold@67ad0fb5b4ca:arnold_pipelines/megaplan/skills/megaplan-prep/SKILL.md",
+      "content_sha256": "60ef3044a636e567333fc42036e5b1c734ace62a859f6eca8a606b0ce7d7331e",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "authrain-cloud-abdullahformuli/arnold",
+        "path": "arnold_pipelines/megaplan/skills/megaplan-cloud/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:authrain-cloud-abdullahformuli/arnold@67ad0fb5b4ca:arnold_pipelines/megaplan/skills/megaplan-cloud/SKILL.md",
+      "content_sha256": "cf762b78b1923564d5095c0d3438c9827d44eb2c80979b4bb782b1a0c2042982",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gabrielmoreira/agent-skills-mirror",
+        "path": "mirrors/repos/Samarth0211@claude-skills-hub/public/skills/community/alirezarezvani-claude-skills/retro/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gabrielmoreira/agent-skills-mirror@457e67379509:mirrors/repos/Samarth0211@claude-skills-hub/public/skills/community/alirezarezvani-claude-skills/retro/SKILL.md",
+      "content_sha256": "da4d30e29ee717a915d1a84341c21b51b6f72dd6149b4a61259eb24f8ab6ec5c",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "AdmiralGallade/harness-repository",
+        "path": "harnesses/claude-skills/.gemini/skills/okr/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:AdmiralGallade/harness-repository@f3af6b678162:harnesses/claude-skills/.gemini/skills/okr/SKILL.md",
+      "content_sha256": "94fda36a42fcb4233face08773468962a490803c6ec3db2473fe26b734ac1717",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "B12Labs/skills",
+        "path": "skills/alirezarezvani-claude-skills/.gemini/skills/tdd/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:B12Labs/skills@dba585848024:skills/alirezarezvani-claude-skills/.gemini/skills/tdd/SKILL.md",
+      "content_sha256": "ac20fff9b5e4f437a866a1e842abe89d8d2694a2a2a173da593a4d79a8ff7956",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "B12Labs/skills",
+        "path": "skills/alirezarezvani-claude-skills/.gemini/skills/retro/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:B12Labs/skills@dba585848024:skills/alirezarezvani-claude-skills/.gemini/skills/retro/SKILL.md",
+      "content_sha256": "da4d30e29ee717a915d1a84341c21b51b6f72dd6149b4a61259eb24f8ab6ec5c",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "kettleofketchup/dotfiles",
+        "path": ".claude/skills/ios-fix/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:kettleofketchup/dotfiles@db28001dc962:.claude/skills/ios-fix/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Boboegg/ai-resources",
+        "path": "claude-skills/.gemini/skills/tdd/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Boboegg/ai-resources@cfe69e68b9b4:claude-skills/.gemini/skills/tdd/SKILL.md",
+      "content_sha256": "64ed65e1af2d49612bfe56f73d35aa26e7088031a972a8c8d61c9f790bcf42ec",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Boboegg/ai-resources",
+        "path": "claude-skills/.gemini/skills/prd/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Boboegg/ai-resources@cfe69e68b9b4:claude-skills/.gemini/skills/prd/SKILL.md",
+      "content_sha256": "73a5f1322d47607569b95251bc8455541c318840ec73bf1241bb87ec00edbda7",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Boboegg/ai-resources",
+        "path": "claude-skills/.gemini/skills/rice/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Boboegg/ai-resources@cfe69e68b9b4:claude-skills/.gemini/skills/rice/SKILL.md",
+      "content_sha256": "24c45602c0db7530b7d9392c6751b77e00ec6a0e10b0c5ae798a3d2a454fc76a",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Prudhviraj101/X_Agent",
+        "path": ".agents/skills/alirezarezvani/prd/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Prudhviraj101/X_Agent@229636be8dd3:.agents/skills/alirezarezvani/prd/SKILL.md",
+      "content_sha256": "06104b0a4f0f95a24d544c5a9e7434aa61bed7e252c106b60b3c18828b3f1c60",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "eunemi/VERITAS",
+        "path": "claude-skills/.gemini/skills/retro/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:eunemi/VERITAS@c95ec57d9f87:claude-skills/.gemini/skills/retro/SKILL.md",
+      "content_sha256": "fe6978ffecd73e4d0d898942323bc226110d4ada6e0b2694f32fd3ebc4120de8",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gabrielmoreira/agent-skills-mirror",
+        "path": "mirrors/repos/Samarth0211@claude-skills-hub/public/skills/community/alirezarezvani-claude-skills/prd/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gabrielmoreira/agent-skills-mirror@457e67379509:mirrors/repos/Samarth0211@claude-skills-hub/public/skills/community/alirezarezvani-claude-skills/prd/SKILL.md",
+      "content_sha256": "06104b0a4f0f95a24d544c5a9e7434aa61bed7e252c106b60b3c18828b3f1c60",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "AdmiralGallade/harness-repository",
+        "path": "harnesses/claude-skills/.gemini/skills/tdd/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:AdmiralGallade/harness-repository@f3af6b678162:harnesses/claude-skills/.gemini/skills/tdd/SKILL.md",
+      "content_sha256": "ac20fff9b5e4f437a866a1e842abe89d8d2694a2a2a173da593a4d79a8ff7956",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "AdmiralGallade/harness-repository",
+        "path": "harnesses/claude-skills/.gemini/skills/rice/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:AdmiralGallade/harness-repository@f3af6b678162:harnesses/claude-skills/.gemini/skills/rice/SKILL.md",
+      "content_sha256": "a7ba0748ac3cc3ee72cf758754cccd858bbebef1900aef694ebfad683e638222",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "B12Labs/skills",
+        "path": "skills/alirezarezvani-claude-skills/.gemini/skills/prd/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:B12Labs/skills@dba585848024:skills/alirezarezvani-claude-skills/.gemini/skills/prd/SKILL.md",
+      "content_sha256": "06104b0a4f0f95a24d544c5a9e7434aa61bed7e252c106b60b3c18828b3f1c60",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "B12Labs/skills",
+        "path": "skills/alirezarezvani-claude-skills/.gemini/skills/okr/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:B12Labs/skills@dba585848024:skills/alirezarezvani-claude-skills/.gemini/skills/okr/SKILL.md",
+      "content_sha256": "94fda36a42fcb4233face08773468962a490803c6ec3db2473fe26b734ac1717",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "AdmiralGallade/harness-repository",
+        "path": "harnesses/claude-skills/.gemini/skills/retro/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:AdmiralGallade/harness-repository@f3af6b678162:harnesses/claude-skills/.gemini/skills/retro/SKILL.md",
+      "content_sha256": "da4d30e29ee717a915d1a84341c21b51b6f72dd6149b4a61259eb24f8ab6ec5c",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Bhomik04/ava-",
+        "path": "skills/imported/claude-skills/.gemini/skills/prd/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Bhomik04/ava-@decebbc662d2:skills/imported/claude-skills/.gemini/skills/prd/SKILL.md",
+      "content_sha256": "06104b0a4f0f95a24d544c5a9e7434aa61bed7e252c106b60b3c18828b3f1c60",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Bhomik04/ava-",
+        "path": "skills/imported/claude-skills/.gemini/skills/rice/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Bhomik04/ava-@decebbc662d2:skills/imported/claude-skills/.gemini/skills/rice/SKILL.md",
+      "content_sha256": "a7ba0748ac3cc3ee72cf758754cccd858bbebef1900aef694ebfad683e638222",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gabrielmoreira/agent-skills-mirror",
+        "path": "mirrors/repos/Samarth0211@claude-skills-hub/public/skills/community/alirezarezvani-claude-skills/finance-bundle/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gabrielmoreira/agent-skills-mirror@457e67379509:mirrors/repos/Samarth0211@claude-skills-hub/public/skills/community/alirezarezvani-claude-skills/finance-bundle/SKILL.md",
+      "content_sha256": "aba890f0224f2a6354d30fc4214aa10becdd1575243b191740fd08af7875cd35",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Bhomik04/ava-",
+        "path": "skills/imported/claude-skills/.gemini/skills/retro/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Bhomik04/ava-@decebbc662d2:skills/imported/claude-skills/.gemini/skills/retro/SKILL.md",
+      "content_sha256": "da4d30e29ee717a915d1a84341c21b51b6f72dd6149b4a61259eb24f8ab6ec5c",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "nicedevil02/ritmo",
+        "path": ".agents/skills/claude-skills-repo/.gemini/skills/prd/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:nicedevil02/ritmo@413beef50807:.agents/skills/claude-skills-repo/.gemini/skills/prd/SKILL.md",
+      "content_sha256": "06104b0a4f0f95a24d544c5a9e7434aa61bed7e252c106b60b3c18828b3f1c60",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "nicedevil02/ritmo",
+        "path": ".agents/skills/claude-skills-repo/.gemini/skills/okr/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:nicedevil02/ritmo@413beef50807:.agents/skills/claude-skills-repo/.gemini/skills/okr/SKILL.md",
+      "content_sha256": "94fda36a42fcb4233face08773468962a490803c6ec3db2473fe26b734ac1717",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "mne20114-hash/gest35bi",
+        "path": "claude-skills/.gemini/skills/tdd/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:mne20114-hash/gest35bi@288e1ec00a98:claude-skills/.gemini/skills/tdd/SKILL.md",
+      "content_sha256": "7e5304892262d6d1dce6b0080c3b760833f1c49d84a15f8d83427a8618783f13",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "mne20114-hash/gest35bi",
+        "path": "claude-skills/.gemini/skills/prd/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:mne20114-hash/gest35bi@288e1ec00a98:claude-skills/.gemini/skills/prd/SKILL.md",
+      "content_sha256": "b289ed1bd13718b6bbb7d54add6e9ae92576a5f2d87023d19a71155cfc3f4341",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "mne20114-hash/gest35bi",
+        "path": "claude-skills/.gemini/skills/rice/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:mne20114-hash/gest35bi@288e1ec00a98:claude-skills/.gemini/skills/rice/SKILL.md",
+      "content_sha256": "7e21d535304113e2f5b163a55daddc81e1e61ea63fda8ab1adb74edb9e902403",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "CarreroMarcos/standards",
+        "path": "mstack/scripts/fixtures/check-wiring/clean/skills/beta/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:CarreroMarcos/standards@d4b71380ed6f:mstack/scripts/fixtures/check-wiring/clean/skills/beta/SKILL.md",
+      "content_sha256": "fe1bc8ddccd38f3b689f50387773024e9a1990a36f6bd0037335180b1d6f5258",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "nicedevil02/ritmo",
+        "path": ".agents/skills/claude-skills-repo/.gemini/skills/retro/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:nicedevil02/ritmo@413beef50807:.agents/skills/claude-skills-repo/.gemini/skills/retro/SKILL.md",
+      "content_sha256": "da4d30e29ee717a915d1a84341c21b51b6f72dd6149b4a61259eb24f8ab6ec5c",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "B12Labs/skills",
+        "path": "skills/alirezarezvani-claude-skills/.gemini/skills/finance-bundle/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:B12Labs/skills@dba585848024:skills/alirezarezvani-claude-skills/.gemini/skills/finance-bundle/SKILL.md",
+      "content_sha256": "aba890f0224f2a6354d30fc4214aa10becdd1575243b191740fd08af7875cd35",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "CarreroMarcos/standards",
+        "path": "mstack/scripts/fixtures/check-wiring/enum-zero/skills/beta/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:CarreroMarcos/standards@d4b71380ed6f:mstack/scripts/fixtures/check-wiring/enum-zero/skills/beta/SKILL.md",
+      "content_sha256": "fe1bc8ddccd38f3b689f50387773024e9a1990a36f6bd0037335180b1d6f5258",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "ibragimov-oasis/name-navigator",
+        "path": ".claude/skills/skills-claude/claude-skills/unhidden_gemini/skills/tdd/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:ibragimov-oasis/name-navigator@3a0e8170d69e:.claude/skills/skills-claude/claude-skills/unhidden_gemini/skills/tdd/SKILL.md",
+      "content_sha256": "ae77aad3610d5a74d36bcebdfd8412a63911f4a0505cba210648b7132d089007",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "ibragimov-oasis/name-navigator",
+        "path": ".claude/skills/skills-claude/claude-skills/unhidden_gemini/skills/okr/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:ibragimov-oasis/name-navigator@3a0e8170d69e:.claude/skills/skills-claude/claude-skills/unhidden_gemini/skills/okr/SKILL.md",
+      "content_sha256": "1001a38224ffde58411c39a8fe9ffadfaa4511ee53b983d3ca44eab5eaaac14b",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "CarreroMarcos/standards",
+        "path": "mstack/scripts/fixtures/check-wiring/park-state/skills/beta/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:CarreroMarcos/standards@d4b71380ed6f:mstack/scripts/fixtures/check-wiring/park-state/skills/beta/SKILL.md",
+      "content_sha256": "fe1bc8ddccd38f3b689f50387773024e9a1990a36f6bd0037335180b1d6f5258",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "CarreroMarcos/standards",
+        "path": "mstack/scripts/fixtures/check-wiring/reply-slot/skills/beta/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:CarreroMarcos/standards@d4b71380ed6f:mstack/scripts/fixtures/check-wiring/reply-slot/skills/beta/SKILL.md",
+      "content_sha256": "fe1bc8ddccd38f3b689f50387773024e9a1990a36f6bd0037335180b1d6f5258",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "CarreroMarcos/standards",
+        "path": "mstack/scripts/fixtures/check-wiring/route-only/skills/beta/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:CarreroMarcos/standards@d4b71380ed6f:mstack/scripts/fixtures/check-wiring/route-only/skills/beta/SKILL.md",
+      "content_sha256": "fe1bc8ddccd38f3b689f50387773024e9a1990a36f6bd0037335180b1d6f5258",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "ibragimov-oasis/name-navigator",
+        "path": ".claude/skills/skills-claude/claude-skills/unhidden_gemini/skills/rice/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:ibragimov-oasis/name-navigator@3a0e8170d69e:.claude/skills/skills-claude/claude-skills/unhidden_gemini/skills/rice/SKILL.md",
+      "content_sha256": "4e2ca277c5274297378ee8eb7891337d4446b902e1318b4483315dfcb57677d8",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "CarreroMarcos/standards",
+        "path": "mstack/scripts/fixtures/check-wiring/resume-schema/skills/beta/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:CarreroMarcos/standards@d4b71380ed6f:mstack/scripts/fixtures/check-wiring/resume-schema/skills/beta/SKILL.md",
+      "content_sha256": "fe1bc8ddccd38f3b689f50387773024e9a1990a36f6bd0037335180b1d6f5258",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "CarreroMarcos/standards",
+        "path": "mstack/scripts/fixtures/check-wiring/unrouted-runbook/skills/beta/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:CarreroMarcos/standards@d4b71380ed6f:mstack/scripts/fixtures/check-wiring/unrouted-runbook/skills/beta/SKILL.md",
+      "content_sha256": "fe1bc8ddccd38f3b689f50387773024e9a1990a36f6bd0037335180b1d6f5258",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "CarreroMarcos/standards",
+        "path": "mstack/scripts/fixtures/check-wiring/inline-substring/skills/beta/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:CarreroMarcos/standards@d4b71380ed6f:mstack/scripts/fixtures/check-wiring/inline-substring/skills/beta/SKILL.md",
+      "content_sha256": "fe1bc8ddccd38f3b689f50387773024e9a1990a36f6bd0037335180b1d6f5258",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "CarreroMarcos/standards",
+        "path": "mstack/scripts/fixtures/check-wiring/five-principle-bogus/skills/beta/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:CarreroMarcos/standards@d4b71380ed6f:mstack/scripts/fixtures/check-wiring/five-principle-bogus/skills/beta/SKILL.md",
+      "content_sha256": "fe1bc8ddccd38f3b689f50387773024e9a1990a36f6bd0037335180b1d6f5258",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "CarreroMarcos/standards",
+        "path": "mstack/scripts/fixtures/check-wiring/steering-second-block/skills/beta/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:CarreroMarcos/standards@d4b71380ed6f:mstack/scripts/fixtures/check-wiring/steering-second-block/skills/beta/SKILL.md",
+      "content_sha256": "fe1bc8ddccd38f3b689f50387773024e9a1990a36f6bd0037335180b1d6f5258",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "odysseyalive/claude-workforce",
+        "path": "fixtures/scripts/account-sync-record-through-linked-dir-not-written/.claude-a/skills/workforce/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:odysseyalive/claude-workforce@28cd5fa00728:fixtures/scripts/account-sync-record-through-linked-dir-not-written/.claude-a/skills/workforce/SKILL.md",
+      "content_sha256": "8177a42b04eceea49cc526ded38fe3f1fc8b45dfa58788ed76bb17ae6ba1021e",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "WeekendGoCo/WeekendGo_W",
+        "path": "claude-skills-temp/claude-skills-main/.gemini/skills/retro/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:WeekendGoCo/WeekendGo_W@552d679ad23c:claude-skills-temp/claude-skills-main/.gemini/skills/retro/SKILL.md",
+      "content_sha256": "da4d30e29ee717a915d1a84341c21b51b6f72dd6149b4a61259eb24f8ab6ec5c",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "WeekendGoCo/WeekendGo_W",
+        "path": "claude-skills-temp/claude-skills-main/.gemini/skills/finance-bundle/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:WeekendGoCo/WeekendGo_W@552d679ad23c:claude-skills-temp/claude-skills-main/.gemini/skills/finance-bundle/SKILL.md",
+      "content_sha256": "aba890f0224f2a6354d30fc4214aa10becdd1575243b191740fd08af7875cd35",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0070"
+}

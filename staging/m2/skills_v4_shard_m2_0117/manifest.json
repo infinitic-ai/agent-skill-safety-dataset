@@ -1,0 +1,27 @@
+{
+  "shard_name": "skills_v4_shard_m2_0117",
+  "created_at": "2026-12-19T04:49:14Z",
+  "n_records": 1,
+  "total_token_count": 47010,
+  "truncated_count": 0,
+  "license_unknown_count": 0,
+  "jsonl_file": "skills_v4_shard_m2_0117.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0117.sha256",
+  "sha256": "0cb1059af833daab5a17ac7c5340f8e60203cf67b2a2f2d3beb02e569e5df632",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:enjalot/moonshine@81ef2d79cfef:plugins/moonshine/skills/moonshine/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 117,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [],
+  "dedup_dropped": [],
+  "renumbered_from": "skills_v4_shard_m2_0022"
+}
