@@ -1,0 +1,88 @@
+{
+  "shard_name": "skills_v4_shard_m2_0105",
+  "created_at": "2026-12-19T04:39:16Z",
+  "n_records": 14,
+  "total_token_count": 42524,
+  "truncated_count": 0,
+  "license_unknown_count": 11,
+  "jsonl_file": "skills_v4_shard_m2_0105.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0105.sha256",
+  "sha256": "a968823dfff2b4eb15ee38e1e2bed8646da2508d32102406eb3ecf3546b82057",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:ulrichlehner/portfolio-lens@abb23b68d85b:.agents/skills/ci-speed/SKILL.md",
+    "gh:willjsw/harness@28271e26e398:packs/design-ui/SKILL.md",
+    "gh:kiloloop/oacp-skills@ea78d5cce020:skills/self-improve/claude/SKILL.md",
+    "gh:BedaBeda-Growth/bedabeda-growth-site@e497c3724230:skills/plan-wave/SKILL.md",
+    "gh:ulrichlehner/portfolio-lens@abb23b68d85b:.agents/skills/github-setup/SKILL.md",
+    "gh:dgca/mai@6fe9e3e5f422:plugins/assume-persona/skills/show/SKILL.md",
+    "gh:dgca/mai@6fe9e3e5f422:plugins/assume-persona/skills/help/SKILL.md",
+    "gh:valohai/valohai-skills@c9504e38572e:valohai-run/skills/SKILL.md",
+    "gh:harlentan/test@6f7edd237e81:SKILL.md",
+    "gh:duplocloud/soc2_compliance_skill_repo@3a8b3cf3b064:SKILL.md",
+    "gh:dgca/mai@6fe9e3e5f422:plugins/assume-persona/skills/import/SKILL.md",
+    "gh:valohai/valohai-skills@c9504e38572e:valohai-yaml-step/skills/SKILL.md",
+    "gh:kinshitai/kinoko@64e4bbacd46e:internal/serve/storage/skills/fix-db-conn/SKILL.md",
+    "gh:valohai/valohai-skills@c9504e38572e:valohai-agent-usage/skills/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 105,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "open-synergy/mdbook-hr",
+        "path": "src/konfigurasi/skill.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/open-synergy/mdbook-hr/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "aresbit/AutoAgent",
+        "path": "packages/opencc/src/skills/bundled/verify/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/aresbit/AutoAgent/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "kal038/ApplyFlow",
+        "path": ".agent/skills/main/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:kal038/ApplyFlow@3ce0f44cbb23:.agent/skills/main/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "jerrydboonstra/neckbeard",
+        "path": "tools/fixtures/read-status/skill-unreadable/skills/b/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:jerrydboonstra/neckbeard@154de15ae3f7:tools/fixtures/read-status/skill-unreadable/skills/b/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "BedaBeda-Growth/bedabeda-growth-site",
+        "path": "skills/advance-and-verify/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:BedaBeda-Growth/bedabeda-growth-site@e497c3724230:skills/advance-and-verify/SKILL.md",
+      "content_sha256": "83acce8cff053ecb1dd5f36bf2fad7bc51ee4720e1d17b0c43afa1b029264ec3",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0010"
+}

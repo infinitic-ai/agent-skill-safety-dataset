@@ -107,7 +107,7 @@ Collectors live under `collectors/` — see `collectors/README.md`, `docs/M0.md`
 |---|---|---|
 | M0 | smoke | Option C tooling + tiny sample shard (`docs/M0.md`) |
 | M1 | **1M** | Discover + multi-shard Option C + first Drive staging (`docs/M1.md`) |
-| M2 | **10M** | Broader GitHub SKILL.md coverage; draft labeling + `seen-shards` skip (**in progress**) |
+| M2 | **10M** | Partitioned discover + combined staging ≥10M tokens (**in progress** — audit/drive) |
 | M3 | **100M** | Audit sampling at scale; review truncation rates |
 | M4 | **1B** | Scale under locked caps; frozen eval held out |
 
@@ -134,7 +134,7 @@ Collectors live under `collectors/` — see `collectors/README.md`, `docs/M0.md`
 - [x] Shard writer + checksum manifest (+ M1 multi-shard / Drive staging notes)
 - [ ] Freeze first eval split before large labeling runs
 - [x] M1 ~1M token batch staged to Google Drive (`staging/m1/`)
-- [ ] M2 ~10M collect + heuristic draft labels (`docs/M2.md`, `docs/LABELING.md`)
+- [x] M2 ~10M collect + heuristic draft labels (`staging/m2/`, `docs/M2.md`, `docs/LABELING.md`)
 
 ## References
 

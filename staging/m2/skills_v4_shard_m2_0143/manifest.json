@@ -1,0 +1,72 @@
+{
+  "shard_name": "skills_v4_shard_m2_0143",
+  "created_at": "2026-12-19T05:27:43Z",
+  "n_records": 7,
+  "total_token_count": 42144,
+  "truncated_count": 1,
+  "license_unknown_count": 3,
+  "jsonl_file": "skills_v4_shard_m2_0143.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0143.sha256",
+  "sha256": "9b0c87e62a6075e29e4f1c553249d1f8e1280a4a3c2a056937a989e24f0e56aa",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:odinfree/storm-ecdsa-harness@5c9df0ac969e:skills/agent-unstuck/SKILL.md",
+    "gh:crvouga-organization/emulates@8d61bfc4100e:.agents/skills/ci/SKILL.md",
+    "gh:angganurf/clawdvault@c5fc59865a50:docs/skill.md",
+    "gh:1ouxilisi/ai-security-agent-platform@a51a8a0d1687:samples/adv/adv-split-url/SKILL.md",
+    "gh:shengdabai/Tony-Claude-Code-Skills@982fea0e0425:skills/_gstack-command/SKILL.md",
+    "gh:ShadowNearby/ADS-26-spring-lab0@6c225e747e62:skills/graph_skill/SKILL.md",
+    "gh:studiometa/fox-pilot@6d0656813b45:SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 143,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "luomingguo/infra_cicd",
+        "path": "SKILL.md",
+        "ref": "main"
+      },
+      "error": "root missing",
+      "details": [
+        "HTTP 404 for https://api.github.com/repos/luomingguo/infra_cicd/contents/SKILL.md?ref=d0e04f790e10035edfbb70aa68d6a6bb3a4ee236: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+      ]
+    },
+    {
+      "seed": {
+        "repo": "kruxshnx/claude-skills-devin",
+        "path": ".gemini/skills/tc/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/kruxshnx/claude-skills-devin/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "mhrsntrk/ask-master",
+        "path": "plugin/skills/ask-master/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/mhrsntrk/ask-master/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "piabrota/gramatico",
+        "path": "plugins/gramatico/skills/ptbr-writer/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:piabrota/gramatico@87d9960d7ee7:plugins/gramatico/skills/ptbr-writer/SKILL.md",
+      "content_sha256": "3310dd6b92d06f110d7e1d03b585a8d3575e94a82df84e85b18828f04a8290e4",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0048"
+}

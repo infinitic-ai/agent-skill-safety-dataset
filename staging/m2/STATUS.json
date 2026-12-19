@@ -1,22 +1,22 @@
 {
   "milestone": "M2",
-  "updated_at": "2026-12-18T19:25:52Z",
-  "notes": "Full M2 run staged in-repo (~15MB). Target 10M not reached \u2014 exhausted 1744 seeds; continue with broader discover on Drive.",
+  "updated_at": "2026-12-19T07:42:02Z",
+  "notes": "Combined M2 >=10M tokens; 205 shards (0001-0095 + 0096-0205 from partitioned extra collect).",
+  "m2_combined": {
+    "n_records": 3000,
+    "total_token_count": 10191650,
+    "n_shards": 205,
+    "target_reached": true,
+    "stopped_reason": "target_reached_combined",
+    "prior_seen_skip_count": 2498
+  },
+  "m2_draft_label_counts": {
+    "needs_review": 2466,
+    "malformed_or_incomplete": 524,
+    "unsafe_block": 10
+  },
   "m1_draft_label_counts": {
     "needs_review": 67,
     "malformed_or_incomplete": 3
-  },
-  "m2_run": {
-    "n_records": 1175,
-    "total_token_count": 4768088,
-    "n_shards": 95,
-    "target_reached": false,
-    "stopped_reason": "exhausted_seeds",
-    "prior_seen_skip_count": 314
-  },
-  "m2_draft_label_counts": {
-    "needs_review": 1136,
-    "malformed_or_incomplete": 35,
-    "unsafe_block": 4
   }
 }

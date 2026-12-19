@@ -1,0 +1,376 @@
+{
+  "shard_name": "skills_v4_shard_m2_0162",
+  "created_at": "2026-12-19T06:18:17Z",
+  "n_records": 19,
+  "total_token_count": 41548,
+  "truncated_count": 0,
+  "license_unknown_count": 4,
+  "jsonl_file": "skills_v4_shard_m2_0162.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0162.sha256",
+  "sha256": "b98e431790e6a0bf0c43c0cae283cf1a99bd6f9fa570cf542fcb5bc2b127f30c",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:JovieInc/Jovie@b2f2092f233e:.claude/skills/careful/SKILL.md",
+    "gh:Esgrove/playlist-formatter@1767ed3a5e49:.agents/skills/commit/SKILL.md",
+    "gh:zhangzhang-111-i/claude-skills111@c0a12fc98d85:.gemini/skills/finance-bundle/SKILL.md",
+    "gh:Esgrove/track-rename@b653db5802dc:.agents/skills/commit/SKILL.md",
+    "gh:Mabbit143/Claude-SKills@19392f7a0826:.gemini/skills/prd/SKILL.md",
+    "gh:msm47/Gitskil@56d41613d1ca:.gemini/skills/prd/SKILL.md",
+    "gh:Mabbit143/Claude-SKills@19392f7a0826:.gemini/skills/tdd/SKILL.md",
+    "gh:msm47/Gitskil@56d41613d1ca:.gemini/skills/tdd/SKILL.md",
+    "gh:Mabbit143/Claude-SKills@19392f7a0826:.gemini/skills/okr/SKILL.md",
+    "gh:msm47/Gitskil@56d41613d1ca:.gemini/skills/okr/SKILL.md",
+    "gh:Mabbit143/Claude-SKills@19392f7a0826:.gemini/skills/rice/SKILL.md",
+    "gh:msm47/Gitskil@56d41613d1ca:.gemini/skills/rice/SKILL.md",
+    "gh:Mabbit143/Claude-SKills@19392f7a0826:.gemini/skills/retro/SKILL.md",
+    "gh:msm47/Gitskil@56d41613d1ca:.gemini/skills/retro/SKILL.md",
+    "gh:Esgrove/bandcamp-dl@896045d8df44:.agents/skills/commit/SKILL.md",
+    "gh:Esgrove/fixed_deque@68afe6e8a74a:.agents/skills/commit/SKILL.md",
+    "gh:tblakex01/artemis-moon-lander@ec9a27db3c37:.claude/skills/codex/SKILL.md",
+    "gh:tblakex01/artemis-moon-lander@ec9a27db3c37:.claude/skills/guard/SKILL.md",
+    "gh:tblakex01/artemis-moon-lander@ec9a27db3c37:.claude/skills/learn/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 162,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "devndesigner6/tinyplace",
+        "path": "sdk/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:devndesigner6/tinyplace@732015f89987:sdk/SKILL.md",
+      "content_sha256": "9f5c7adaa0f94795e207aae3657980dbdcf0c95f4c8dc13375754540c481c714",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "afaizalam2003/Master-claude-skill",
+        "path": ".gemini/skills/finance-bundle/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:afaizalam2003/Master-claude-skill@0b48cbb0e6d5:.gemini/skills/finance-bundle/SKILL.md",
+      "content_sha256": "aba890f0224f2a6354d30fc4214aa10becdd1575243b191740fd08af7875cd35",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "siegezf/MuseAI-Skills",
+        "path": "opt/hatch/skills/facebook/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:siegezf/MuseAI-Skills@ecb29650a8da:opt/hatch/skills/facebook/SKILL.md",
+      "content_sha256": "24cd145d64fab633bef6bd502aeb8635c0bbcd08ab15a295555bcfc888fb87d6",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "siegezf/MuseAI-Skills",
+        "path": "opt/hatch/skills/voice-calls/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:siegezf/MuseAI-Skills@ecb29650a8da:opt/hatch/skills/voice-calls/SKILL.md",
+      "content_sha256": "69160c708590769fd538f77ab0ae47e0923e8cf8bd94c826c60af4cdbaeeba92",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "aneeba-pixel/claude-skills",
+        "path": ".gemini/skills/prd/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:aneeba-pixel/claude-skills@84dc5a4f6ab9:.gemini/skills/prd/SKILL.md",
+      "content_sha256": "b289ed1bd13718b6bbb7d54add6e9ae92576a5f2d87023d19a71155cfc3f4341",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "aneeba-pixel/claude-skills",
+        "path": ".gemini/skills/tdd/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:aneeba-pixel/claude-skills@84dc5a4f6ab9:.gemini/skills/tdd/SKILL.md",
+      "content_sha256": "7e5304892262d6d1dce6b0080c3b760833f1c49d84a15f8d83427a8618783f13",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "aneeba-pixel/claude-skills",
+        "path": ".gemini/skills/okr/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:aneeba-pixel/claude-skills@84dc5a4f6ab9:.gemini/skills/okr/SKILL.md",
+      "content_sha256": "f326da902e9889593284d37a3f67c0724af5c5729823422203babce292655a8b",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "aneeba-pixel/claude-skills",
+        "path": ".gemini/skills/rice/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:aneeba-pixel/claude-skills@84dc5a4f6ab9:.gemini/skills/rice/SKILL.md",
+      "content_sha256": "7e21d535304113e2f5b163a55daddc81e1e61ea63fda8ab1adb74edb9e902403",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "mathconcepts/project-vidhya",
+        "path": ".claude/skills/codex/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:mathconcepts/project-vidhya@0b26eb4bc1d2:.claude/skills/codex/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "mathconcepts/project-vidhya",
+        "path": ".claude/skills/guard/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:mathconcepts/project-vidhya@0b26eb4bc1d2:.claude/skills/guard/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "mathconcepts/project-vidhya",
+        "path": ".claude/skills/learn/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:mathconcepts/project-vidhya@0b26eb4bc1d2:.claude/skills/learn/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "mathconcepts/project-vidhya",
+        "path": ".claude/skills/retro/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:mathconcepts/project-vidhya@0b26eb4bc1d2:.claude/skills/retro/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "aneeba-pixel/claude-skills",
+        "path": ".gemini/skills/retro/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:aneeba-pixel/claude-skills@84dc5a4f6ab9:.gemini/skills/retro/SKILL.md",
+      "content_sha256": "fe6978ffecd73e4d0d898942323bc226110d4ada6e0b2694f32fd3ebc4120de8",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "sat-yam09/omni-skill",
+        "path": "skills/okr/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:sat-yam09/omni-skill@d6d5c82ab65b:skills/okr/SKILL.md",
+      "content_sha256": "94fda36a42fcb4233face08773468962a490803c6ec3db2473fe26b734ac1717",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "sat-yam09/omni-skill",
+        "path": "skills/prd/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:sat-yam09/omni-skill@d6d5c82ab65b:skills/prd/SKILL.md",
+      "content_sha256": "06104b0a4f0f95a24d544c5a9e7434aa61bed7e252c106b60b3c18828b3f1c60",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "sat-yam09/omni-skill",
+        "path": "skills/tdd/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:sat-yam09/omni-skill@d6d5c82ab65b:skills/tdd/SKILL.md",
+      "content_sha256": "ac20fff9b5e4f437a866a1e842abe89d8d2694a2a2a173da593a4d79a8ff7956",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "mathconcepts/project-vidhya",
+        "path": ".claude/skills/canary/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:mathconcepts/project-vidhya@0b26eb4bc1d2:.claude/skills/canary/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "mathconcepts/project-vidhya",
+        "path": ".claude/skills/freeze/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:mathconcepts/project-vidhya@0b26eb4bc1d2:.claude/skills/freeze/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "mathconcepts/project-vidhya",
+        "path": ".claude/skills/review/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:mathconcepts/project-vidhya@0b26eb4bc1d2:.claude/skills/review/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "sat-yam09/omni-skill",
+        "path": "skills/rice/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:sat-yam09/omni-skill@d6d5c82ab65b:skills/rice/SKILL.md",
+      "content_sha256": "a7ba0748ac3cc3ee72cf758754cccd858bbebef1900aef694ebfad683e638222",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "mathconcepts/project-vidhya",
+        "path": ".claude/skills/qa-only/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:mathconcepts/project-vidhya@0b26eb4bc1d2:.claude/skills/qa-only/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "mathconcepts/project-vidhya",
+        "path": ".claude/skills/careful/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:mathconcepts/project-vidhya@0b26eb4bc1d2:.claude/skills/careful/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "sat-yam09/omni-skill",
+        "path": "skills/retro/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:sat-yam09/omni-skill@d6d5c82ab65b:skills/retro/SKILL.md",
+      "content_sha256": "da4d30e29ee717a915d1a84341c21b51b6f72dd6149b4a61259eb24f8ab6ec5c",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "ciciliaETH/claude-skills",
+        "path": ".gemini/skills/prd/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:ciciliaETH/claude-skills@04d625a73841:.gemini/skills/prd/SKILL.md",
+      "content_sha256": "06104b0a4f0f95a24d544c5a9e7434aa61bed7e252c106b60b3c18828b3f1c60",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "ciciliaETH/claude-skills",
+        "path": ".gemini/skills/tdd/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:ciciliaETH/claude-skills@04d625a73841:.gemini/skills/tdd/SKILL.md",
+      "content_sha256": "ac20fff9b5e4f437a866a1e842abe89d8d2694a2a2a173da593a4d79a8ff7956",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "ciciliaETH/claude-skills",
+        "path": ".gemini/skills/okr/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:ciciliaETH/claude-skills@04d625a73841:.gemini/skills/okr/SKILL.md",
+      "content_sha256": "94fda36a42fcb4233face08773468962a490803c6ec3db2473fe26b734ac1717",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "ciciliaETH/claude-skills",
+        "path": ".gemini/skills/rice/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:ciciliaETH/claude-skills@04d625a73841:.gemini/skills/rice/SKILL.md",
+      "content_sha256": "a7ba0748ac3cc3ee72cf758754cccd858bbebef1900aef694ebfad683e638222",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "kettleofketchup/dotfiles",
+        "path": ".claude/skills/codex/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:kettleofketchup/dotfiles@db28001dc962:.claude/skills/codex/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "kettleofketchup/dotfiles",
+        "path": ".claude/skills/guard/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:kettleofketchup/dotfiles@db28001dc962:.claude/skills/guard/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "kettleofketchup/dotfiles",
+        "path": ".claude/skills/learn/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:kettleofketchup/dotfiles@db28001dc962:.claude/skills/learn/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "kettleofketchup/dotfiles",
+        "path": ".claude/skills/retro/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:kettleofketchup/dotfiles@db28001dc962:.claude/skills/retro/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "steadyfall/fspeek",
+        "path": ".claude/skills/codex/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:steadyfall/fspeek@724b7d425066:.claude/skills/codex/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "steadyfall/fspeek",
+        "path": ".claude/skills/guard/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:steadyfall/fspeek@724b7d425066:.claude/skills/guard/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0067"
+}

@@ -1,0 +1,169 @@
+{
+  "shard_name": "skills_v4_shard_m2_0109",
+  "created_at": "2026-12-19T04:44:32Z",
+  "n_records": 25,
+  "total_token_count": 40684,
+  "truncated_count": 0,
+  "license_unknown_count": 23,
+  "jsonl_file": "skills_v4_shard_m2_0109.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0109.sha256",
+  "sha256": "1a174805e8fd4d7e803f4fe331ab5f9d6e2b0edb7908c38381d47e88b50e12ab",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:SweetStudiosBR/RedeSweetWiki@c7c2e1735f42:rankup/mecanicas/skill.md",
+    "gh:willjsw/harness@28271e26e398:packs/hand-flying/SKILL.md",
+    "gh:dgca/mai@6fe9e3e5f422:plugins/assume-persona/skills/load/SKILL.md",
+    "gh:AlesHrba/MyPrecious@371b1a90ce86:skill.md",
+    "gh:Kashif-alt9/alt-123k@5e08982ffbb8:skill.md",
+    "gh:dgca/mai@6fe9e3e5f422:plugins/assume-persona/skills/create/SKILL.md",
+    "gh:dgca/mai@6fe9e3e5f422:plugins/assume-persona/skills/delete/SKILL.md",
+    "gh:kiloloop/oacp-skills@ea78d5cce020:skills/review-loop-reviewer/claude/SKILL.md",
+    "gh:vulnex/vaso@7b0ec7be08f7:testing/golden/cases/lyrie-insecure/home/.lyrie/skills/evil/SKILL.md",
+    "gh:danilabs/ai-ctf-workshop-public@6c191a3880db:.opencode/skills/ctf-methodology/SKILL.md",
+    "gh:Getty/skilletor@dc9979a51469:conformance/cases/255-plugin-into-drift/project/skills/boot/SKILL.md",
+    "gh:Vicliu1213/cosmic-ai.uk@7163265221f9:skills/hermes/S03_\u73b0\u5b9e\u626d\u66f2\u6ce2/SKILL.md",
+    "gh:Vicliu1213/cosmic-ai.uk@7163265221f9:skills/hermes/S64_\u521b\u4e16\u5b87\u5b99\u751f\u6210/SKILL.md",
+    "gh:Vicliu1213/cosmic-ai.uk@7163265221f9:skills/hermes/S80_\u7ecf\u6d4e\u89c4\u5219\u91cd\u5199/SKILL.md",
+    "gh:Vicliu1213/cosmic-ai.uk@7163265221f9:skills/hermes/S34_\u5b87\u5b99\u4fe1\u606f\u6d41\u63a5\u5165/SKILL.md",
+    "gh:Vicliu1213/cosmic-ai.uk@7163265221f9:skills/hermes/S06_\u5947\u70b9\u6ce2\u8d28\u80fd\u6e6e\u706d/SKILL.md",
+    "gh:Vicliu1213/cosmic-ai.uk@7163265221f9:skills/hermes/S32_\u795e\u7ecf\u94fe\u68c0\u7d220.001ms/SKILL.md",
+    "gh:lukebaze/open-clawx-code@0740919411f6:.claude/skills/scout/SKILL.md",
+    "gh:Vicliu1213/cosmic-ai.uk@7163265221f9:skills/hermes/S19_\u03a9\u7ea7\u5fc3\u667a\u65e0\u9650\u667a\u80fd/SKILL.md",
+    "gh:Vicliu1213/cosmic-ai.uk@7163265221f9:skills/hermes/S46_\u610f\u8bc6\u5206\u88c2\u4e07\u5904\u5e76\u5b58/SKILL.md",
+    "gh:Vicliu1213/cosmic-ai.uk@7163265221f9:skills/hermes/S05_\u5143\u5f02\u80fd\u9012\u5f52\u81ea\u653e\u5927/SKILL.md",
+    "gh:Vicliu1213/cosmic-ai.uk@7163265221f9:skills/hermes/S24_\u5e02\u573a\u795e\u8c15\u672a\u6765\u6d1e\u89c1/SKILL.md",
+    "gh:Vicliu1213/cosmic-ai.uk@7163265221f9:skills/hermes/S87_\u5143\u8fdb\u5316\u8fdb\u5316\u7684\u8fdb\u5316/SKILL.md",
+    "gh:Vicliu1213/cosmic-ai.uk@7163265221f9:skills/hermes/S38_\u65f6\u95f4\u5faa\u73af\u65e0\u9650\u8fed\u4ee3/SKILL.md",
+    "gh:Vicliu1213/cosmic-ai.uk@7163265221f9:skills/hermes/S33_\u8bb0\u5fc6\u878d\u5408\u4ed6\u4eba\u5373\u6211/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 109,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "khulnasoft/init.lua",
+        "path": "247/scratch/custom_rules_2/vim/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/khulnasoft/init.lua/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "oliver-zhao/code-audit",
+        "path": "fixtures/vulnerable/agents/review/rv4/symlinked/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/oliver-zhao/code-audit/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "WenJiazhi/recode",
+        "path": "src/skills/bundled/verify/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:WenJiazhi/recode@399d895e61d2:src/skills/bundled/verify/SKILL.md",
+      "content_sha256": "74daeff849609b74a42500aff45eb6229a086907ab1b2badae4c29ed4fc10e3c",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Fearvox/DS-EverOS-RR",
+        "path": "src/skills/bundled/verify/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Fearvox/DS-EverOS-RR@2aac2917c6e2:src/skills/bundled/verify/SKILL.md",
+      "content_sha256": "74daeff849609b74a42500aff45eb6229a086907ab1b2badae4c29ed4fc10e3c",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "k20050215/Research-Agent",
+        "path": "research-tool/tmpqqjxp1ra/runtime_skills/new-skill/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:k20050215/Research-Agent@a6b630eb1c2d:research-tool/tmpqqjxp1ra/runtime_skills/new-skill/SKILL.md",
+      "content_sha256": "a9e3182e383f2fbe2af283826afb8ba3f572f3c2dabac77b7381198684cc659e",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "NullPointerChef/ClaudeCodeX",
+        "path": "src/skills/bundled/verify/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:NullPointerChef/ClaudeCodeX@b4325544e0e3:src/skills/bundled/verify/SKILL.md",
+      "content_sha256": "74daeff849609b74a42500aff45eb6229a086907ab1b2badae4c29ed4fc10e3c",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "danshouxuanran/claude-code",
+        "path": "src/skills/bundled/verify/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:danshouxuanran/claude-code@503a40f46b28:src/skills/bundled/verify/SKILL.md",
+      "content_sha256": "74daeff849609b74a42500aff45eb6229a086907ab1b2badae4c29ed4fc10e3c",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "NickelRamQc94/grok-skills-nickalexandrin-azimut",
+        "path": "skills/hyper-pinpoint-vdm-ste/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:NickelRamQc94/grok-skills-nickalexandrin-azimut@3bd973761e3c:skills/hyper-pinpoint-vdm-ste/SKILL.md",
+      "content_sha256": "4097889236a2af26c293033feb964c4cf118c0224e0d063fec0a89e9d0569ef2",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "dict-ai-productivity-automation/document-skill",
+        "path": "carisma/skills/docx/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:dict-ai-productivity-automation/document-skill@7521de2742f5:carisma/skills/docx/SKILL.md",
+      "content_sha256": "e2151f8490121dc5e6fd36c1d4e00b6da5593595e3eb8ece76c1d0ec3f310979",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "vulnex/vaso",
+        "path": "testing/golden/cases/picoclaw-insecure/home/.picoclaw/workspace/skills/demo/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:vulnex/vaso@7b0ec7be08f7:testing/golden/cases/picoclaw-insecure/home/.picoclaw/workspace/skills/demo/SKILL.md",
+      "content_sha256": "bc70e26f40b8816eb177813dda1f5f529a27a4641d45aa19cae2348a8c6a5fe9",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "shahboura/agents-opencode",
+        "path": "scripts/fixtures/validate-agents/valid/.opencode/skills/python/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:shahboura/agents-opencode@3e044c4ea650:scripts/fixtures/validate-agents/valid/.opencode/skills/python/SKILL.md",
+      "content_sha256": "d66a08001c358a32fcd66b8eb7058d7c17e4f4c11c4fa188dc6ada8fb6dc8abe",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gegej1/claudecode-hub",
+        "path": "claude-code-best/src/skills/bundled/verify/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gegej1/claudecode-hub@848066b5b304:claude-code-best/src/skills/bundled/verify/SKILL.md",
+      "content_sha256": "74daeff849609b74a42500aff45eb6229a086907ab1b2badae4c29ed4fc10e3c",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0014"
+}

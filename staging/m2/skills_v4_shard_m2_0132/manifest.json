@@ -1,0 +1,123 @@
+{
+  "shard_name": "skills_v4_shard_m2_0132",
+  "created_at": "2026-12-19T05:00:50Z",
+  "n_records": 7,
+  "total_token_count": 42222,
+  "truncated_count": 1,
+  "license_unknown_count": 4,
+  "jsonl_file": "skills_v4_shard_m2_0132.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0132.sha256",
+  "sha256": "4ec04e431ac769b3f57fe7afd254de2caeb2af839cd151968933a486d0b20d31",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:sasakiblog26-lgtm/last30days-skill@61904b31e3ec:skills/last30days/SKILL.md",
+    "gh:AdeeGit/last30days-skill@6a5a0013c03b:skills/last30days/SKILL.md",
+    "gh:kbarbel640-del/skills@e7e336ac628c:skills/greaber/clawparty/SKILL.md",
+    "gh:devjyoti786/autopilot-plugin@6fd89d53d064:skills/autopilot/SKILL.md",
+    "gh:bluminal/emberai@9d6b1619ec04:talos/skills/talos/SKILL.md",
+    "gh:martinhc9/my-animal-agents@72c6b8980d5a:skill.md",
+    "gh:nuwandavek/rooms@93923303cf71:.claude/skills/home3d/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 132,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "urveesh09/ark-workspace",
+        "path": "skills/llms.txt/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/urveesh09/ark-workspace/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "caobach369/last30days-skill-caobach",
+        "path": "skills/last30days/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:caobach369/last30days-skill-caobach@e9cdf3ab61b6:skills/last30days/SKILL.md",
+      "content_sha256": "51e5cba874c5a2ce71c3adf50602abec67bd6e4231d0c666d98eb27a219af837",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "moriihyq/30daynews",
+        "path": "skills/last30days/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:moriihyq/30daynews@06c5cba490a0:skills/last30days/SKILL.md",
+      "content_sha256": "51e5cba874c5a2ce71c3adf50602abec67bd6e4231d0c666d98eb27a219af837",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "zkos-labs/bastion",
+        "path": ".agents/skills/rust-best-practices/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:zkos-labs/bastion@d10fe79c634d:.agents/skills/rust-best-practices/SKILL.md",
+      "content_sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "i-enliven/sdlc-factory",
+        "path": "src/sdlc_factory/workflows/sdlc/agents/planner/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:i-enliven/sdlc-factory@2b8b54cc803d:src/sdlc_factory/workflows/sdlc/agents/planner/SKILL.md",
+      "content_sha256": "c5b4e355db4d064e2b69bcee40dc9f8361abc7ebe04506d0c0bbf1ab0cfe222b",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "i-enliven/sdlc-factory",
+        "path": "src/sdlc_factory/workflows/sdlc/agents/architect/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:i-enliven/sdlc-factory@2b8b54cc803d:src/sdlc_factory/workflows/sdlc/agents/architect/SKILL.md",
+      "content_sha256": "c5b4e355db4d064e2b69bcee40dc9f8361abc7ebe04506d0c0bbf1ab0cfe222b",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "marktantongco/opencode-accomplishments",
+        "path": "skills/shadcn/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:marktantongco/opencode-accomplishments@3b1bf229e011:skills/shadcn/SKILL.md",
+      "content_sha256": "2f73349cfc4630255319c6c8dfc1b46a8996ace9d14d8e07563b165915918ec2",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "marktantongco/opencode-accomplishments",
+        "path": "skills/seo-geo/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:marktantongco/opencode-accomplishments@3b1bf229e011:skills/seo-geo/SKILL.md",
+      "content_sha256": "2f73349cfc4630255319c6c8dfc1b46a8996ace9d14d8e07563b165915918ec2",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Choi-jae-min/tech-blog-post",
+        "path": ".grok/skills/tech-blog-post/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Choi-jae-min/tech-blog-post@7e7b8b6f500e:.grok/skills/tech-blog-post/SKILL.md",
+      "content_sha256": "fa64bb4759e1e6db5fdcb2628c244c5ac419babedbccdec67f1e9cce7c8f2932",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0037"
+}

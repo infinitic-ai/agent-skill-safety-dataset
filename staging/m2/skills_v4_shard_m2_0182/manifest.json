@@ -1,0 +1,55 @@
+{
+  "shard_name": "skills_v4_shard_m2_0182",
+  "created_at": "2026-12-19T06:40:54Z",
+  "n_records": 8,
+  "total_token_count": 44345,
+  "truncated_count": 0,
+  "license_unknown_count": 0,
+  "jsonl_file": "skills_v4_shard_m2_0182.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0182.sha256",
+  "sha256": "a5370cdf19b7ccbcc860c03304890a0f5ba83b9306ec4c73aeec44d429a83558",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:dderyldowney/vde-system@daffb810ef99:.claude/skills/coder/SKILL.md",
+    "gh:dderyldowney/vde-system@daffb810ef99:.agents/skills/scout/SKILL.md",
+    "gh:EPFL-ENAC/it4r-agent-kit@1394721c9d80:SKILL.md",
+    "gh:Marcelo-Barella/bergamota-mode@dfdfff7b67ad:SKILL.md",
+    "gh:1ouxilisi/ai-security-agent-platform@a51a8a0d1687:samples/adv/adv-popen/SKILL.md",
+    "gh:JantonioFC/skillsbank@ca2a323c65f3:skills/project-management-bundle/SKILL.md",
+    "gh:shengdabai/Tony-Claude-Code-Skills@982fea0e0425:skills/design-html/SKILL.md",
+    "gh:shengdabai/Tony-Claude-Code-Skills@982fea0e0425:skills/investigate/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 182,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "dderyldowney/vde-system",
+        "path": ".agents/skills/coder/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:dderyldowney/vde-system@daffb810ef99:.agents/skills/coder/SKILL.md",
+      "content_sha256": "ebd3edf11d60a2965022af09006601d28cb68a0dec6f88da5ad110a785bf1e4d",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "dderyldowney/vde-system",
+        "path": ".claude/skills/scout/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:dderyldowney/vde-system@daffb810ef99:.claude/skills/scout/SKILL.md",
+      "content_sha256": "629794e14d29b3d4de46da64d3375ea59429a6b1d6021cde17ccc87d7eca0b70",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0087"
+}

@@ -1,0 +1,38 @@
+{
+  "shard_name": "skills_v4_shard_m2_0142",
+  "created_at": "2026-12-19T05:27:26Z",
+  "n_records": 3,
+  "total_token_count": 57759,
+  "truncated_count": 1,
+  "license_unknown_count": 0,
+  "jsonl_file": "skills_v4_shard_m2_0142.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0142.sha256",
+  "sha256": "6cd4f9169db66436289cbb757663c03bc73e9f6dc471294c770c4b055fb87602",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:BigRedT/legible@3b474694022c:SKILL.md",
+    "gh:PCX-Analytics/pcxa-skill@64773063bb05:SKILL.md",
+    "gh:JeffreyJYZ/crust@0be6a0545225:SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 142,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "WuuBoLin/Labbit",
+        "path": "SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/WuuBoLin/Labbit/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [],
+  "renumbered_from": "skills_v4_shard_m2_0047"
+}

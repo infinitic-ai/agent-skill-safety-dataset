@@ -1,0 +1,27 @@
+{
+  "shard_name": "skills_v4_shard_m2_0115",
+  "created_at": "2026-12-19T04:48:56Z",
+  "n_records": 1,
+  "total_token_count": 42318,
+  "truncated_count": 1,
+  "license_unknown_count": 1,
+  "jsonl_file": "skills_v4_shard_m2_0115.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0115.sha256",
+  "sha256": "26440d242c03a6a2c1178d50314a2d79f4ef1a2da3e779c78b11a71f7f84b64c",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:tempoxyz/docs@35f366a7151a:SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 115,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [],
+  "dedup_dropped": [],
+  "renumbered_from": "skills_v4_shard_m2_0020"
+}

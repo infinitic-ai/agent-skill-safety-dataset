@@ -1,0 +1,70 @@
+{
+  "shard_name": "skills_v4_shard_m2_0119",
+  "created_at": "2026-12-19T04:50:00Z",
+  "n_records": 11,
+  "total_token_count": 41331,
+  "truncated_count": 0,
+  "license_unknown_count": 0,
+  "jsonl_file": "skills_v4_shard_m2_0119.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0119.sha256",
+  "sha256": "96075d975c9de0cc33d27a25f41243f37b1837f89201aef2f7c73fa139926d8d",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:danielkwapien/google-docs-skill@a436afcf7109:skills/google-docs/SKILL.md",
+    "gh:piabrota/gramatico@87d9960d7ee7:skills/ptbr/SKILL.md",
+    "gh:yharby/duckdb-skill@5fe69681d9e9:skills/duckdb/SKILL.md",
+    "gh:hyhmrright/market-sages@2c78f3464278:skills/market-sages/SKILL.md",
+    "gh:ngvoicu/specmint-core@f2738c311fab:skills/specmint-core/SKILL.md",
+    "gh:LF-Decentralized-Trust-labs/gitmesh@54a16b2d24f0:lib/workspace-adapters/fixtures/devin/full-surface/input-repo/.devin/skills/lint/SKILL.md",
+    "gh:aldegad/tenstorrent@64d9b189c8cc:.agents/skills/tenstorrent/SKILL.md",
+    "gh:SamCuipogobongo/x-collect@751582d79d75:skills/x-collect/SKILL.md",
+    "gh:JantonioFC/skillsbank@ca2a323c65f3:skills/skills-init/SKILL.md",
+    "gh:LF-Decentralized-Trust-labs/gitmesh@54a16b2d24f0:lib/workspace-adapters/fixtures/devin/full-surface/input-repo/.windsurf/skills/ship/SKILL.md",
+    "gh:jesse-merhi/skills@2cbdcaa78dab:skills/sweep/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 119,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "javimosch/supercli",
+        "path": "plugins/criterion-rs/skills/quickstart/SKILL.md",
+        "ref": "main"
+      },
+      "error": "root missing",
+      "details": [
+        "HTTP 404 for https://api.github.com/repos/javimosch/supercli/contents/plugins/criterion-rs/skills/quickstart/SKILL.md?ref=f920baaf4df025a380c2afa860c398f81dafa9aa: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+      ]
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "sakhadib/IUT-Thesis-Skill-for-AI",
+        "path": ".opencode/skills/write-iut-thesis/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:sakhadib/IUT-Thesis-Skill-for-AI@845e8ed5c820:.opencode/skills/write-iut-thesis/SKILL.md",
+      "content_sha256": "66abc1cc91d4d1e04526cf14137917dd9db7359c8973cf8fa67bd266b9fcd387",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "aldegad/tenstorrent",
+        "path": ".claude/skills/tenstorrent/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:aldegad/tenstorrent@64d9b189c8cc:.claude/skills/tenstorrent/SKILL.md",
+      "content_sha256": "e0a83aff644c6e60286bc22cdceca70371abfa9067b1dd633a17b5180a1bea87",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0024"
+}

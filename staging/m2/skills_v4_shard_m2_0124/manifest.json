@@ -1,0 +1,83 @@
+{
+  "shard_name": "skills_v4_shard_m2_0124",
+  "created_at": "2026-12-19T04:51:22Z",
+  "n_records": 6,
+  "total_token_count": 56376,
+  "truncated_count": 1,
+  "license_unknown_count": 1,
+  "jsonl_file": "skills_v4_shard_m2_0124.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0124.sha256",
+  "sha256": "32882eb25a80f94f13ddaf8a9229dfe377dc6631c726031f53f22587f8feea32",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:i-enliven/sdlc-factory@2b8b54cc803d:src/sdlc_factory/workflows/sdlc/agents/monitor/SKILL.md",
+    "gh:nicholaslocascio/claw-relay@adda77cd30b2:web/public/skill.md",
+    "gh:adamtpang/helium-harness@0070e14237dd:skills/browser-harness/SKILL.md",
+    "gh:yo-steven/genomi-exploration-20260613@baf95108bc0b:skills/host-agent/genomi/SKILL.md",
+    "gh:QSOLKCB/CLAUDE-SKILLS-AGI@20d4e5dbfbf1:skills/token-optimization/SKILL.md",
+    "gh:Rain-kl/ReverseTemplate@5b045f5effb9:.agents/skills/reverse-skill/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 124,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "The-Syntax-Slayer/browser-harness",
+        "path": "src/browser_harness/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:The-Syntax-Slayer/browser-harness@60039ae8660e:src/browser_harness/SKILL.md",
+      "content_sha256": "51e5cba874c5a2ce71c3adf50602abec67bd6e4231d0c666d98eb27a219af837",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "tomer-shavit/browser-harness",
+        "path": "skills/browser-harness/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:tomer-shavit/browser-harness@bbd4ece27a69:skills/browser-harness/SKILL.md",
+      "content_sha256": "e8c9c8580057728b285324a8ee84d0e74128927f7b0b93faf2ac23772895a6db",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "The-Syntax-Slayer/browser-harness",
+        "path": "skills/browser-harness/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:The-Syntax-Slayer/browser-harness@60039ae8660e:skills/browser-harness/SKILL.md",
+      "content_sha256": "51e5cba874c5a2ce71c3adf50602abec67bd6e4231d0c666d98eb27a219af837",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "IIIIQIIII/copaw-trajectory-collector",
+        "path": "src/skills/bundled/verify/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:IIIIQIIII/copaw-trajectory-collector@72bc6a5d17b1:src/skills/bundled/verify/SKILL.md",
+      "content_sha256": "45cce15f29ae299b19ee58489bff1c036206532213ea3c07472759bde8985e40",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "DorianGallo/LocoAgent",
+        "path": "src/skills/bundled/verify/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:DorianGallo/LocoAgent@00f6b232a80e:src/skills/bundled/verify/SKILL.md",
+      "content_sha256": "45cce15f29ae299b19ee58489bff1c036206532213ea3c07472759bde8985e40",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0029"
+}

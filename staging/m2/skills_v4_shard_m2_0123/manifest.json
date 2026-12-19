@@ -1,0 +1,42 @@
+{
+  "shard_name": "skills_v4_shard_m2_0123",
+  "created_at": "2026-12-19T04:51:03Z",
+  "n_records": 7,
+  "total_token_count": 66371,
+  "truncated_count": 1,
+  "license_unknown_count": 1,
+  "jsonl_file": "skills_v4_shard_m2_0123.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0123.sha256",
+  "sha256": "e715ff9da68581fc1bd6c850cbb39143a2b836514c8444598c3168fb67433f0b",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:jesse-merhi/skills@2cbdcaa78dab:skills/typescript-discipline/SKILL.md",
+    "gh:Cloud-Agenture/council-of-high-intelligence@8c9c2364573b:skills/council/SKILL.md",
+    "gh:sciknow-io/alhazen-skill-personal-assistant@6bd386de7e75:skills/coach/skills/coach/SKILL.md",
+    "gh:Sweet-Papa-Technologies/PYRE@218de130008d:skills/pyre-icp/SKILL.md",
+    "gh:hexrw/mailgrep@27ff727d6d8f:skills/mailgrep/SKILL.md",
+    "gh:szakzsolt/ai-learn@9ec257628e17:skills/skill.md",
+    "gh:tomer-shavit/browser-harness@bbd4ece27a69:src/browser_harness/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 123,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "wolfiesch/spreadsheet-peek",
+        "path": "skills/spreadsheet-peek/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/wolfiesch/spreadsheet-peek/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [],
+  "renumbered_from": "skills_v4_shard_m2_0028"
+}

@@ -1,0 +1,34 @@
+{
+  "shard_name": "skills_v4_shard_m2_0139",
+  "created_at": "2026-12-19T05:27:03Z",
+  "n_records": 8,
+  "total_token_count": 53453,
+  "truncated_count": 1,
+  "license_unknown_count": 5,
+  "jsonl_file": "skills_v4_shard_m2_0139.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0139.sha256",
+  "sha256": "220a844a5fabab7aaa9daacab26b79ab222b4a69e5c0d6b26ad28b3f7f66958b",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:bdsqqq/dots@2b6d423a28e5:modules/agents/skills/gog/SKILL.md",
+    "gh:bdsqqq/dots@2b6d423a28e5:modules/agents/skills/xurl/SKILL.md",
+    "gh:bdsqqq/dots@2b6d423a28e5:modules/agents/skills/wacli/SKILL.md",
+    "gh:ZackKorman/skills@7d77bd2f6305:.agent/skills/weird-5/SKILL.md",
+    "gh:amterp/council@8d90a0d37b9e:SKILL.md",
+    "gh:ComeOnOliver/skillshub@def8531e6511:skills/agent-sh/agnix/missing-frontmatter/SKILL.md",
+    "gh:evanphx/llm-voice@b89447bc7f7b:SKILL.md",
+    "gh:andrewstellman/quality-playbook@4f0d6faf0747:plugins/quality-playbook/skills/quality-playbook/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 139,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [],
+  "dedup_dropped": [],
+  "renumbered_from": "skills_v4_shard_m2_0044"
+}

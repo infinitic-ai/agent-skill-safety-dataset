@@ -1,0 +1,168 @@
+{
+  "shard_name": "skills_v4_shard_m2_0130",
+  "created_at": "2026-12-19T04:58:39Z",
+  "n_records": 13,
+  "total_token_count": 56814,
+  "truncated_count": 0,
+  "license_unknown_count": 9,
+  "jsonl_file": "skills_v4_shard_m2_0130.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0130.sha256",
+  "sha256": "4c5433538b416648e090b34238ee0ea42879d5ea7bfd73b7dd2ec944c46d034d",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:Roger-luo/armitage@b923451107bc:crates/armitage/SKILL.md",
+    "gh:oouxx/strategy-hub@b9133a9133cc:\u9996\u677f/SKILL.md",
+    "gh:naveendhaterwal/nos-skill-npm@360280f51f0a:templates/minimal/SKILL.md",
+    "gh:AtaCanYmc/tap-brewer@433e7e81e947:skills/tap-brewer/SKILL.md",
+    "gh:foreztgump/indeed-brightdata@809ce400fc43:skills/indeed-brightdata/SKILL.md",
+    "gh:Jovianix/sjtu-canvas-downloader@71ec0b989264:.claude/skills/sjtu-canvas-downloader/SKILL.md",
+    "gh:ShawnPana/studio-use@9ab196df29c9:agent-plugin/skills/studio-use/SKILL.md",
+    "gh:jkstudio99/claude-project-template@f8f9fef3a596:.claude/skills/release/SKILL.md",
+    "gh:dgca/mai@6fe9e3e5f422:plugins/assume-persona/skills/recommend/SKILL.md",
+    "gh:suleymantaha/godtier-shorts@28d0d805033a:.agents/skills/godtier-shorts/SKILL.md",
+    "gh:nomagicln/voice-gen@1f5c50801a31:.claude/skills/using-voice-gen/SKILL.md",
+    "gh:Anhnguyenk835/testing_seminar@23ed4d5d4379:.claude/skills/contract-testing/SKILL.md",
+    "gh:sy220284/999@9dadc89cfa04:skills/xlsx/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 130,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "Bibin-VR/wine-view",
+        "path": "src/wine_view/SKILL.md",
+        "ref": "main"
+      },
+      "error": "root missing",
+      "details": [
+        "HTTP 404 for https://api.github.com/repos/Bibin-VR/wine-view/contents/src/wine_view/SKILL.md?ref=afbcc381b963040c19627d788e40c7e7663171ee: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+      ]
+    },
+    {
+      "seed": {
+        "repo": "carveragents/show-n-tell",
+        "path": "skills/show-n-tell/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/carveragents/show-n-tell/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "therain2020/therain2020-agent",
+        "path": "src/skills/bundled/verify/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/therain2020/therain2020-agent/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "Backgetters/nexus-core",
+        "path": "skills/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Backgetters/nexus-core@d51b35d5572b:skills/SKILL.md",
+      "content_sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "kiemul/last30days-agent-research",
+        "path": "skills/last30days/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:kiemul/last30days-agent-research@ffb0e5a735fa:skills/last30days/SKILL.md",
+      "content_sha256": "51e5cba874c5a2ce71c3adf50602abec67bd6e4231d0c666d98eb27a219af837",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "i-enliven/sdlc-factory",
+        "path": "src/sdlc_factory/workflows/sdlc/agents/tester/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:i-enliven/sdlc-factory@2b8b54cc803d:src/sdlc_factory/workflows/sdlc/agents/tester/SKILL.md",
+      "content_sha256": "c5b4e355db4d064e2b69bcee40dc9f8361abc7ebe04506d0c0bbf1ab0cfe222b",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "marktantongco/opencode-os",
+        "path": "skills/seo-geo/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:marktantongco/opencode-os@75d286671c4f:skills/seo-geo/SKILL.md",
+      "content_sha256": "2f73349cfc4630255319c6c8dfc1b46a8996ace9d14d8e07563b165915918ec2",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "GitCoder052023/OpenAgent",
+        "path": "src/tools/locoagent/src/skills/bundled/verify/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:GitCoder052023/OpenAgent@a89ad7bce27b:src/tools/locoagent/src/skills/bundled/verify/SKILL.md",
+      "content_sha256": "45cce15f29ae299b19ee58489bff1c036206532213ea3c07472759bde8985e40",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "GitCoder052023/OpenAgent",
+        "path": "src/tools/browser-harness/src/browser_harness/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:GitCoder052023/OpenAgent@a89ad7bce27b:src/tools/browser-harness/src/browser_harness/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Choi-jae-min/tech-blog-post",
+        "path": ".cursor/skills/tech-blog-post/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Choi-jae-min/tech-blog-post@7e7b8b6f500e:.cursor/skills/tech-blog-post/SKILL.md",
+      "content_sha256": "fa64bb4759e1e6db5fdcb2628c244c5ac419babedbccdec67f1e9cce7c8f2932",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "JDerekLomas/claude-code-skills",
+        "path": "citation-management/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:JDerekLomas/claude-code-skills@8255254f6a71:citation-management/SKILL.md",
+      "content_sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "marktantongco/opencode-os",
+        "path": "skills/react-native-skills/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:marktantongco/opencode-os@75d286671c4f:skills/react-native-skills/SKILL.md",
+      "content_sha256": "2f73349cfc4630255319c6c8dfc1b46a8996ace9d14d8e07563b165915918ec2",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "AaronMelvin606/finsight-backend",
+        "path": ".claude/skills/owasp-security/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:AaronMelvin606/finsight-backend@7a88b0f14a34:.claude/skills/owasp-security/SKILL.md",
+      "content_sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0035"
+}

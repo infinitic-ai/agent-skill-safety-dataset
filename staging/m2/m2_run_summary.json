@@ -1,881 +1,1253 @@
 {
   "milestone": "M2",
-  "created_at": "2026-12-18T19:25:52Z",
-  "n_seeds": 1744,
-  "n_records": 1175,
-  "total_token_count": 4768088,
-  "n_shards": 95,
+  "created_at": "2026-12-19T07:42:02Z",
+  "combined_run": true,
+  "n_seeds_union": 6744,
+  "n_seeds_extra_batch": 5000,
+  "n_records": 3000,
+  "total_token_count": 10191650,
+  "n_shards": 205,
   "target_tokens": 10000000,
-  "target_reached": false,
-  "stopped_reason": "exhausted_seeds",
-  "training_eligible_count": 0,
-  "failure_count": 255,
-  "dedup_dropped_count": 314,
-  "prior_seen_skip_count": 314,
-  "shard_max_tokens": 40000,
-  "shard_max_records": 50,
-  "caps": {
-    "max_depth": 2,
-    "max_files": 50,
-    "max_bytes": 2000000,
-    "max_tokens": 50000
+  "target_reached": true,
+  "stopped_reason": "target_reached_combined",
+  "prior_seen_skip_count": 2498,
+  "extra_run_summary": {
+    "n_records": 1825,
+    "total_token_count": 5423562,
+    "stopped_reason": "target_tokens",
+    "prior_seen_skip_count": 2184
   },
   "shards": [
     {
       "shard_name": "skills_v4_shard_m2_0001",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0001",
       "n_records": 6,
       "total_token_count": 43020,
-      "sha256": "99275248dc3af39c5ea90713b4c2974c43f4c6459088ee7cb2b25fe5d57844dc",
-      "jsonl_file": "skills_v4_shard_m2_0001.jsonl",
-      "training_eligible_count": 0
+      "sha256": "99275248dc3af39c5ea90713b4c2974c43f4c6459088ee7cb2b25fe5d57844dc"
     },
     {
       "shard_name": "skills_v4_shard_m2_0002",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0002",
       "n_records": 4,
       "total_token_count": 73478,
-      "sha256": "c01183726ad401876d6082a5a9758392556134c441109e67f0efa7201c2a709c",
-      "jsonl_file": "skills_v4_shard_m2_0002.jsonl",
-      "training_eligible_count": 0
+      "sha256": "c01183726ad401876d6082a5a9758392556134c441109e67f0efa7201c2a709c"
     },
     {
       "shard_name": "skills_v4_shard_m2_0003",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0003",
       "n_records": 3,
       "total_token_count": 62690,
-      "sha256": "818af8f8951b6d8ac9c3f8806f34b8c0f12ff70a8875d531863e67dc22ce5906",
-      "jsonl_file": "skills_v4_shard_m2_0003.jsonl",
-      "training_eligible_count": 0
+      "sha256": "818af8f8951b6d8ac9c3f8806f34b8c0f12ff70a8875d531863e67dc22ce5906"
     },
     {
       "shard_name": "skills_v4_shard_m2_0004",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0004",
       "n_records": 4,
       "total_token_count": 79372,
-      "sha256": "3965a0ceb35f4b67ad2c3b8aa7e95a864d637d302131c8e06a9ecf07ed4f1708",
-      "jsonl_file": "skills_v4_shard_m2_0004.jsonl",
-      "training_eligible_count": 0
+      "sha256": "3965a0ceb35f4b67ad2c3b8aa7e95a864d637d302131c8e06a9ecf07ed4f1708"
     },
     {
       "shard_name": "skills_v4_shard_m2_0005",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0005",
       "n_records": 3,
       "total_token_count": 42564,
-      "sha256": "b4c960b0343aacbbb60ed813c0927616ce97aba79dc206577c78af9cff658dcf",
-      "jsonl_file": "skills_v4_shard_m2_0005.jsonl",
-      "training_eligible_count": 0
+      "sha256": "b4c960b0343aacbbb60ed813c0927616ce97aba79dc206577c78af9cff658dcf"
     },
     {
       "shard_name": "skills_v4_shard_m2_0006",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0006",
       "n_records": 13,
       "total_token_count": 69071,
-      "sha256": "aed65cf44fc19f70a9800a76c6ae61d8ebe6ab5d483a4c7cd8047ad89abf0ee3",
-      "jsonl_file": "skills_v4_shard_m2_0006.jsonl",
-      "training_eligible_count": 0
+      "sha256": "aed65cf44fc19f70a9800a76c6ae61d8ebe6ab5d483a4c7cd8047ad89abf0ee3"
     },
     {
       "shard_name": "skills_v4_shard_m2_0007",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0007",
       "n_records": 13,
       "total_token_count": 67105,
-      "sha256": "67ef361abe2532eba444fc07b25da8b39cadc067d8da7835c9f018db61c48cde",
-      "jsonl_file": "skills_v4_shard_m2_0007.jsonl",
-      "training_eligible_count": 0
+      "sha256": "67ef361abe2532eba444fc07b25da8b39cadc067d8da7835c9f018db61c48cde"
     },
     {
       "shard_name": "skills_v4_shard_m2_0008",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0008",
       "n_records": 6,
       "total_token_count": 51085,
-      "sha256": "afaced021de94ddd161fcbb0346b0a7b8611f3c91205742576f6b5895139bf85",
-      "jsonl_file": "skills_v4_shard_m2_0008.jsonl",
-      "training_eligible_count": 0
+      "sha256": "afaced021de94ddd161fcbb0346b0a7b8611f3c91205742576f6b5895139bf85"
     },
     {
       "shard_name": "skills_v4_shard_m2_0009",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0009",
       "n_records": 5,
       "total_token_count": 42667,
-      "sha256": "4689ce02cb4e18c098e4265ba9326d7215d8b6e6ab927a9c380a89258a2bcd0f",
-      "jsonl_file": "skills_v4_shard_m2_0009.jsonl",
-      "training_eligible_count": 0
+      "sha256": "4689ce02cb4e18c098e4265ba9326d7215d8b6e6ab927a9c380a89258a2bcd0f"
     },
     {
       "shard_name": "skills_v4_shard_m2_0010",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0010",
       "n_records": 2,
       "total_token_count": 40015,
-      "sha256": "f81b310cd169ceb551d87b9fa8e7ec592338c7c730be4730f106937fce7b3cd7",
-      "jsonl_file": "skills_v4_shard_m2_0010.jsonl",
-      "training_eligible_count": 0
+      "sha256": "f81b310cd169ceb551d87b9fa8e7ec592338c7c730be4730f106937fce7b3cd7"
     },
     {
       "shard_name": "skills_v4_shard_m2_0011",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0011",
       "n_records": 6,
       "total_token_count": 40275,
-      "sha256": "e146ec7b6c9df2e2464b2cf224c81ed0c987de3b8473597c411f0f9208d65f76",
-      "jsonl_file": "skills_v4_shard_m2_0011.jsonl",
-      "training_eligible_count": 0
+      "sha256": "e146ec7b6c9df2e2464b2cf224c81ed0c987de3b8473597c411f0f9208d65f76"
     },
     {
       "shard_name": "skills_v4_shard_m2_0012",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0012",
       "n_records": 28,
       "total_token_count": 41127,
-      "sha256": "e18089f77855a26d5ca26f20b65484b923bb9e63ad7e672f2c7934a4233d46cd",
-      "jsonl_file": "skills_v4_shard_m2_0012.jsonl",
-      "training_eligible_count": 0
+      "sha256": "e18089f77855a26d5ca26f20b65484b923bb9e63ad7e672f2c7934a4233d46cd"
     },
     {
       "shard_name": "skills_v4_shard_m2_0013",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0013",
       "n_records": 15,
       "total_token_count": 71597,
-      "sha256": "b20af7c309deff34124c219100ec97b4bf804e0f0b2f07004bb3d79ad762f735",
-      "jsonl_file": "skills_v4_shard_m2_0013.jsonl",
-      "training_eligible_count": 0
+      "sha256": "b20af7c309deff34124c219100ec97b4bf804e0f0b2f07004bb3d79ad762f735"
     },
     {
       "shard_name": "skills_v4_shard_m2_0014",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0014",
       "n_records": 14,
       "total_token_count": 43870,
-      "sha256": "4e1b7e2c69072d159458efffc836e0c912fbb0c7ee72eccf508893c9ac7b1e7e",
-      "jsonl_file": "skills_v4_shard_m2_0014.jsonl",
-      "training_eligible_count": 0
+      "sha256": "4e1b7e2c69072d159458efffc836e0c912fbb0c7ee72eccf508893c9ac7b1e7e"
     },
     {
       "shard_name": "skills_v4_shard_m2_0015",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0015",
       "n_records": 15,
       "total_token_count": 41806,
-      "sha256": "8d3e391db0d8ca19d74ddd01b34a66d27f136dda9b4bc74ebcf798b021cdf548",
-      "jsonl_file": "skills_v4_shard_m2_0015.jsonl",
-      "training_eligible_count": 0
+      "sha256": "8d3e391db0d8ca19d74ddd01b34a66d27f136dda9b4bc74ebcf798b021cdf548"
     },
     {
       "shard_name": "skills_v4_shard_m2_0016",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0016",
       "n_records": 15,
       "total_token_count": 42221,
-      "sha256": "0c99e1e315acd416596b2b09c8af747a3908065cf8def2d6c3db1e9da5812972",
-      "jsonl_file": "skills_v4_shard_m2_0016.jsonl",
-      "training_eligible_count": 0
+      "sha256": "0c99e1e315acd416596b2b09c8af747a3908065cf8def2d6c3db1e9da5812972"
     },
     {
       "shard_name": "skills_v4_shard_m2_0017",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0017",
       "n_records": 2,
       "total_token_count": 41668,
-      "sha256": "a302743199e501808e752d1f4d8bb4ff3239bd9756270414015e1d5fa4b4a622",
-      "jsonl_file": "skills_v4_shard_m2_0017.jsonl",
-      "training_eligible_count": 0
+      "sha256": "a302743199e501808e752d1f4d8bb4ff3239bd9756270414015e1d5fa4b4a622"
     },
     {
       "shard_name": "skills_v4_shard_m2_0018",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0018",
       "n_records": 4,
       "total_token_count": 49489,
-      "sha256": "984533334fc2546f45e63900c12cf683fda13d2405be569334bfccc1fe030b70",
-      "jsonl_file": "skills_v4_shard_m2_0018.jsonl",
-      "training_eligible_count": 0
+      "sha256": "984533334fc2546f45e63900c12cf683fda13d2405be569334bfccc1fe030b70"
     },
     {
       "shard_name": "skills_v4_shard_m2_0019",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0019",
       "n_records": 13,
       "total_token_count": 47564,
-      "sha256": "82b01da041c0045fdb7e66e69067e4d4b539ae2194f4defcbdeaba9860002342",
-      "jsonl_file": "skills_v4_shard_m2_0019.jsonl",
-      "training_eligible_count": 0
+      "sha256": "82b01da041c0045fdb7e66e69067e4d4b539ae2194f4defcbdeaba9860002342"
     },
     {
       "shard_name": "skills_v4_shard_m2_0020",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0020",
       "n_records": 8,
       "total_token_count": 44799,
-      "sha256": "f1f138a2b4813ee97c37e57d3053f8a79cc282c5b03b2e6de168dedeac7e2435",
-      "jsonl_file": "skills_v4_shard_m2_0020.jsonl",
-      "training_eligible_count": 0
+      "sha256": "f1f138a2b4813ee97c37e57d3053f8a79cc282c5b03b2e6de168dedeac7e2435"
     },
     {
       "shard_name": "skills_v4_shard_m2_0021",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0021",
       "n_records": 10,
       "total_token_count": 40674,
-      "sha256": "359e28740ede58c692ce6ed53b9905cadb3582b16fb37edc9a2d3f506a51864a",
-      "jsonl_file": "skills_v4_shard_m2_0021.jsonl",
-      "training_eligible_count": 0
+      "sha256": "359e28740ede58c692ce6ed53b9905cadb3582b16fb37edc9a2d3f506a51864a"
     },
     {
       "shard_name": "skills_v4_shard_m2_0022",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0022",
       "n_records": 8,
       "total_token_count": 42306,
-      "sha256": "415e7c28fb620c4d6f3929b6e0be5f03b1059eb1d9b87a38b7bd37178d6dbb02",
-      "jsonl_file": "skills_v4_shard_m2_0022.jsonl",
-      "training_eligible_count": 0
+      "sha256": "415e7c28fb620c4d6f3929b6e0be5f03b1059eb1d9b87a38b7bd37178d6dbb02"
     },
     {
       "shard_name": "skills_v4_shard_m2_0023",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0023",
       "n_records": 16,
       "total_token_count": 40541,
-      "sha256": "06c72de0222bb6f83146d0bffa23159d5b29993003ea8e5dad8b8bdd26c9792b",
-      "jsonl_file": "skills_v4_shard_m2_0023.jsonl",
-      "training_eligible_count": 0
+      "sha256": "06c72de0222bb6f83146d0bffa23159d5b29993003ea8e5dad8b8bdd26c9792b"
     },
     {
       "shard_name": "skills_v4_shard_m2_0024",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0024",
       "n_records": 19,
       "total_token_count": 53771,
-      "sha256": "931ef3dc0f04733ae4095a65b2f581280785805c24fdd561d4d98253ab02cd0d",
-      "jsonl_file": "skills_v4_shard_m2_0024.jsonl",
-      "training_eligible_count": 0
+      "sha256": "931ef3dc0f04733ae4095a65b2f581280785805c24fdd561d4d98253ab02cd0d"
     },
     {
       "shard_name": "skills_v4_shard_m2_0025",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0025",
       "n_records": 23,
       "total_token_count": 40738,
-      "sha256": "e74e571a0938836e72e41f42b55714f5f59d6ef00b6e7373e8bdc1a4a8fbb573",
-      "jsonl_file": "skills_v4_shard_m2_0025.jsonl",
-      "training_eligible_count": 0
+      "sha256": "e74e571a0938836e72e41f42b55714f5f59d6ef00b6e7373e8bdc1a4a8fbb573"
     },
     {
       "shard_name": "skills_v4_shard_m2_0026",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0026",
       "n_records": 19,
       "total_token_count": 40307,
-      "sha256": "72f2f216fc0d0edcacf393ba5e36c3f8be7be5f19d7dc7fc9da6a6ec467e90fa",
-      "jsonl_file": "skills_v4_shard_m2_0026.jsonl",
-      "training_eligible_count": 0
+      "sha256": "72f2f216fc0d0edcacf393ba5e36c3f8be7be5f19d7dc7fc9da6a6ec467e90fa"
     },
     {
       "shard_name": "skills_v4_shard_m2_0027",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0027",
       "n_records": 4,
       "total_token_count": 45671,
-      "sha256": "e9e42f86b91a054d52e54c9a7507281da6605605fdc3f85e795b032bc38e0efd",
-      "jsonl_file": "skills_v4_shard_m2_0027.jsonl",
-      "training_eligible_count": 0
+      "sha256": "e9e42f86b91a054d52e54c9a7507281da6605605fdc3f85e795b032bc38e0efd"
     },
     {
       "shard_name": "skills_v4_shard_m2_0028",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0028",
       "n_records": 17,
       "total_token_count": 40805,
-      "sha256": "5ae4f4db518572feefd5a7b4d481653fd95a53f93aa85f7828cdcefa2b2d9870",
-      "jsonl_file": "skills_v4_shard_m2_0028.jsonl",
-      "training_eligible_count": 0
+      "sha256": "5ae4f4db518572feefd5a7b4d481653fd95a53f93aa85f7828cdcefa2b2d9870"
     },
     {
       "shard_name": "skills_v4_shard_m2_0029",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0029",
       "n_records": 14,
       "total_token_count": 40466,
-      "sha256": "a2c2ff84cdd81ddcbfc643b4ed4377e14a6c008d8dc2d7ead6d55abd0284d374",
-      "jsonl_file": "skills_v4_shard_m2_0029.jsonl",
-      "training_eligible_count": 0
+      "sha256": "a2c2ff84cdd81ddcbfc643b4ed4377e14a6c008d8dc2d7ead6d55abd0284d374"
     },
     {
       "shard_name": "skills_v4_shard_m2_0030",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0030",
       "n_records": 14,
       "total_token_count": 40117,
-      "sha256": "ed0c1a01cc7f72ec34fcec9165ec4983acc115a6a5969968a531417d43ee4902",
-      "jsonl_file": "skills_v4_shard_m2_0030.jsonl",
-      "training_eligible_count": 0
+      "sha256": "ed0c1a01cc7f72ec34fcec9165ec4983acc115a6a5969968a531417d43ee4902"
     },
     {
       "shard_name": "skills_v4_shard_m2_0031",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0031",
       "n_records": 13,
       "total_token_count": 42803,
-      "sha256": "907b2044173cce8a4fe98c422c48e56bb95bdb6a4f94df569da835cd7f6c8f4e",
-      "jsonl_file": "skills_v4_shard_m2_0031.jsonl",
-      "training_eligible_count": 0
+      "sha256": "907b2044173cce8a4fe98c422c48e56bb95bdb6a4f94df569da835cd7f6c8f4e"
     },
     {
       "shard_name": "skills_v4_shard_m2_0032",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0032",
       "n_records": 22,
       "total_token_count": 42987,
-      "sha256": "30ef6de9b9f1adb68b22998383538a6152a7f6e90211c238fc4f481c5ad9e69d",
-      "jsonl_file": "skills_v4_shard_m2_0032.jsonl",
-      "training_eligible_count": 0
+      "sha256": "30ef6de9b9f1adb68b22998383538a6152a7f6e90211c238fc4f481c5ad9e69d"
     },
     {
       "shard_name": "skills_v4_shard_m2_0033",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0033",
       "n_records": 21,
       "total_token_count": 44970,
-      "sha256": "fc65eda0a2467a6fa62125ae1e14efef266956c650b3e2de7924b533f97b54cf",
-      "jsonl_file": "skills_v4_shard_m2_0033.jsonl",
-      "training_eligible_count": 0
+      "sha256": "fc65eda0a2467a6fa62125ae1e14efef266956c650b3e2de7924b533f97b54cf"
     },
     {
       "shard_name": "skills_v4_shard_m2_0034",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0034",
       "n_records": 19,
       "total_token_count": 86251,
-      "sha256": "500e91744c3684b22f063ddc07f24ac9fb8a956d937416a30425193735d5119d",
-      "jsonl_file": "skills_v4_shard_m2_0034.jsonl",
-      "training_eligible_count": 0
+      "sha256": "500e91744c3684b22f063ddc07f24ac9fb8a956d937416a30425193735d5119d"
     },
     {
       "shard_name": "skills_v4_shard_m2_0035",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0035",
       "n_records": 23,
       "total_token_count": 42124,
-      "sha256": "f046f002740ec0efc5f62f2a6047e3f01ab33d14377975d37dfe95cdbf4f8741",
-      "jsonl_file": "skills_v4_shard_m2_0035.jsonl",
-      "training_eligible_count": 0
+      "sha256": "f046f002740ec0efc5f62f2a6047e3f01ab33d14377975d37dfe95cdbf4f8741"
     },
     {
       "shard_name": "skills_v4_shard_m2_0036",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0036",
       "n_records": 2,
       "total_token_count": 47410,
-      "sha256": "bc2bf5abd07e36757a2c9f2ea45f292b77c4cd95404fdf00131155f7fb5f2e3b",
-      "jsonl_file": "skills_v4_shard_m2_0036.jsonl",
-      "training_eligible_count": 0
+      "sha256": "bc2bf5abd07e36757a2c9f2ea45f292b77c4cd95404fdf00131155f7fb5f2e3b"
     },
     {
       "shard_name": "skills_v4_shard_m2_0037",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0037",
       "n_records": 2,
       "total_token_count": 50415,
-      "sha256": "266a92b6a2cc221b82e809aa774d6a97f5cc73c71e32f02126458aafb61d95cc",
-      "jsonl_file": "skills_v4_shard_m2_0037.jsonl",
-      "training_eligible_count": 0
+      "sha256": "266a92b6a2cc221b82e809aa774d6a97f5cc73c71e32f02126458aafb61d95cc"
     },
     {
       "shard_name": "skills_v4_shard_m2_0038",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0038",
       "n_records": 9,
       "total_token_count": 67606,
-      "sha256": "597dec47d441415acb1167e4fc9bf6a8013507022ae0a7eb162807d23192b7cd",
-      "jsonl_file": "skills_v4_shard_m2_0038.jsonl",
-      "training_eligible_count": 0
+      "sha256": "597dec47d441415acb1167e4fc9bf6a8013507022ae0a7eb162807d23192b7cd"
     },
     {
       "shard_name": "skills_v4_shard_m2_0039",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0039",
       "n_records": 17,
       "total_token_count": 40324,
-      "sha256": "3ed3dc0755a618113d4a2d2f0b81d4fa8b651b901361e293022fba11d4dff6bd",
-      "jsonl_file": "skills_v4_shard_m2_0039.jsonl",
-      "training_eligible_count": 0
+      "sha256": "3ed3dc0755a618113d4a2d2f0b81d4fa8b651b901361e293022fba11d4dff6bd"
     },
     {
       "shard_name": "skills_v4_shard_m2_0040",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0040",
       "n_records": 15,
       "total_token_count": 42872,
-      "sha256": "10548349b3a12047d0ba0c5068f2f29cf130de15e7a6b1695aa0e3a027628921",
-      "jsonl_file": "skills_v4_shard_m2_0040.jsonl",
-      "training_eligible_count": 0
+      "sha256": "10548349b3a12047d0ba0c5068f2f29cf130de15e7a6b1695aa0e3a027628921"
     },
     {
       "shard_name": "skills_v4_shard_m2_0041",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0041",
       "n_records": 9,
       "total_token_count": 42631,
-      "sha256": "d57bb8bdfb66e760a007018f61cf03eb7452de3c1df93753d84aa3532eba6894",
-      "jsonl_file": "skills_v4_shard_m2_0041.jsonl",
-      "training_eligible_count": 0
+      "sha256": "d57bb8bdfb66e760a007018f61cf03eb7452de3c1df93753d84aa3532eba6894"
     },
     {
       "shard_name": "skills_v4_shard_m2_0042",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0042",
       "n_records": 11,
       "total_token_count": 42275,
-      "sha256": "77100bcd1cbaf9277324a206cd137878a6deb8598d37b89b09353097781f0357",
-      "jsonl_file": "skills_v4_shard_m2_0042.jsonl",
-      "training_eligible_count": 0
+      "sha256": "77100bcd1cbaf9277324a206cd137878a6deb8598d37b89b09353097781f0357"
     },
     {
       "shard_name": "skills_v4_shard_m2_0043",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0043",
       "n_records": 14,
       "total_token_count": 40717,
-      "sha256": "c9335c9facba7c79be658a1109aa16f16b610efd6d345896aaa85248bf9083a8",
-      "jsonl_file": "skills_v4_shard_m2_0043.jsonl",
-      "training_eligible_count": 0
+      "sha256": "c9335c9facba7c79be658a1109aa16f16b610efd6d345896aaa85248bf9083a8"
     },
     {
       "shard_name": "skills_v4_shard_m2_0044",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0044",
       "n_records": 11,
       "total_token_count": 66846,
-      "sha256": "74d4cc8ce840e861ea61d03e198e2b8a2ea445c663abdce34df57bd117a40031",
-      "jsonl_file": "skills_v4_shard_m2_0044.jsonl",
-      "training_eligible_count": 0
+      "sha256": "74d4cc8ce840e861ea61d03e198e2b8a2ea445c663abdce34df57bd117a40031"
     },
     {
       "shard_name": "skills_v4_shard_m2_0045",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0045",
       "n_records": 6,
       "total_token_count": 41399,
-      "sha256": "a3286ccf32fb83c39339ba38989776bfb406928dc867cafbba028ffc74388fef",
-      "jsonl_file": "skills_v4_shard_m2_0045.jsonl",
-      "training_eligible_count": 0
+      "sha256": "a3286ccf32fb83c39339ba38989776bfb406928dc867cafbba028ffc74388fef"
     },
     {
       "shard_name": "skills_v4_shard_m2_0046",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0046",
       "n_records": 7,
       "total_token_count": 41788,
-      "sha256": "7901c307359cc6966dce77156bc30c3e3c31875687adfdafe15fd7b74c0aca0c",
-      "jsonl_file": "skills_v4_shard_m2_0046.jsonl",
-      "training_eligible_count": 0
+      "sha256": "7901c307359cc6966dce77156bc30c3e3c31875687adfdafe15fd7b74c0aca0c"
     },
     {
       "shard_name": "skills_v4_shard_m2_0047",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0047",
       "n_records": 18,
       "total_token_count": 42262,
-      "sha256": "eef45204a911888f6217ae165db0bdc4a04fd752d022390ecf60f742c5b26316",
-      "jsonl_file": "skills_v4_shard_m2_0047.jsonl",
-      "training_eligible_count": 0
+      "sha256": "eef45204a911888f6217ae165db0bdc4a04fd752d022390ecf60f742c5b26316"
     },
     {
       "shard_name": "skills_v4_shard_m2_0048",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0048",
       "n_records": 19,
       "total_token_count": 46236,
-      "sha256": "633a9f4e88a6c91d84f4d035165dbdb2599dd4117907464b536d43ae92de93f4",
-      "jsonl_file": "skills_v4_shard_m2_0048.jsonl",
-      "training_eligible_count": 0
+      "sha256": "633a9f4e88a6c91d84f4d035165dbdb2599dd4117907464b536d43ae92de93f4"
     },
     {
       "shard_name": "skills_v4_shard_m2_0049",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0049",
       "n_records": 14,
       "total_token_count": 52450,
-      "sha256": "f4f06a87088c2124b1e241b20b17caadd9ef5bbd17f6214ed702d56a8de13927",
-      "jsonl_file": "skills_v4_shard_m2_0049.jsonl",
-      "training_eligible_count": 0
+      "sha256": "f4f06a87088c2124b1e241b20b17caadd9ef5bbd17f6214ed702d56a8de13927"
     },
     {
       "shard_name": "skills_v4_shard_m2_0050",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0050",
       "n_records": 7,
       "total_token_count": 62809,
-      "sha256": "7daa9de14724d7001e0af98e4d5e926f56999776388cb3f94cf8eee1847ae631",
-      "jsonl_file": "skills_v4_shard_m2_0050.jsonl",
-      "training_eligible_count": 0
+      "sha256": "7daa9de14724d7001e0af98e4d5e926f56999776388cb3f94cf8eee1847ae631"
     },
     {
       "shard_name": "skills_v4_shard_m2_0051",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0051",
       "n_records": 23,
       "total_token_count": 47658,
-      "sha256": "9e7e07d3cef6bd7a0f52dcbdc948724413235dab8006333ef1897aaecf8ea490",
-      "jsonl_file": "skills_v4_shard_m2_0051.jsonl",
-      "training_eligible_count": 0
+      "sha256": "9e7e07d3cef6bd7a0f52dcbdc948724413235dab8006333ef1897aaecf8ea490"
     },
     {
       "shard_name": "skills_v4_shard_m2_0052",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0052",
       "n_records": 19,
       "total_token_count": 47728,
-      "sha256": "e4ae48ad783fb9b8298e69dceb6324435b2d0a15e5d5ad49cc7f1968da425b64",
-      "jsonl_file": "skills_v4_shard_m2_0052.jsonl",
-      "training_eligible_count": 0
+      "sha256": "e4ae48ad783fb9b8298e69dceb6324435b2d0a15e5d5ad49cc7f1968da425b64"
     },
     {
       "shard_name": "skills_v4_shard_m2_0053",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0053",
       "n_records": 14,
       "total_token_count": 73313,
-      "sha256": "3d980ac7fce6ce5aaca57fe32dc581d474813804632f6c691140870744b9aa2f",
-      "jsonl_file": "skills_v4_shard_m2_0053.jsonl",
-      "training_eligible_count": 0
+      "sha256": "3d980ac7fce6ce5aaca57fe32dc581d474813804632f6c691140870744b9aa2f"
     },
     {
       "shard_name": "skills_v4_shard_m2_0054",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0054",
       "n_records": 10,
       "total_token_count": 42154,
-      "sha256": "7dfe5536e97f434a6df351a8d24e4f7edd0cf8761ffd0ba62027efb6502a6de3",
-      "jsonl_file": "skills_v4_shard_m2_0054.jsonl",
-      "training_eligible_count": 0
+      "sha256": "7dfe5536e97f434a6df351a8d24e4f7edd0cf8761ffd0ba62027efb6502a6de3"
     },
     {
       "shard_name": "skills_v4_shard_m2_0055",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0055",
       "n_records": 17,
       "total_token_count": 47393,
-      "sha256": "ea37361831d44e8341bcf9f0ca6b3b203fc3c796ce76ca30d37ecf9b80349e44",
-      "jsonl_file": "skills_v4_shard_m2_0055.jsonl",
-      "training_eligible_count": 0
+      "sha256": "ea37361831d44e8341bcf9f0ca6b3b203fc3c796ce76ca30d37ecf9b80349e44"
     },
     {
       "shard_name": "skills_v4_shard_m2_0056",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0056",
       "n_records": 4,
       "total_token_count": 47590,
-      "sha256": "9842e74040853a21f4daf27afb8c17847ece84ab907bb76f7771080f80de2f2d",
-      "jsonl_file": "skills_v4_shard_m2_0056.jsonl",
-      "training_eligible_count": 0
+      "sha256": "9842e74040853a21f4daf27afb8c17847ece84ab907bb76f7771080f80de2f2d"
     },
     {
       "shard_name": "skills_v4_shard_m2_0057",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0057",
       "n_records": 7,
       "total_token_count": 41593,
-      "sha256": "ad24ab313317a70ba1d97d834fb8a1b6fb3359111fa2879b8573bfd177817a13",
-      "jsonl_file": "skills_v4_shard_m2_0057.jsonl",
-      "training_eligible_count": 0
+      "sha256": "ad24ab313317a70ba1d97d834fb8a1b6fb3359111fa2879b8573bfd177817a13"
     },
     {
       "shard_name": "skills_v4_shard_m2_0058",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0058",
       "n_records": 11,
       "total_token_count": 45120,
-      "sha256": "2960cd6e4f098327b1202198e189e0c297f63dab60858689b08e1f2ef8281594",
-      "jsonl_file": "skills_v4_shard_m2_0058.jsonl",
-      "training_eligible_count": 0
+      "sha256": "2960cd6e4f098327b1202198e189e0c297f63dab60858689b08e1f2ef8281594"
     },
     {
       "shard_name": "skills_v4_shard_m2_0059",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0059",
       "n_records": 11,
       "total_token_count": 53471,
-      "sha256": "61f8adde8e0540cf5b8a562776f80d86e1d65a6e3a90d6103cb37d94b6b2fb6b",
-      "jsonl_file": "skills_v4_shard_m2_0059.jsonl",
-      "training_eligible_count": 0
+      "sha256": "61f8adde8e0540cf5b8a562776f80d86e1d65a6e3a90d6103cb37d94b6b2fb6b"
     },
     {
       "shard_name": "skills_v4_shard_m2_0060",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0060",
       "n_records": 10,
       "total_token_count": 67577,
-      "sha256": "8c8423572b84b85ede2755156e8ec3020612d273f0c3a98da45c8fe4d991902f",
-      "jsonl_file": "skills_v4_shard_m2_0060.jsonl",
-      "training_eligible_count": 0
+      "sha256": "8c8423572b84b85ede2755156e8ec3020612d273f0c3a98da45c8fe4d991902f"
     },
     {
       "shard_name": "skills_v4_shard_m2_0061",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0061",
       "n_records": 22,
       "total_token_count": 42942,
-      "sha256": "14a13f6201798fd4edd87f3035a8f247b0c2fad4bc460a160d2a722060badcda",
-      "jsonl_file": "skills_v4_shard_m2_0061.jsonl",
-      "training_eligible_count": 0
+      "sha256": "14a13f6201798fd4edd87f3035a8f247b0c2fad4bc460a160d2a722060badcda"
     },
     {
       "shard_name": "skills_v4_shard_m2_0062",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0062",
       "n_records": 13,
       "total_token_count": 80802,
-      "sha256": "b57fa0d2d8831b365cccb9a2c67f9de4bc71ee5291649168df3350f8891d92e8",
-      "jsonl_file": "skills_v4_shard_m2_0062.jsonl",
-      "training_eligible_count": 0
+      "sha256": "b57fa0d2d8831b365cccb9a2c67f9de4bc71ee5291649168df3350f8891d92e8"
     },
     {
       "shard_name": "skills_v4_shard_m2_0063",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0063",
       "n_records": 7,
       "total_token_count": 40787,
-      "sha256": "16e422bedf3cc1a4c3bb758f8d29ae7ddce1f921a3e4ea5a436b6d55bcbb57f2",
-      "jsonl_file": "skills_v4_shard_m2_0063.jsonl",
-      "training_eligible_count": 0
+      "sha256": "16e422bedf3cc1a4c3bb758f8d29ae7ddce1f921a3e4ea5a436b6d55bcbb57f2"
     },
     {
       "shard_name": "skills_v4_shard_m2_0064",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0064",
       "n_records": 17,
       "total_token_count": 68474,
-      "sha256": "19558149b49f57d3cb6ea5dffb474eb32e7ae2314b8f2c915b6a5620fba53112",
-      "jsonl_file": "skills_v4_shard_m2_0064.jsonl",
-      "training_eligible_count": 0
+      "sha256": "19558149b49f57d3cb6ea5dffb474eb32e7ae2314b8f2c915b6a5620fba53112"
     },
     {
       "shard_name": "skills_v4_shard_m2_0065",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0065",
       "n_records": 18,
       "total_token_count": 40699,
-      "sha256": "a139a7ca929ca820b0261e26b687e1791083220ffdfba75dfe79fd6f5395fde0",
-      "jsonl_file": "skills_v4_shard_m2_0065.jsonl",
-      "training_eligible_count": 0
+      "sha256": "a139a7ca929ca820b0261e26b687e1791083220ffdfba75dfe79fd6f5395fde0"
     },
     {
       "shard_name": "skills_v4_shard_m2_0066",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0066",
       "n_records": 4,
       "total_token_count": 43823,
-      "sha256": "69de45079c9737f5efc0849e662967301da05c38166b0415ce2a6efcb9859021",
-      "jsonl_file": "skills_v4_shard_m2_0066.jsonl",
-      "training_eligible_count": 0
+      "sha256": "69de45079c9737f5efc0849e662967301da05c38166b0415ce2a6efcb9859021"
     },
     {
       "shard_name": "skills_v4_shard_m2_0067",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0067",
       "n_records": 20,
       "total_token_count": 42006,
-      "sha256": "38a5ba1277876921671ec80f1f9eb90ef0e8f5d579583bac6c82bc3cf878ce75",
-      "jsonl_file": "skills_v4_shard_m2_0067.jsonl",
-      "training_eligible_count": 0
+      "sha256": "38a5ba1277876921671ec80f1f9eb90ef0e8f5d579583bac6c82bc3cf878ce75"
     },
     {
       "shard_name": "skills_v4_shard_m2_0068",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0068",
       "n_records": 5,
       "total_token_count": 60353,
-      "sha256": "dab7c27d83197e1480c0dd0767d9bcf174fd0a14ea812d0c92f60e785818f307",
-      "jsonl_file": "skills_v4_shard_m2_0068.jsonl",
-      "training_eligible_count": 0
+      "sha256": "dab7c27d83197e1480c0dd0767d9bcf174fd0a14ea812d0c92f60e785818f307"
     },
     {
       "shard_name": "skills_v4_shard_m2_0069",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0069",
       "n_records": 19,
       "total_token_count": 40968,
-      "sha256": "0d97a14f49ccdc210e69f5bd0ce01abc31236d4ef9fa158b5ab34b3907749f82",
-      "jsonl_file": "skills_v4_shard_m2_0069.jsonl",
-      "training_eligible_count": 0
+      "sha256": "0d97a14f49ccdc210e69f5bd0ce01abc31236d4ef9fa158b5ab34b3907749f82"
     },
     {
       "shard_name": "skills_v4_shard_m2_0070",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0070",
       "n_records": 19,
       "total_token_count": 43097,
-      "sha256": "7e518f59f64ad267c145c24f167caf124efe505fb362a4e41806e1a31d55f9ef",
-      "jsonl_file": "skills_v4_shard_m2_0070.jsonl",
-      "training_eligible_count": 0
+      "sha256": "7e518f59f64ad267c145c24f167caf124efe505fb362a4e41806e1a31d55f9ef"
     },
     {
       "shard_name": "skills_v4_shard_m2_0071",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0071",
       "n_records": 18,
       "total_token_count": 72099,
-      "sha256": "605fd586e8a8b322b74f56d42a232e79216c89dc925646d9c34772429c777d75",
-      "jsonl_file": "skills_v4_shard_m2_0071.jsonl",
-      "training_eligible_count": 0
+      "sha256": "605fd586e8a8b322b74f56d42a232e79216c89dc925646d9c34772429c777d75"
     },
     {
       "shard_name": "skills_v4_shard_m2_0072",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0072",
       "n_records": 6,
       "total_token_count": 41389,
-      "sha256": "a0011079ee1aa5a5345022d1e675657f739413d7d55f2388dcfc18255f5849db",
-      "jsonl_file": "skills_v4_shard_m2_0072.jsonl",
-      "training_eligible_count": 0
+      "sha256": "a0011079ee1aa5a5345022d1e675657f739413d7d55f2388dcfc18255f5849db"
     },
     {
       "shard_name": "skills_v4_shard_m2_0073",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0073",
       "n_records": 14,
       "total_token_count": 41236,
-      "sha256": "b92c498e4923938b993824d9d6ccefdeac03e1e5d5afa4c053b92c56465ce6a9",
-      "jsonl_file": "skills_v4_shard_m2_0073.jsonl",
-      "training_eligible_count": 0
+      "sha256": "b92c498e4923938b993824d9d6ccefdeac03e1e5d5afa4c053b92c56465ce6a9"
     },
     {
       "shard_name": "skills_v4_shard_m2_0074",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0074",
       "n_records": 10,
       "total_token_count": 59036,
-      "sha256": "a793f405a6614eccfa99d60d65fa52e5cd957441b282a8e0e8107b1753272e66",
-      "jsonl_file": "skills_v4_shard_m2_0074.jsonl",
-      "training_eligible_count": 0
+      "sha256": "a793f405a6614eccfa99d60d65fa52e5cd957441b282a8e0e8107b1753272e66"
     },
     {
       "shard_name": "skills_v4_shard_m2_0075",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0075",
       "n_records": 16,
       "total_token_count": 76584,
-      "sha256": "1a17a93746bd39b4a0329788106497e4470f0aa25a24e1b70a41136c1bf97601",
-      "jsonl_file": "skills_v4_shard_m2_0075.jsonl",
-      "training_eligible_count": 0
+      "sha256": "1a17a93746bd39b4a0329788106497e4470f0aa25a24e1b70a41136c1bf97601"
     },
     {
       "shard_name": "skills_v4_shard_m2_0076",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0076",
       "n_records": 7,
       "total_token_count": 62961,
-      "sha256": "f2d52b6482c7d4a0767bdcbe49f7e705f7525a9ff485ff26852f16f5fdb8505f",
-      "jsonl_file": "skills_v4_shard_m2_0076.jsonl",
-      "training_eligible_count": 0
+      "sha256": "f2d52b6482c7d4a0767bdcbe49f7e705f7525a9ff485ff26852f16f5fdb8505f"
     },
     {
       "shard_name": "skills_v4_shard_m2_0077",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0077",
       "n_records": 9,
       "total_token_count": 68857,
-      "sha256": "934e013565903a61627789cf9622b2aa1c506cc0e0612cc83f3fbb8c3c9177b3",
-      "jsonl_file": "skills_v4_shard_m2_0077.jsonl",
-      "training_eligible_count": 0
+      "sha256": "934e013565903a61627789cf9622b2aa1c506cc0e0612cc83f3fbb8c3c9177b3"
     },
     {
       "shard_name": "skills_v4_shard_m2_0078",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0078",
       "n_records": 8,
       "total_token_count": 41066,
-      "sha256": "f54355e37b91920428a39ccfe6eda877f3a765017222d9fc0e4c02dee8ff0440",
-      "jsonl_file": "skills_v4_shard_m2_0078.jsonl",
-      "training_eligible_count": 0
+      "sha256": "f54355e37b91920428a39ccfe6eda877f3a765017222d9fc0e4c02dee8ff0440"
     },
     {
       "shard_name": "skills_v4_shard_m2_0079",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0079",
       "n_records": 33,
       "total_token_count": 44524,
-      "sha256": "ab3804223c3307dd92c28af169550ff1cdd496813de6c8cf62783f60ad61a650",
-      "jsonl_file": "skills_v4_shard_m2_0079.jsonl",
-      "training_eligible_count": 0
+      "sha256": "ab3804223c3307dd92c28af169550ff1cdd496813de6c8cf62783f60ad61a650"
     },
     {
       "shard_name": "skills_v4_shard_m2_0080",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0080",
       "n_records": 9,
       "total_token_count": 45838,
-      "sha256": "874b31eeeb367bdea410304c9a8e01b52984d9d1adefc7527882ba4c1ee57813",
-      "jsonl_file": "skills_v4_shard_m2_0080.jsonl",
-      "training_eligible_count": 0
+      "sha256": "874b31eeeb367bdea410304c9a8e01b52984d9d1adefc7527882ba4c1ee57813"
     },
     {
       "shard_name": "skills_v4_shard_m2_0081",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0081",
       "n_records": 6,
       "total_token_count": 42201,
-      "sha256": "7dc94fbe206d4af917f10a738e069e28bcf17bd104cc5611915f25f4c4c05cf2",
-      "jsonl_file": "skills_v4_shard_m2_0081.jsonl",
-      "training_eligible_count": 0
+      "sha256": "7dc94fbe206d4af917f10a738e069e28bcf17bd104cc5611915f25f4c4c05cf2"
     },
     {
       "shard_name": "skills_v4_shard_m2_0082",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0082",
       "n_records": 12,
       "total_token_count": 41661,
-      "sha256": "d5465034636e0b70140cfc798e6e01dcd04b6e91a4bbe251f2e08cad17622717",
-      "jsonl_file": "skills_v4_shard_m2_0082.jsonl",
-      "training_eligible_count": 0
+      "sha256": "d5465034636e0b70140cfc798e6e01dcd04b6e91a4bbe251f2e08cad17622717"
     },
     {
       "shard_name": "skills_v4_shard_m2_0083",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0083",
       "n_records": 1,
       "total_token_count": 41849,
-      "sha256": "be6a76fa6e7b5b2e62143b9820105d13b037d428f88841a6d4143e6c4a2d7092",
-      "jsonl_file": "skills_v4_shard_m2_0083.jsonl",
-      "training_eligible_count": 0
+      "sha256": "be6a76fa6e7b5b2e62143b9820105d13b037d428f88841a6d4143e6c4a2d7092"
     },
     {
       "shard_name": "skills_v4_shard_m2_0084",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0084",
       "n_records": 19,
       "total_token_count": 54783,
-      "sha256": "e91bd2e796e630ca2b3a3a963e72e7e62ba7e4bfee588516252e049970fdaa9c",
-      "jsonl_file": "skills_v4_shard_m2_0084.jsonl",
-      "training_eligible_count": 0
+      "sha256": "e91bd2e796e630ca2b3a3a963e72e7e62ba7e4bfee588516252e049970fdaa9c"
     },
     {
       "shard_name": "skills_v4_shard_m2_0085",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0085",
       "n_records": 2,
       "total_token_count": 51400,
-      "sha256": "30cce9efff1810f990934713110bb5707df1fde4b6e5467f0b806887581022d0",
-      "jsonl_file": "skills_v4_shard_m2_0085.jsonl",
-      "training_eligible_count": 0
+      "sha256": "30cce9efff1810f990934713110bb5707df1fde4b6e5467f0b806887581022d0"
     },
     {
       "shard_name": "skills_v4_shard_m2_0086",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0086",
       "n_records": 17,
       "total_token_count": 40520,
-      "sha256": "f09634b3fe477c8645c94d50caf169c8e6820898ed3153011dbe7e28485f63b0",
-      "jsonl_file": "skills_v4_shard_m2_0086.jsonl",
-      "training_eligible_count": 0
+      "sha256": "f09634b3fe477c8645c94d50caf169c8e6820898ed3153011dbe7e28485f63b0"
     },
     {
       "shard_name": "skills_v4_shard_m2_0087",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0087",
       "n_records": 12,
       "total_token_count": 53121,
-      "sha256": "35c1bb17fc322e17abd68e851c6929e3171e1e2f8f656d9df9061d7a2a02716a",
-      "jsonl_file": "skills_v4_shard_m2_0087.jsonl",
-      "training_eligible_count": 0
+      "sha256": "35c1bb17fc322e17abd68e851c6929e3171e1e2f8f656d9df9061d7a2a02716a"
     },
     {
       "shard_name": "skills_v4_shard_m2_0088",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0088",
       "n_records": 24,
       "total_token_count": 49431,
-      "sha256": "5232fb582bdf466af8f61ebe49265631d2bbf41a83ee276c10bbd454310d0eea",
-      "jsonl_file": "skills_v4_shard_m2_0088.jsonl",
-      "training_eligible_count": 0
+      "sha256": "5232fb582bdf466af8f61ebe49265631d2bbf41a83ee276c10bbd454310d0eea"
     },
     {
       "shard_name": "skills_v4_shard_m2_0089",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0089",
       "n_records": 33,
       "total_token_count": 85090,
-      "sha256": "a53ee0f976c9b2ed604c79b5e709401f15c45f3056550966c14c18a707496213",
-      "jsonl_file": "skills_v4_shard_m2_0089.jsonl",
-      "training_eligible_count": 0
+      "sha256": "a53ee0f976c9b2ed604c79b5e709401f15c45f3056550966c14c18a707496213"
     },
     {
       "shard_name": "skills_v4_shard_m2_0090",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0090",
       "n_records": 6,
       "total_token_count": 52691,
-      "sha256": "e70a7adc626ce7f08708ef1c013be2bd9269c4015ac53be7a398b3cc4f64d7c3",
-      "jsonl_file": "skills_v4_shard_m2_0090.jsonl",
-      "training_eligible_count": 0
+      "sha256": "e70a7adc626ce7f08708ef1c013be2bd9269c4015ac53be7a398b3cc4f64d7c3"
     },
     {
       "shard_name": "skills_v4_shard_m2_0091",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0091",
       "n_records": 9,
       "total_token_count": 79166,
-      "sha256": "0f082b1c3e4b8ac697b473d4031d1816e3d78ca5a194a9d2290e8e67d0a533f8",
-      "jsonl_file": "skills_v4_shard_m2_0091.jsonl",
-      "training_eligible_count": 0
+      "sha256": "0f082b1c3e4b8ac697b473d4031d1816e3d78ca5a194a9d2290e8e67d0a533f8"
     },
     {
       "shard_name": "skills_v4_shard_m2_0092",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0092",
       "n_records": 4,
       "total_token_count": 41182,
-      "sha256": "697adb14f848eaab4667d9f45cc7edfce7c1ca6fc959d19005bd9ce5af9baf41",
-      "jsonl_file": "skills_v4_shard_m2_0092.jsonl",
-      "training_eligible_count": 0
+      "sha256": "697adb14f848eaab4667d9f45cc7edfce7c1ca6fc959d19005bd9ce5af9baf41"
     },
     {
       "shard_name": "skills_v4_shard_m2_0093",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0093",
       "n_records": 23,
       "total_token_count": 64681,
-      "sha256": "711a21053fa552445cca4f2fdab3d0237285b516dc5d499f29cd9982d998a659",
-      "jsonl_file": "skills_v4_shard_m2_0093.jsonl",
-      "training_eligible_count": 0
+      "sha256": "711a21053fa552445cca4f2fdab3d0237285b516dc5d499f29cd9982d998a659"
     },
     {
       "shard_name": "skills_v4_shard_m2_0094",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0094",
       "n_records": 19,
       "total_token_count": 40081,
-      "sha256": "991a5038ff914f21f0eafb670aa59b05113387e5d89ee225a36bff96dc15041e",
-      "jsonl_file": "skills_v4_shard_m2_0094.jsonl",
-      "training_eligible_count": 0
+      "sha256": "991a5038ff914f21f0eafb670aa59b05113387e5d89ee225a36bff96dc15041e"
     },
     {
       "shard_name": "skills_v4_shard_m2_0095",
-      "shard_dir": "/tmp/m2_out/skills_v4_shard_m2_0095",
       "n_records": 6,
       "total_token_count": 11039,
-      "sha256": "6734618253f52e51605fde5bb490aa7fbe0dd58ddd32d5f84587d7f895ed01f9",
-      "jsonl_file": "skills_v4_shard_m2_0095.jsonl",
-      "training_eligible_count": 0
+      "sha256": "6734618253f52e51605fde5bb490aa7fbe0dd58ddd32d5f84587d7f895ed01f9"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0096",
+      "n_records": 3,
+      "total_token_count": 52986,
+      "sha256": "71e9a46f47643eecac2c151f4d519184929784bfb1cc91c3dd2707dfcf385c6e"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0097",
+      "n_records": 2,
+      "total_token_count": 66953,
+      "sha256": "689c70786f2936d07d6120f3783128735f724cede01ac04f43bafe77af758edd"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0098",
+      "n_records": 17,
+      "total_token_count": 77122,
+      "sha256": "b488655c021df7bce09cdfff78deef6379b7fc71e55a3f31f0ea6a2f3940227e"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0099",
+      "n_records": 29,
+      "total_token_count": 41628,
+      "sha256": "74c0b1d5d6d9f598e0269482bbd3e578ab430f767b23342c566e179907f9d3d8"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0100",
+      "n_records": 30,
+      "total_token_count": 52371,
+      "sha256": "2637d8f07480b4b276a01887d1121cd454bbd84dc4dac0c36833a536227563c4"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0101",
+      "n_records": 7,
+      "total_token_count": 42784,
+      "sha256": "298743e9654313cd2c78ca42611b5dd8eecdef61fc2082b5fcac17a4935049fd"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0102",
+      "n_records": 9,
+      "total_token_count": 40822,
+      "sha256": "f5ca15e8f0fab837f01a4be851786b74cdf1efc1625cbd349ea3849039a460ff"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0103",
+      "n_records": 46,
+      "total_token_count": 69886,
+      "sha256": "9d65fff113eef92edf48566a1f0a26ebbb70ff17b8231b8c82cb676413ede2e8"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0104",
+      "n_records": 9,
+      "total_token_count": 70348,
+      "sha256": "6b08eaf698d65af51cb83d23ce7b88d879948c3a5a2d7540b4cb38167607ceb2"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0105",
+      "n_records": 14,
+      "total_token_count": 42524,
+      "sha256": "a968823dfff2b4eb15ee38e1e2bed8646da2508d32102406eb3ecf3546b82057"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0106",
+      "n_records": 26,
+      "total_token_count": 45838,
+      "sha256": "82f946c863d753ad32721d24f0d403997773a337072aa106fcd6aec8157a620a"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0107",
+      "n_records": 18,
+      "total_token_count": 41416,
+      "sha256": "b7f96a5a715ef8f5beecec00ae5c35a293d7011df3a0244ff8334ca3cef9456e"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0108",
+      "n_records": 34,
+      "total_token_count": 50207,
+      "sha256": "5cfaa88452a68f9fd004608baa556af24091ac2aad9a37d3a5c7379beca4a281"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0109",
+      "n_records": 25,
+      "total_token_count": 40684,
+      "sha256": "1a174805e8fd4d7e803f4fe331ab5f9d6e2b0edb7908c38381d47e88b50e12ab"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0110",
+      "n_records": 30,
+      "total_token_count": 40425,
+      "sha256": "21d48b54a58a5d9f67650a8eb615badd904e4d1ae7fba6e8f6c22c5d0b7b774b"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0111",
+      "n_records": 25,
+      "total_token_count": 45681,
+      "sha256": "fde30f298b85299fd26207d062ade32e458e35e416fd9df2e9c50a992180f7d3"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0112",
+      "n_records": 3,
+      "total_token_count": 55200,
+      "sha256": "b59a99a64bccfccc6d56987d2ef8dc9823effb88a03a1e425c335a2c7847ddd9"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0113",
+      "n_records": 2,
+      "total_token_count": 52214,
+      "sha256": "725569d058947d6131755e5b02cf4b8a03f5c2e1550bb7f93660f7afcb31b539"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0114",
+      "n_records": 9,
+      "total_token_count": 45856,
+      "sha256": "9396de5c8e66e65363d75b1fc7c547cdcba17bb4e71cb5f2b4c79f9769c9ceae"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0115",
+      "n_records": 1,
+      "total_token_count": 42318,
+      "sha256": "26440d242c03a6a2c1178d50314a2d79f4ef1a2da3e779c78b11a71f7f84b64c"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0116",
+      "n_records": 5,
+      "total_token_count": 44373,
+      "sha256": "cd2eb344861584dac30b66b33a5514207c7b087d93c18d1a7577840f0662a6e9"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0117",
+      "n_records": 1,
+      "total_token_count": 47010,
+      "sha256": "0cb1059af833daab5a17ac7c5340f8e60203cf67b2a2f2d3beb02e569e5df632"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0118",
+      "n_records": 6,
+      "total_token_count": 67630,
+      "sha256": "6256404534d23c27c2acf7f87a6b790808547a5824ad6e6f7460ab5933017d7b"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0119",
+      "n_records": 11,
+      "total_token_count": 41331,
+      "sha256": "96075d975c9de0cc33d27a25f41243f37b1837f89201aef2f7c73fa139926d8d"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0120",
+      "n_records": 12,
+      "total_token_count": 47157,
+      "sha256": "45eb9db130fd6828d9c02673cb0b4b97d11aa252e0dc473e5998c04075adf231"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0121",
+      "n_records": 3,
+      "total_token_count": 41354,
+      "sha256": "1eb7cf6040dad2b00a1bc0fb9ea9d415fcd4df6f41a0df34ed3d2fc607d1730e"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0122",
+      "n_records": 6,
+      "total_token_count": 58808,
+      "sha256": "91458c3f7e98864c1e4ce7c7f20dddd340de753e73ddaac0ecd199760d77065f"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0123",
+      "n_records": 7,
+      "total_token_count": 66371,
+      "sha256": "e715ff9da68581fc1bd6c850cbb39143a2b836514c8444598c3168fb67433f0b"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0124",
+      "n_records": 6,
+      "total_token_count": 56376,
+      "sha256": "32882eb25a80f94f13ddaf8a9229dfe377dc6631c726031f53f22587f8feea32"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0125",
+      "n_records": 40,
+      "total_token_count": 41161,
+      "sha256": "b963e55e793a5a0218b31132f04bddff9eeefe087f90dfd64336a62fe47747ed"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0126",
+      "n_records": 18,
+      "total_token_count": 77870,
+      "sha256": "a3c9dd088540879f18f1fc59e4510389d8dc5e939ea934b3d0dc0a15f0d242ac"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0127",
+      "n_records": 28,
+      "total_token_count": 60468,
+      "sha256": "9c3f11994fd4d40ae318c23dc5459a5927c2ea6359cc5fa7324ef42d72dd1d23"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0128",
+      "n_records": 11,
+      "total_token_count": 49290,
+      "sha256": "e0fc237af1f06d4ef250bff0e590e46691b553dc67d7a9b36533794433c58762"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0129",
+      "n_records": 19,
+      "total_token_count": 40210,
+      "sha256": "4d6f661642c6b453529e5f923d84b4312821c6ec0e1c541fec78e59fae632b84"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0130",
+      "n_records": 13,
+      "total_token_count": 56814,
+      "sha256": "4c5433538b416648e090b34238ee0ea42879d5ea7bfd73b7dd2ec944c46d034d"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0131",
+      "n_records": 31,
+      "total_token_count": 40735,
+      "sha256": "70d2105e48bc77823da2b13eee5685d3c2849fa6b0a742c0aa5fce832dfede4c"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0132",
+      "n_records": 7,
+      "total_token_count": 42222,
+      "sha256": "4ec04e431ac769b3f57fe7afd254de2caeb2af839cd151968933a486d0b20d31"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0133",
+      "n_records": 4,
+      "total_token_count": 42305,
+      "sha256": "26dc02d9349a83e6088f42e44e71625fefd6759a150ba6976610d7568594df2f"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0134",
+      "n_records": 50,
+      "total_token_count": 39204,
+      "sha256": "05ffd6d3e1e73f4ed8cb9e26a7598acc6f16d1c0f0006c2375a41ea17ba1edf3"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0135",
+      "n_records": 14,
+      "total_token_count": 80859,
+      "sha256": "c21aec274f3c5344a8f157d986d0511b29dc008fdfb066049e8783b3f5bf1dae"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0136",
+      "n_records": 32,
+      "total_token_count": 75233,
+      "sha256": "d3312c1e5f60bfaf0b78c766ccf34c778d71a0e746b67cb78bc3b8bbeb47444a"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0137",
+      "n_records": 6,
+      "total_token_count": 53307,
+      "sha256": "1c78924007587ed9d25d8e7a509a3e7d824b5c5d7dc02ad543f5921c2c8fe260"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0138",
+      "n_records": 26,
+      "total_token_count": 53579,
+      "sha256": "314549e182f615e4c95a70463a268f1fb69640ad486e215a376e3568be96e1cc"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0139",
+      "n_records": 8,
+      "total_token_count": 53453,
+      "sha256": "220a844a5fabab7aaa9daacab26b79ab222b4a69e5c0d6b26ad28b3f7f66958b"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0140",
+      "n_records": 7,
+      "total_token_count": 48125,
+      "sha256": "74a114899f0ea9d7ba970e50aacf30c9dd60f99dc122a610449a03f2b8caa6fc"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0141",
+      "n_records": 2,
+      "total_token_count": 51921,
+      "sha256": "bb1587710aae652befa8b84d559caf0d8e38365c8e65cf5c2a3deecd81c904f3"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0142",
+      "n_records": 3,
+      "total_token_count": 57759,
+      "sha256": "6cd4f9169db66436289cbb757663c03bc73e9f6dc471294c770c4b055fb87602"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0143",
+      "n_records": 7,
+      "total_token_count": 42144,
+      "sha256": "9b0c87e62a6075e29e4f1c553249d1f8e1280a4a3c2a056937a989e24f0e56aa"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0144",
+      "n_records": 10,
+      "total_token_count": 62890,
+      "sha256": "65a6d5ffdfd1ecf8ac239e45976f89c930a9cbcbb4f1c69702e539afbdcb37a3"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0145",
+      "n_records": 4,
+      "total_token_count": 49317,
+      "sha256": "e82128db6b821c0bbdc9f6a1bf0bd0a5f90536db53d1e1cb7eb0565edc2802c7"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0146",
+      "n_records": 18,
+      "total_token_count": 59830,
+      "sha256": "75fdd26ddd34bd1f20ec5d79087917dcafb5cc6762376f28643ce467f224820d"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0147",
+      "n_records": 3,
+      "total_token_count": 65108,
+      "sha256": "432b62b44d3769a167e1c8cc718141ed4804e2b941f65d348daadae01551d8a6"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0148",
+      "n_records": 47,
+      "total_token_count": 40603,
+      "sha256": "264688d01d83d4903a13fc1d32a197923214e7aaa03d050f5094f6ad95c5d7dc"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0149",
+      "n_records": 38,
+      "total_token_count": 42474,
+      "sha256": "18860f8ed1870596f65cd79dd312d4f28d2bc9c8282b88581306236ab78bd3c9"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0150",
+      "n_records": 50,
+      "total_token_count": 36407,
+      "sha256": "3a5f58d2bb13b51d306538b44d2b029a38f6d0e144962aeed6466635d1be8022"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0151",
+      "n_records": 10,
+      "total_token_count": 48748,
+      "sha256": "59332bf35fdbf4af8f99f45675e6a7df93be2ea7cb2fa5ebeab409a16cc2efa9"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0152",
+      "n_records": 50,
+      "total_token_count": 39980,
+      "sha256": "b473c45853d1d58e0491c0a32281e19d810670d602a273a4dbb31bd4781e5a94"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0153",
+      "n_records": 15,
+      "total_token_count": 40634,
+      "sha256": "1fd8717d93d8915a789e7213b8519610eb1613d7d43eeefa1bdddf11cad77304"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0154",
+      "n_records": 7,
+      "total_token_count": 51515,
+      "sha256": "ceb5452fc3f8238cad1c86856a6c9586b4378420bd6b161c62a26bceea05c228"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0155",
+      "n_records": 5,
+      "total_token_count": 70275,
+      "sha256": "f3f7d5e97270ffa2c23403d1bc420b60a398cea59d810f3115bb23272f2a7ac3"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0156",
+      "n_records": 4,
+      "total_token_count": 44250,
+      "sha256": "33376f035b41a0602e966ba34d5ed6c8bfdee6be81f1cbcaa802ff3976b171d2"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0157",
+      "n_records": 3,
+      "total_token_count": 42828,
+      "sha256": "6ce46cea6ec6d49aa6d9e05d39c0b54ffcf2dd3240f0d2d37bf9c39aab9dc360"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0158",
+      "n_records": 4,
+      "total_token_count": 74311,
+      "sha256": "400785a507cfb2cc61a35c5e42b595ff215276956b98dc123a4c30a304615a39"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0159",
+      "n_records": 7,
+      "total_token_count": 51665,
+      "sha256": "6da98b4f97351f38c4bbcab64dad339526e6bd8c0abe73a4350ef2de1e96b27a"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0160",
+      "n_records": 18,
+      "total_token_count": 40729,
+      "sha256": "65c09fc5bf2ce6d489a1614ffb429e0d99d0c43d52920832d9e9c97c9dcc77e7"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0161",
+      "n_records": 6,
+      "total_token_count": 47948,
+      "sha256": "b185f3c1e7777c88976dd73c1f87845e3a680b0226cb828f18bbe565919331ef"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0162",
+      "n_records": 19,
+      "total_token_count": 41548,
+      "sha256": "b98e431790e6a0bf0c43c0cae283cf1a99bd6f9fa570cf542fcb5bc2b127f30c"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0163",
+      "n_records": 3,
+      "total_token_count": 50654,
+      "sha256": "1fe0870f2fa351c5cc5c23879050430ea60c2ffeb9056c66076a7e45f4a45fe9"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0164",
+      "n_records": 3,
+      "total_token_count": 41906,
+      "sha256": "7b9584bb255783ed2856d4c02ee2d79eac175b8b88c69cc6159e0377fc03f25f"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0165",
+      "n_records": 45,
+      "total_token_count": 40354,
+      "sha256": "9f3b1abb9e243fa6eb882d3b58c86a78f80f848458bfb5605d52518b217f302a"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0166",
+      "n_records": 50,
+      "total_token_count": 10102,
+      "sha256": "1881332538fdcfc2bf6cdb7701a5c47ddfbe1c55ff23af2cd867735ed3c0d8be"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0167",
+      "n_records": 34,
+      "total_token_count": 46654,
+      "sha256": "0fb5ffb9b87a6294e0a2d66f807f38006d9a6b7b1bf9708e1fc71b13340a9fe9"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0168",
+      "n_records": 7,
+      "total_token_count": 52924,
+      "sha256": "393b920d2184b70414ffb6c92cbdd01ab0fed7ae4da4039c136938798227d590"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0169",
+      "n_records": 18,
+      "total_token_count": 45119,
+      "sha256": "bf0fa487e3242559180ee3f3927002d5a9efe9e7e6f8e2810cb32f9e3ca5dc33"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0170",
+      "n_records": 2,
+      "total_token_count": 40379,
+      "sha256": "f5f635fd6ddfea389e468d2a0aeab47a3cab98d8b37763285c8deebe72029dcd"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0171",
+      "n_records": 5,
+      "total_token_count": 40808,
+      "sha256": "dd2861656dc7841b87295826cb90d01ca093c112e003d3275e7608f6f73e0df7"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0172",
+      "n_records": 8,
+      "total_token_count": 71883,
+      "sha256": "c0a81d34cbd2946056f0c825f43fd4bc451cd23bb735f73889c395427e4139fa"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0173",
+      "n_records": 3,
+      "total_token_count": 45462,
+      "sha256": "5fc2cfdbb60f7c2f79a59dcb8209a6b29c347739d4ec986c92af0e9022845aa3"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0174",
+      "n_records": 36,
+      "total_token_count": 40301,
+      "sha256": "d2367d7d33fa3cd3c8fb7eedbe35b7aa611f90f6de3ff3bd2e7ee9c535b9fc49"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0175",
+      "n_records": 26,
+      "total_token_count": 47044,
+      "sha256": "216e13e14c0f854633b5ff1d932c37566db4012fb3183bd1337a230d31f9ee41"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0176",
+      "n_records": 31,
+      "total_token_count": 43671,
+      "sha256": "05f798d75fd2c20814c6a0431e8b8bd491ceab30ed709dd10f290d8c9bbfea84"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0177",
+      "n_records": 41,
+      "total_token_count": 48272,
+      "sha256": "7c0339ea156cd2552e315d99112e7fa98365bd29aea0c6a3c249fc074c4135fc"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0178",
+      "n_records": 50,
+      "total_token_count": 29239,
+      "sha256": "44fa41a9d5ad3cc1af15e62e193d5c596f4650310ebd618ec87447be7bab99b2"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0179",
+      "n_records": 25,
+      "total_token_count": 56590,
+      "sha256": "5e1f931f70e9ff1ccff263ceee353832be8296747230330e934c8d672eaebf6c"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0180",
+      "n_records": 1,
+      "total_token_count": 46221,
+      "sha256": "0cc6066375b61ff2da03e35b888379add0ae3caff3f9f34a57da9e2bb980d513"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0181",
+      "n_records": 15,
+      "total_token_count": 52019,
+      "sha256": "4839f7cf51d3c304957a317ad487386e99cbad86a1261a42ec5df2ba67942c1d"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0182",
+      "n_records": 8,
+      "total_token_count": 44345,
+      "sha256": "a5370cdf19b7ccbcc860c03304890a0f5ba83b9306ec4c73aeec44d429a83558"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0183",
+      "n_records": 4,
+      "total_token_count": 58371,
+      "sha256": "519649222cd7c78554352dadf006c949a241655082737cfafafb8df376f86189"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0184",
+      "n_records": 3,
+      "total_token_count": 51000,
+      "sha256": "ae74698c384407acf86e720592f39d15f27f4a33616dcb8f7455f8d35494cc0b"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0185",
+      "n_records": 2,
+      "total_token_count": 45388,
+      "sha256": "1bcf058cb1686fe3ffe0428b1faceb6febad6c49c377a5a7895ced986117761a"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0186",
+      "n_records": 6,
+      "total_token_count": 78974,
+      "sha256": "18247b29ef426c06d885fd0d70cbc06a4821c4d24b6e5c7c8f4a1ec5d7299698"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0187",
+      "n_records": 20,
+      "total_token_count": 40182,
+      "sha256": "d4de2f28b1f8c5fc435aeb6b8bcdd1506aadfecef099cc93e3326c446c2b5875"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0188",
+      "n_records": 50,
+      "total_token_count": 25815,
+      "sha256": "0f57b37c7c1d35ee9b2c65a9aac9703fa63292baf60816643e26d330a05fe23f"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0189",
+      "n_records": 45,
+      "total_token_count": 40326,
+      "sha256": "7373154ebde4bd29de1e08a02ee3519818140faebbe64db4e0856da09892cb42"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0190",
+      "n_records": 29,
+      "total_token_count": 49350,
+      "sha256": "5b8fdbd0d2eece65039ef5dfece3412471c9f21be3ac0173d1a6cbfe8336d537"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0191",
+      "n_records": 27,
+      "total_token_count": 40861,
+      "sha256": "d9e0ff1855e393be8261b06d2ffd737d59709764a37d83c1d12303867c33e421"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0192",
+      "n_records": 14,
+      "total_token_count": 42669,
+      "sha256": "556321282c1bc99be90bfe7bc55b56563895345d4d1b1d799e4642ca86e5de5c"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0193",
+      "n_records": 18,
+      "total_token_count": 44489,
+      "sha256": "5958e7df860f6626482c12d5cb847e94d49cf673a5240799c2e120af9407d9f3"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0194",
+      "n_records": 19,
+      "total_token_count": 42257,
+      "sha256": "b191a0440c8ee4bf5574b77fd13f0de661196a6876f625bc9cd2b91048c7945a"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0195",
+      "n_records": 8,
+      "total_token_count": 40392,
+      "sha256": "8f5e00bc614c3cdcf5aec0dd19a607f2366bd2bb2981a308a22036ca74216f82"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0196",
+      "n_records": 6,
+      "total_token_count": 41666,
+      "sha256": "9e46951e5ae29d47c08a6157ea45f17f9837b47b1bbbbbb7c6ad88c57e1a15ff"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0197",
+      "n_records": 20,
+      "total_token_count": 47640,
+      "sha256": "b02d80024f6396b0018ab95b1a1bcc3d7ff0e8a278108cfa291b6403fba07ce6"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0198",
+      "n_records": 14,
+      "total_token_count": 69332,
+      "sha256": "c7a5cec2783e417c23e37781fc76f08b98c5caef1883a6c4ab9b3f7c05fda120"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0199",
+      "n_records": 15,
+      "total_token_count": 73844,
+      "sha256": "0ae4a4d62a613c3ad44ed691bbf53eb75566cf5b688d7b7c6eef6736e2c3bd49"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0200",
+      "n_records": 18,
+      "total_token_count": 45363,
+      "sha256": "6f36758188a15e35ea7b5753c8d1b07136e915e9a662d2fbeda69f7ac6cd935a"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0201",
+      "n_records": 18,
+      "total_token_count": 40140,
+      "sha256": "7bd7d27d59538dea0c9ba8349978854fe7e88bb5e0bb55520be918a47953a779"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0202",
+      "n_records": 17,
+      "total_token_count": 49306,
+      "sha256": "526904560f4e19f119549381d7b8098264ff407fdcd68ecc74c1343aa0107917"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0203",
+      "n_records": 11,
+      "total_token_count": 45604,
+      "sha256": "9b58534e8ef8778d3f59e54bda27b71c06d8f2668fd8fc8f37fa24d15948cbec"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0204",
+      "n_records": 9,
+      "total_token_count": 44329,
+      "sha256": "db85ae5f2af339711f9555357627507d8cf90478759739eeeaba324c7d5bd22b"
+    },
+    {
+      "shard_name": "skills_v4_shard_m2_0205",
+      "n_records": 1,
+      "total_token_count": 26925,
+      "sha256": "b27a1068a978c88e843b91263d19a6427ded65dc504d453f1646bf99d38de33e"
     }
   ],
-  "drive_staging_notes": "Copy shard dirs + this summary under staging/m2/ for Google Drive handoff. Keep GitHub lean; production shards live on Drive. Prefer under ~50MB in-repo staging (summary + first few shards if oversized)."
+  "drive_staging_notes": "Combined M2 corpus: original 95 shards + 110 extra shards renumbered 0096\u20130205. Full union seeds in staging/m2/m2_seeds.json."
 }

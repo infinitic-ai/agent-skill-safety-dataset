@@ -1,0 +1,149 @@
+{
+  "shard_name": "skills_v4_shard_m2_0169",
+  "created_at": "2026-12-19T06:27:45Z",
+  "n_records": 18,
+  "total_token_count": 45119,
+  "truncated_count": 0,
+  "license_unknown_count": 1,
+  "jsonl_file": "skills_v4_shard_m2_0169.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0169.sha256",
+  "sha256": "bf0fa487e3242559180ee3f3927002d5a9efe9e7e6f8e2810cb32f9e3ca5dc33",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:ArogyaReddy/alirezarezvani-claude-skills@dc799ac68cfd:.gemini/skills/ra-qm-team-main/SKILL.md",
+    "gh:ArogyaReddy/alirezarezvani-claude-skills@dc799ac68cfd:.gemini/skills/engineering-main/SKILL.md",
+    "gh:SuperagenticAI/metaharness@b8deaf6ba62c:examples/omnigent_agent_benchmark/baseline/skills/review/SKILL.md",
+    "gh:bdsqqq/dots@2b6d423a28e5:modules/agents/skills/remindctl/SKILL.md",
+    "gh:peteromallet/Arnold@481591680553:arnold_pipelines/megaplan/skills/megaplan-observe/SKILL.md",
+    "gh:peteromallet/Arnold@481591680553:arnold_pipelines/megaplan/skills/megaplan-bakeoff/SKILL.md",
+    "gh:peteromallet/Arnold@481591680553:arnold_pipelines/megaplan/skills/megaplan-tickets/SKILL.md",
+    "gh:bketelsen/bespoke@04f966287564:.agents/skills/make-it-your-own/SKILL.md",
+    "gh:CharlyCst/spadebox@626e3b571a82:.claude/skills/prepublish/SKILL.md",
+    "gh:Kernel8901/ai-agent-skills-classification@f4cb2d49f766:\u5176\u4ed6/asdasd/SKILL.md",
+    "gh:openshift-hyperfleet/kartograph@e91a4b4d34a4:.claude/skills/spec/SKILL.md",
+    "gh:douglance/dbg@be748465e0f6:.claude/skills/dbg/SKILL.md",
+    "gh:JantonioFC/skillsbank@ca2a323c65f3:skills/marketing-bundle/SKILL.md",
+    "gh:schreibse/claude-code-mods@63370c536da2:review-walk/SKILL.md",
+    "gh:JantonioFC/skillsbank@ca2a323c65f3:skills/c-level-advisor-main/SKILL.md",
+    "gh:JantonioFC/skillsbank@ca2a323c65f3:skills/business-growth-bundle/SKILL.md",
+    "gh:shengdabai/Tony-Claude-Code-Skills@982fea0e0425:skills/make-pdf/SKILL.md",
+    "gh:shengdabai/Tony-Claude-Code-Skills@982fea0e0425:skills/ios-sync/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 169,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "NitorCreations/vault",
+        "path": ".agents/skills/all-checks/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/NitorCreations/vault/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "NitorCreations/vault",
+        "path": ".agents/skills/update-deps/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/NitorCreations/vault/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "NitorCreations/vault",
+        "path": ".agents/skills/code-review/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/NitorCreations/vault/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "popcat19/nixos-shimboot",
+        "path": "conventions/SKILL.md",
+        "ref": "main"
+      },
+      "error": "root missing",
+      "details": [
+        "HTTP 404 for https://api.github.com/repos/popcat19/nixos-shimboot/contents/conventions/SKILL.md?ref=5c5dcd2d85131bc5bb082cfb919e57d1ffdc01fe: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+      ]
+    },
+    {
+      "seed": {
+        "repo": "changzhiai/claude-code-patch",
+        "path": "patch/src/skills/bundled/claude-api/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/changzhiai/claude-code-patch/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "obra/muse-skills",
+        "path": "artifacts/testing/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:obra/muse-skills@eeb4592b4f36:artifacts/testing/SKILL.md",
+      "content_sha256": "fbe9d31af4b2fb4d5a431f1d8c03e527eb5c829363617257f02dabef0d3a82bd",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "ArogyaReddy/alirezarezvani-claude-skills",
+        "path": ".gemini/skills/ra-qm-team-bundle/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:ArogyaReddy/alirezarezvani-claude-skills@dc799ac68cfd:.gemini/skills/ra-qm-team-bundle/SKILL.md",
+      "content_sha256": "49aaffd35d271117061e402a7656df01108e11663cb172603bc4f9000311a955",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "ArogyaReddy/alirezarezvani-claude-skills",
+        "path": ".gemini/skills/engineering-bundle/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:ArogyaReddy/alirezarezvani-claude-skills@dc799ac68cfd:.gemini/skills/engineering-bundle/SKILL.md",
+      "content_sha256": "3f5727b3f476140a20e63c8d382c16fd8de63ce5b20f402bdcfbed34d7d73e4a",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "butttons/flaggly",
+        "path": ".pi/skills/dora/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:butttons/flaggly@5e2638a20a94:.pi/skills/dora/SKILL.md",
+      "content_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "JantonioFC/skillsbank",
+        "path": "skills/marketing-skill-bundle/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:JantonioFC/skillsbank@ca2a323c65f3:skills/marketing-skill-bundle/SKILL.md",
+      "content_sha256": "db12cd115c056304b79d3ddf52f632915c1004b6ef3cc3323a69ccd9ca2e1eae",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "JantonioFC/skillsbank",
+        "path": "skills/c-level-advisor-bundle/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:JantonioFC/skillsbank@ca2a323c65f3:skills/c-level-advisor-bundle/SKILL.md",
+      "content_sha256": "20a445c14f4cddb367fae996c121695ba82dd3e8e7faa3d7a4396d05ab83169d",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0074"
+}

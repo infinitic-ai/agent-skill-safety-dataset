@@ -1,0 +1,79 @@
+{
+  "shard_name": "skills_v4_shard_m2_0116",
+  "created_at": "2026-12-19T04:49:11Z",
+  "n_records": 5,
+  "total_token_count": 44373,
+  "truncated_count": 1,
+  "license_unknown_count": 1,
+  "jsonl_file": "skills_v4_shard_m2_0116.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0116.sha256",
+  "sha256": "cd2eb344861584dac30b66b33a5514207c7b087d93c18d1a7577840f0662a6e9",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:dr-brinewell-s-lobstrom/combadge-sdk@7a4bda97ef69:SKILL.md",
+    "gh:microsoft/amplifier-app-openclaw@00be2fa7f175:SKILL.md",
+    "gh:actelos/cyrnel@270a9282b089:.agents/skills/cyrnel/SKILL.md",
+    "gh:jiadizhunine/deeptutor@b3954616159b:.claude/skills/deeptutor/SKILL.md",
+    "gh:jiangkoumo/ego-decision-layer@24743cc4e416:skills/ego-decision-layer/SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 116,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [
+    {
+      "seed": {
+        "repo": "XaveScor/smartbundle",
+        "path": "src/fixtures/raw-only/SKILL.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/XaveScor/smartbundle/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    },
+    {
+      "seed": {
+        "repo": "liyupi/backend-interview",
+        "path": "docs/pages/skill.md",
+        "ref": "main"
+      },
+      "error": "HTTP 422 for https://api.github.com/repos/liyupi/backend-interview/commits/main: {\"message\":\"No commit found for SHA: main\",\"documentation_url\":\"https://docs.github.com/rest/commits/commits#get-a-commit\",\"status\":\"422\"}"
+    }
+  ],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "navadeep0508/Kryth",
+        "path": "browser/skills/kuba-browser/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:navadeep0508/Kryth@0b1397ae2f5a:browser/skills/kuba-browser/SKILL.md",
+      "content_sha256": "51e5cba874c5a2ce71c3adf50602abec67bd6e4231d0c666d98eb27a219af837",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "nikshepsvn/moltlaunch",
+        "path": "site/public/skill.md",
+        "ref": "main"
+      },
+      "id": "gh:nikshepsvn/moltlaunch@bdfbe177284e:site/public/skill.md",
+      "content_sha256": "0d007c70bff7a4e1fbc145c60857cd1f7f6ff3aaeab195a3953b639dab4b5a6e",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "jiadizhunine/deeptutor",
+        "path": ".agents/skills/deeptutor/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:jiadizhunine/deeptutor@b3954616159b:.agents/skills/deeptutor/SKILL.md",
+      "content_sha256": "807b95b884a0a0d6de18fd946d410f43ca1e08e620aa8b4a18e549179c3c5de0",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0021"
+}

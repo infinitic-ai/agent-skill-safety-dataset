@@ -1,0 +1,152 @@
+{
+  "shard_name": "skills_v4_shard_m2_0199",
+  "created_at": "2026-12-19T07:32:07Z",
+  "n_records": 15,
+  "total_token_count": 73844,
+  "truncated_count": 1,
+  "license_unknown_count": 5,
+  "jsonl_file": "skills_v4_shard_m2_0199.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0199.sha256",
+  "sha256": "0ae4a4d62a613c3ad44ed691bbf53eb75566cf5b688d7b7c6eef6736e2c3bd49",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:sigmacomputing/sigma-agent-skills@234c4c30e9d4:.cortex/skills/sigma-cli/SKILL.md",
+    "gh:sigmacomputing/sigma-agent-skills@234c4c30e9d4:.cortex/skills/sigma-api/SKILL.md",
+    "gh:ngophatneknha/ai-engineering-hub@cb23b3f29ab0:curated-courses/claude-mem-plugin/openclaw/skills/do/SKILL.md",
+    "gh:modbender/skill-library-mcp@d9c8fe903b5b:data/asdasd/SKILL.md",
+    "gh:Tshah-95/vean@7efc6011377b:skills/setup/SKILL.md",
+    "gh:Tshah-95/vean@7efc6011377b:skills/drive/SKILL.md",
+    "gh:gracefullight/stock-checker@faa15d57d4fd:.kiro/skills/pdf/SKILL.md",
+    "gh:asyncdotengineering/plandesk@1e2d885d1840:.plandesk/skill.md",
+    "gh:yibird/frontEnd-repository@4d08ebe04497:docs/css/skill.md",
+    "gh:gracefullight/stock-checker@faa15d57d4fd:.kiro/skills/work/SKILL.md",
+    "gh:gracefullight/stock-checker@faa15d57d4fd:.kiro/skills/plan/SKILL.md",
+    "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.qwen/skills/scm/SKILL.md",
+    "gh:gracefullight/stock-checker@faa15d57d4fd:.kiro/skills/ralph/SKILL.md",
+    "gh:gracefullight/stock-checker@faa15d57d4fd:.kiro/skills/setup/SKILL.md",
+    "gh:machinavitalis/jaxterity@6ad97bc9c01d:SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 199,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "Tencent/KsanaDiT",
+        "path": ".claude/skills/kdit-debug/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Tencent/KsanaDiT@2d7f227d14be:.claude/skills/kdit-debug/SKILL.md",
+      "content_sha256": "e69ecdbc0545788cf13797f9c3c8298bd998d48bbe21913b212c22faa4e5ba25",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "Tencent/KsanaDiT",
+        "path": ".claude/skills/kdit-bugfix/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:Tencent/KsanaDiT@2d7f227d14be:.claude/skills/kdit-bugfix/SKILL.md",
+      "content_sha256": "ec60ea55d78ab23678a6484582522546fe0561bf6987040b70e41c7c09d08846",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/stock-checker",
+        "path": ".kiro/skills/scm/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/stock-checker@faa15d57d4fd:.kiro/skills/scm/SKILL.md",
+      "content_sha256": "8e24c82268b3ce6c8bdc83fc64d39293fdb3ca892e04796de40e1f2dd06af7f8",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/stock-checker",
+        "path": ".kiro/skills/docs/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/stock-checker@faa15d57d4fd:.kiro/skills/docs/SKILL.md",
+      "content_sha256": "9edbb62c69a3515fe2d082c8dd755ad82ec8f402f5e2f010791ed672ba8727a5",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/docusaurus-plugins",
+        "path": ".qwen/skills/pdf/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/docusaurus-plugins@1b70efb00dec:.qwen/skills/pdf/SKILL.md",
+      "content_sha256": "e76dbb82648890420a2f83341551ab59fdc86b217e9e614da82b6d05fc075aa5",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/stock-checker",
+        "path": ".kiro/skills/recap/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/stock-checker@faa15d57d4fd:.kiro/skills/recap/SKILL.md",
+      "content_sha256": "63d06901734db3a344f35d3f4af3d2bc77feaeb6b171cb842322bdca573d5934",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/stock-checker",
+        "path": ".kiro/skills/debug/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/stock-checker@faa15d57d4fd:.kiro/skills/debug/SKILL.md",
+      "content_sha256": "13f5b77890963d234d17a648252b08c8528e99aeacdaadb09a772b071647d1e8",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/stock-checker",
+        "path": ".claude/skills/pdf/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/stock-checker@faa15d57d4fd:.claude/skills/pdf/SKILL.md",
+      "content_sha256": "e76dbb82648890420a2f83341551ab59fdc86b217e9e614da82b6d05fc075aa5",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/stock-checker",
+        "path": ".gemini/skills/pdf/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/stock-checker@faa15d57d4fd:.gemini/skills/pdf/SKILL.md",
+      "content_sha256": "e76dbb82648890420a2f83341551ab59fdc86b217e9e614da82b6d05fc075aa5",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/stock-checker",
+        "path": ".qwen/skills/setup/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/stock-checker@faa15d57d4fd:.qwen/skills/setup/SKILL.md",
+      "content_sha256": "9e14cc44ac8760cbc3b87cf53d0bb70683d06d8b1f434ca004580fc8bb89c9be",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "gracefullight/stock-checker",
+        "path": ".kiro/skills/video/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:gracefullight/stock-checker@faa15d57d4fd:.kiro/skills/video/SKILL.md",
+      "content_sha256": "5037b93a3fb7497f73fbe53cd754ed6a2486d73614627496b8e58e01293801fb",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0104"
+}

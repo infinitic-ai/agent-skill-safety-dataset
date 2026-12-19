@@ -1,0 +1,73 @@
+{
+  "shard_name": "skills_v4_shard_m2_0122",
+  "created_at": "2026-12-19T04:50:50Z",
+  "n_records": 6,
+  "total_token_count": 58808,
+  "truncated_count": 0,
+  "license_unknown_count": 1,
+  "jsonl_file": "skills_v4_shard_m2_0122.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0122.sha256",
+  "sha256": "91458c3f7e98864c1e4ce7c7f20dddd340de753e73ddaac0ecd199760d77065f",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:Ethics03/kgskill@9329e9a8ef61:skills/mykg/SKILL.md",
+    "gh:Onkarsathe007/dotfiles@c118d6b1708a:.config/nvim/skills/aws/SKILL.md",
+    "gh:sciknow-io/skillful-alhazen@d3e6cd92426c:skills/agentic-memory/skills/agentic-memory/SKILL.md",
+    "gh:jesse-merhi/skills@2cbdcaa78dab:skills/pr-proof-pack/SKILL.md",
+    "gh:devndesigner6/tinyplace@732015f89987:SKILL.md",
+    "gh:starlink-awaken/Unified-Workflow-Hub@0fa5f51d5482:SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 122,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "IIIIQIIII/claude-code-clean",
+        "path": "src/skills/bundled/verify/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:IIIIQIIII/claude-code-clean@4d880790c2b7:src/skills/bundled/verify/SKILL.md",
+      "content_sha256": "45cce15f29ae299b19ee58489bff1c036206532213ea3c07472759bde8985e40",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "IIIIQIIII/claude-code-clean",
+        "path": "src/skills/bundled/claude-api/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:IIIIQIIII/claude-code-clean@4d880790c2b7:src/skills/bundled/claude-api/SKILL.md",
+      "content_sha256": "45cce15f29ae299b19ee58489bff1c036206532213ea3c07472759bde8985e40",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "IIIIQIIII/data-analyst",
+        "path": "src/skills/bundled/verify/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:IIIIQIIII/data-analyst@c0887176fbc7:src/skills/bundled/verify/SKILL.md",
+      "content_sha256": "45cce15f29ae299b19ee58489bff1c036206532213ea3c07472759bde8985e40",
+      "reason": "seen_prior_shard"
+    },
+    {
+      "seed": {
+        "repo": "IIIIQIIII/data-analyst",
+        "path": "src/skills/bundled/claude-api/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:IIIIQIIII/data-analyst@c0887176fbc7:src/skills/bundled/claude-api/SKILL.md",
+      "content_sha256": "45cce15f29ae299b19ee58489bff1c036206532213ea3c07472759bde8985e40",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0027"
+}

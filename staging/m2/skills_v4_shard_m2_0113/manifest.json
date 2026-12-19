@@ -1,0 +1,39 @@
+{
+  "shard_name": "skills_v4_shard_m2_0113",
+  "created_at": "2026-12-19T04:48:18Z",
+  "n_records": 2,
+  "total_token_count": 52214,
+  "truncated_count": 0,
+  "license_unknown_count": 0,
+  "jsonl_file": "skills_v4_shard_m2_0113.jsonl",
+  "sha256_file": "skills_v4_shard_m2_0113.sha256",
+  "sha256": "725569d058947d6131755e5b02cf4b8a03f5c2e1550bb7f93660f7afcb31b539",
+  "token_estimator": "chars_div_4",
+  "token_estimator_description": "approx_tokens = len(text) // 4",
+  "record_ids": [
+    "gh:hashgraph-online/awesome-codex-plugins@0378fb6d154a:plugins/Humiris/wwa-transform/skills/agentizer/SKILL.md",
+    "gh:tinyhumansai/tiny.place@a28827be6c1d:SKILL.md"
+  ],
+  "milestone": "M2",
+  "shard_index": 113,
+  "caps": {
+    "max_depth": 2,
+    "max_files": 50,
+    "max_bytes": 2000000,
+    "max_tokens": 50000
+  },
+  "failures": [],
+  "dedup_dropped": [
+    {
+      "seed": {
+        "repo": "hashgraph-online/awesome-codex-plugins",
+        "path": "plugins/octo-patch/MorningAI/skills/morning-ai/SKILL.md",
+        "ref": "main"
+      },
+      "id": "gh:hashgraph-online/awesome-codex-plugins@0378fb6d154a:plugins/octo-patch/MorningAI/skills/morning-ai/SKILL.md",
+      "content_sha256": "51e5cba874c5a2ce71c3adf50602abec67bd6e4231d0c666d98eb27a219af837",
+      "reason": "seen_prior_shard"
+    }
+  ],
+  "renumbered_from": "skills_v4_shard_m2_0018"
+}
