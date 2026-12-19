@@ -3,10 +3,38 @@
 from __future__ import annotations
 
 import json
+import re
 import time
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
+
+_HTML_URL_COMMIT_RE = re.compile(r"/blob/([0-9a-f]{40})/", re.IGNORECASE)
+_GIT_SHA40_RE = re.compile(r"^[0-9a-f]{40}$", re.IGNORECASE)
+
+
+def parse_commit_from_html_url(html_url: str | None) -> str | None:
+    """Return git commit sha from a github.com/.../blob/<sha>/... html_url."""
+    if not html_url:
+        return None
+    match = _HTML_URL_COMMIT_RE.search(html_url)
+    return match.group(1).lower() if match else None
+
+
+def resolve_seed_fetch_ref(seed: dict[str, Any]) -> str:
+    """Choose git ref for Option C fetch. Never use search blob ``sha`` as a commit."""
+    commit = parse_commit_from_html_url(seed.get("html_url"))
+    if commit:
+        return commit
+    explicit = seed.get("commit_sha")
+    if isinstance(explicit, str) and _GIT_SHA40_RE.fullmatch(explicit):
+        return explicit.lower()
+    ref = seed.get("ref")
+    if isinstance(ref, str) and ref.strip() and ref != "main":
+        return ref.strip()
+    if isinstance(ref, str) and ref.strip():
+        return ref.strip()
+    return "main"
 
 from .filters import dedupe_records
 from .normalize_v4 import normalize_fetch
@@ -30,7 +58,7 @@ def load_seeds(path: Path) -> list[dict[str, str]]:
             {
                 "repo": s["repo"],
                 "path": s["path"],
-                "ref": s.get("ref") or s.get("commit_sha") or "main",
+                "ref": resolve_seed_fetch_ref(s),
             }
         )
     return out
