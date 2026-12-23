@@ -66,7 +66,7 @@ Option C exists because unique `SKILL.md` bodies alone may **not** reach 1B toke
 
 ## Sources
 
-Phase 1: GitHub public code. Later hosts: explicit allowlist only (`docs/SOURCES.md`). Respect robots.txt, ToS, and rate limits.
+Phase 1: GitHub public code. Additional discovery hosts are allowlisted in `docs/SOURCES.md` (GitLab, Codeberg, Hugging Face, npm, PyPI, skills.sh) as of 2026-12-23. Respect robots.txt, ToS, and rate limits. Option C fetch remains GitHub-only until a host-aware fetcher is added.
 
 ### Out of scope
 

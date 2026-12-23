@@ -21,9 +21,18 @@ Other public registries/docs sites may be added here **only** as hosts of `SKILL
 
 | Class | Host / registry | Robots / ToS reviewed | Owner sign-off | Date |
 |---|---|---|---|---|
-| _(none yet)_ | | | | |
+| Public project trees that contain `SKILL.md` / `skill.md` | `gitlab.com` | Yes. `robots.txt` disallows `/api/` and `/search` for generic crawlers. Discovery uses the documented public REST API only (project search + repository tree). GitLab.com global blob search is not used. | Owner asked to set up platform discovery | 2026-12-23 |
+| Public repository trees that contain `SKILL.md` / `skill.md` | `codeberg.org` | Yes. `robots.txt` disallows `/api/` for generic crawlers and sets crawl-delay 2. Discovery uses the documented public Forgejo API, waits 2s between Codeberg calls, and backs off on 429. | Owner asked to set up platform discovery | 2026-12-23 |
+| Public Hub repos whose tree contains `SKILL.md` / `skill.md` | `huggingface.co` | Yes. `robots.txt` allows `/`. Discovery uses Hub full-text search and the repo tree API. Private and gated repos are skipped. Card text alone is not a root. | Owner asked to set up platform discovery | 2026-12-23 |
+| Package metadata and published tarballs that contain `SKILL.md` / `skill.md` | `registry.npmjs.org` | Yes. Discovery uses the documented registry search and packument APIs. `www.npmjs.com/robots.txt` returned HTTP 403 to this review, so HTML pages are not crawled. | Owner asked to set up platform discovery | 2026-12-23 |
+| Project metadata and sdists that contain `SKILL.md` / `skill.md` | `pypi.org` | Yes. `robots.txt` disallows `/search`, `/simple/`, and `/pypi/*/json` for generic crawlers. Discovery does not scrape HTML search. It uses the documented Simple and JSON APIs with a descriptive User-Agent, then confirms a `SKILL.md` root. | Owner asked to set up platform discovery | 2026-12-23 |
+| Public sitemap entries that resolve to a GitHub `SKILL.md` | `www.skills.sh` | Yes. `robots.txt` allows `/` and disallows `/api/` and `/search`. The published API requires a Vercel OIDC token, so discovery reads the public sitemap only and confirms the matching file on GitHub. | Owner asked to set up platform discovery | 2026-12-23 |
 
 Respect robots.txt, published Terms of Service, API rate limits, and crawl-delay norms. Prefer official APIs over HTML scraping.
+
+CLI: `python3 collectors/platform_discover.py --dry-run`. A full discovery run is separate from this allowlist and starts only when asked.
+
+Option C fetch (`collectors/option_c_fetch.py`) remains GitHub-only. A non-GitHub seed may be recorded by discovery, and `load_seeds` rejects it until a host-aware fetcher exists. When npm, PyPI, or skills.sh resolves to a public GitHub repo and the `SKILL.md` path is confirmed there, the seed is emitted with `host=github`.
 
 ## Option C — reference-following rules
 

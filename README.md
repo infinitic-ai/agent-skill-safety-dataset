@@ -60,6 +60,7 @@ python validate_agent_skill_safety_v3.py agent_skill_safety_dataset_200-v3.jsonl
 python3 collectors/github_skills_search.py --dry-run
 # optional tiny API sample (needs GH_TOKEN); does not write a corpus
 python3 collectors/github_skills_search.py --live-sample --max-hits 5
+python3 collectors/platform_discover.py --dry-run
 
 # M0 Option C smoke test (needs GH_TOKEN) — see docs/M0.md
 python3 -m collectors.run_m0 --seeds collectors/fixtures/m0_seeds.json --out-dir /tmp/m0_out

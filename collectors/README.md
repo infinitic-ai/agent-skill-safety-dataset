@@ -18,7 +18,8 @@ See `ROADMAP.md`, `docs/SOURCES.md`, `docs/M0.md`, `docs/M1.md`, and `docs/M2.md
 
 | Path | Purpose |
 |---|---|
-| `github_skills_search.py` | Discovery (`--dry-run` / `--live-sample` / `--discover` → seeds JSON) |
+| `github_skills_search.py` | GitHub discovery (`--dry-run` / `--live-sample` / `--discover` → seeds JSON) |
+| `platform_discover.py` | GitLab, Codeberg, Hugging Face, npm, PyPI, and skills.sh discovery. Keeps only confirmed `SKILL.md` / `skill.md` roots |
 | `option_c_fetch.py` | Root + siblings + depth≤2 refs with caps (+ rate-limit backoff) |
 | `normalize_v4.py` | Build v4 records from fetch results |
 | `filters.py` | Secret / binary path heuristics + dedupe |
@@ -103,6 +104,17 @@ python collectors/github_skills_search.py --discover --out collectors/fixtures/m
 ```
 
 Default queries: `filename:SKILL.md`, `filename:skill.md`.
+
+Other allowlisted hosts (`docs/SOURCES.md`):
+
+```bash
+python3 collectors/platform_discover.py --dry-run
+python3 collectors/platform_discover.py --live-sample --max-hits 2
+# Full discovery is a separate run; start it only when asked:
+# python3 collectors/platform_discover.py --discover --out /tmp/platform_seeds.json --max-results 50
+```
+
+Non-GitHub seeds are discovery output. Option C fetch still accepts GitHub seeds only.
 
 ## Principles
 

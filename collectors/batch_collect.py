@@ -54,6 +54,11 @@ def load_seeds(path: Path) -> list[dict[str, str]]:
     for s in seeds:
         if not s.get("repo") or not s.get("path"):
             raise ValueError(f"seed missing repo/path: {s}")
+        host = s.get("host") or "github"
+        if host != "github":
+            raise ValueError(
+                f"seed host {host!r} is discovery-only; Option C fetch is GitHub-only: {s}"
+            )
         out.append(
             {
                 "repo": s["repo"],
