@@ -5,7 +5,9 @@ from __future__ import annotations
 
 import io
 import json
+import os
 import tarfile
+import urllib.error
 from typing import Any
 
 from pathlib import Path
@@ -15,6 +17,8 @@ from .batch_collect import load_seeds
 from .platform_discover import (
     Http,
     archive_skill_paths,
+    codeberg_headers,
+    discover_codeberg,
     discover_gitlab,
     discover_huggingface,
     discover_skills_sh,
@@ -205,6 +209,100 @@ def test_load_seeds_rejects_non_github_host() -> None:
             raise AssertionError("expected non-GitHub seed to be rejected")
 
 
+def _codeberg_http(routes: dict[str, Any], *, search_error: bytes | None = None) -> tuple[Http, list[str]]:
+    calls: list[str] = []
+
+    def opener(req: Any, timeout: int = 60) -> FakeResponse:
+        url = req.full_url
+        calls.append(url)
+        if search_error is not None and "/repos/search" in url:
+            raise urllib.error.HTTPError(url, 429, "Too Many Requests", hdrs=None, fp=io.BytesIO(search_error))
+        for prefix, payload in routes.items():
+            if url.startswith(prefix) or prefix in url:
+                body = json.dumps(payload).encode()
+                return FakeResponse(body, {"Content-Type": "application/json"})
+        raise AssertionError(f"unexpected URL {url}")
+
+    return Http(sleep_scale=0, opener=opener), calls
+
+
+def test_codeberg_search_keeps_confirmed_skill() -> None:
+    routes = {
+        "https://codeberg.org/api/v1/repos/search?": {
+            "data": [
+                {
+                    "full_name": "acme/skills",
+                    "private": False,
+                    "archived": False,
+                    "fork": False,
+                    "default_branch": "main",
+                    "name": "skills",
+                }
+            ]
+        },
+        "https://codeberg.org/api/v1/repos/acme/skills/git/trees/": {
+            "tree": [
+                {"type": "blob", "path": "README.md", "sha": "aaa"},
+                {"type": "blob", "path": "demo/SKILL.md", "sha": "bbb"},
+            ]
+        },
+    }
+    http, calls = _codeberg_http(routes)
+    seeds = discover_codeberg(http, max_hits=2, max_repos=4)
+    assert [seed["path"] for seed in seeds] == ["demo/SKILL.md"]
+    assert seeds[0]["host"] == "codeberg"
+    assert seeds[0]["query_id"] == "codeberg_repo_search:SKILL.md"
+    assert sum("/repos/search" in url for url in calls) == 1
+
+
+def test_codeberg_search_block_falls_back_without_retry() -> None:
+    routes = {
+        "https://codeberg.org/api/v1/orgs?": [
+            {"username": "acme", "name": "acme"},
+        ],
+        "https://codeberg.org/api/v1/orgs/acme/repos?": [
+            {
+                "full_name": "acme/agent-skills",
+                "name": "agent-skills",
+                "description": "public skills",
+                "private": False,
+                "archived": False,
+                "fork": False,
+                "default_branch": "main",
+            }
+        ],
+        "https://codeberg.org/api/v1/repos/acme/agent-skills/git/trees/": {
+            "tree": [{"type": "blob", "path": "git/SKILL.md", "sha": "ccc"}]
+        },
+    }
+    http, calls = _codeberg_http(
+        routes,
+        search_error=b"Search and filtering is seeing a high influx of requests for this repository",
+    )
+    seeds = discover_codeberg(http, max_hits=1, max_repos=4, owner_limit=4)
+    assert [seed["repo"] for seed in seeds] == ["acme/agent-skills"]
+    assert seeds[0]["path"] == "git/SKILL.md"
+    assert seeds[0]["query_id"] == "codeberg_org_walk"
+    assert sum("/repos/search" in url for url in calls) == 1
+
+
+def test_codeberg_token_header_is_optional() -> None:
+    old = {key: os.environ.get(key) for key in ("CODEBERG_TOKEN", "FORGEJO_TOKEN", "GITEA_TOKEN")}
+    try:
+        for key in old:
+            os.environ.pop(key, None)
+        assert "Authorization" not in codeberg_headers()
+        os.environ["CODEBERG_TOKEN"] = "test-token"
+        headers = codeberg_headers()
+        assert headers["Authorization"] == "token test-token"
+    finally:
+        for key, value in old.items():
+            if value is None:
+                os.environ.pop(key, None)
+            else:
+                os.environ[key] = value
+
+
 def test_archive_lists_skill_members_only() -> None:
     buf = io.BytesIO()
     with tarfile.open(fileobj=buf, mode="w:gz") as tar:
@@ -228,6 +326,9 @@ if __name__ == "__main__":
     test_gitlab_keeps_only_skill_roots()
     test_huggingface_skips_private_and_keeps_skill()
     test_skills_sh_confirms_matching_github_path()
+    test_codeberg_search_keeps_confirmed_skill()
+    test_codeberg_search_block_falls_back_without_retry()
+    test_codeberg_token_header_is_optional()
     test_load_seeds_rejects_non_github_host()
     test_archive_lists_skill_members_only()
     print("OK")

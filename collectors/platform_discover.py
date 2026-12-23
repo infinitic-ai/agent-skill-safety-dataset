@@ -15,6 +15,7 @@ GitHub repo are emitted with host=github so a later collect can fetch them.
 Other hosts are discovery output until a host-aware fetcher exists.
 
 Never prints tokens. Uses GH_TOKEN only for GitHub tree confirmation.
+Uses CODEBERG_TOKEN, FORGEJO_TOKEN, or GITEA_TOKEN for Codeberg when set.
 """
 
 from __future__ import annotations
@@ -127,6 +128,17 @@ class Http:
             except urllib.error.HTTPError as exc:
                 detail = exc.read().decode("utf-8", errors="replace")[:300]
                 last_err = exc
+                # Codeberg's anonymous repo search currently returns this 429
+                # even when the baseline API budget is unused. Retrying the same
+                # search does not clear it.
+                search_blocked = (
+                    host == "codeberg.org"
+                    and exc.code == 429
+                    and "high influx" in detail.lower()
+                    and "/repos/search" in url
+                )
+                if search_blocked:
+                    raise PlatformError(host, f"HTTP {exc.code} for {url}: {detail}") from exc
                 if exc.code in (403, 429, 503) and attempt < retries:
                     retry_after = exc.headers.get("Retry-After") if exc.headers else None
                     try:
@@ -324,6 +336,25 @@ def gitlab_commit(http: Http, project_id: str | int, branch: str) -> str:
     return ((data.get("commit") or {}).get("id")) or ""
 
 
+def codeberg_headers() -> dict[str, str]:
+    headers = {
+        "Accept": "application/json",
+        "User-Agent": USER_AGENT,
+    }
+    token = (
+        os.environ.get("CODEBERG_TOKEN")
+        or os.environ.get("FORGEJO_TOKEN")
+        or os.environ.get("GITEA_TOKEN")
+    )
+    if token:
+        headers["Authorization"] = f"token {token}"
+    return headers
+
+
+def codeberg_json(http: Http, url: str) -> tuple[Any, dict[str, str]]:
+    return http.json(url, headers=codeberg_headers())
+
+
 def codeberg_skill_paths(http: Http, repo: str, ref: str) -> list[tuple[str, str]]:
     owner, name = repo.split("/", 1)
     url = (
@@ -331,7 +362,7 @@ def codeberg_skill_paths(http: Http, repo: str, ref: str) -> list[tuple[str, str
         f"{urllib.parse.quote(name)}/git/trees/{urllib.parse.quote(ref)}"
         "?recursive=true&per_page=1000"
     )
-    data, _ = http.json(url)
+    data, _ = codeberg_json(http, url)
     entries = data.get("tree") if isinstance(data, dict) else data
     paths: list[tuple[str, str]] = []
     for item in entries or []:
@@ -459,21 +490,47 @@ def discover_gitlab(http: Http, *, max_hits: int, max_projects: int, tree_pages:
     return _dedupe(seeds)[:max_hits]
 
 
-def discover_codeberg(http: Http, *, max_hits: int, max_repos: int) -> list[dict[str, str]]:
+def _codeberg_search_blocked(exc: PlatformError) -> bool:
+    text = str(exc).lower()
+    return "http 429" in text and "high influx" in text and "/repos/search" in text
+
+
+def _codeberg_repo_worth_tree(repo: dict[str, Any], *, owner_matched: bool) -> bool:
+    if owner_matched:
+        return True
+    blob = " ".join(
+        [
+            str(repo.get("name") or ""),
+            str(repo.get("description") or ""),
+            " ".join(repo.get("topics") or []),
+        ]
+    ).lower()
+    return "skill" in blob
+
+
+def _codeberg_seeds_from_repos(
+    http: Http,
+    repos: list[dict[str, Any]],
+    *,
+    max_hits: int,
+    query_id: str,
+    owner_matched: bool,
+    already: set[str],
+    budget: list[int],
+) -> list[dict[str, str]]:
     seeds: list[dict[str, str]] = []
-    params = urllib.parse.urlencode({"q": "SKILL.md", "limit": str(min(max_repos, 50)), "page": "1"})
-    data, _ = http.json(f"https://codeberg.org/api/v1/repos/search?{params}")
-    repos = data.get("data") if isinstance(data, dict) else data
-    checked = 0
-    for repo in repos or []:
-        if len(seeds) >= max_hits or checked >= max_repos:
+    for repo in repos:
+        if len(seeds) >= max_hits or budget[0] <= 0:
             break
-        if repo.get("private") or repo.get("archived"):
+        if repo.get("private") or repo.get("archived") or repo.get("fork"):
+            continue
+        if not _codeberg_repo_worth_tree(repo, owner_matched=owner_matched):
             continue
         full = repo.get("full_name") or ""
-        if "/" not in full:
+        if "/" not in full or full in already:
             continue
-        checked += 1
+        already.add(full)
+        budget[0] -= 1
         branch = repo.get("default_branch") or "main"
         try:
             found = codeberg_skill_paths(http, full, branch)
@@ -489,13 +546,184 @@ def discover_codeberg(http: Http, *, max_hits: int, max_repos: int) -> list[dict
                     ref=branch,
                     sha=blob_sha,
                     html_url=f"https://codeberg.org/{full}/src/branch/{branch}/{path}",
-                    query_id="codeberg_repo_search:SKILL.md",
+                    query_id=query_id,
                     discovered_via="codeberg",
                 )
             )
             if len(seeds) >= max_hits:
                 break
+    return seeds
+
+
+def _discover_codeberg_search(http: Http, *, max_hits: int, max_repos: int) -> list[dict[str, str]]:
+    seeds: list[dict[str, str]] = []
+    already: set[str] = set()
+    budget = [max_repos]
+    page = 1
+    while len(seeds) < max_hits and budget[0] > 0 and page <= 10:
+        params = urllib.parse.urlencode(
+            {"q": "SKILL.md", "limit": str(min(50, max_repos)), "page": str(page)}
+        )
+        data, _ = codeberg_json(http, f"https://codeberg.org/api/v1/repos/search?{params}")
+        repos = data.get("data") if isinstance(data, dict) else data
+        if not repos:
+            break
+        seeds.extend(
+            _codeberg_seeds_from_repos(
+                http,
+                repos,
+                max_hits=max_hits - len(seeds),
+                query_id="codeberg_repo_search:SKILL.md",
+                owner_matched=True,
+                already=already,
+                budget=budget,
+            )
+        )
+        if len(repos) < min(50, max_repos):
+            break
+        page += 1
     return _dedupe(seeds)[:max_hits]
+
+
+def _codeberg_owner_repos(http: Http, owner: str, *, org: bool) -> list[dict[str, Any]]:
+    kinds = ("orgs", "users") if org else ("users", "orgs")
+    last_error: PlatformError | None = None
+    for kind in kinds:
+        repos: list[dict[str, Any]] = []
+        page = 1
+        try:
+            while page <= 3:
+                params = urllib.parse.urlencode({"limit": "50", "page": str(page)})
+                data, _ = codeberg_json(
+                    http,
+                    f"https://codeberg.org/api/v1/{kind}/{urllib.parse.quote(owner)}/repos?{params}",
+                )
+                if not isinstance(data, list) or not data:
+                    break
+                repos.extend(data)
+                if len(data) < 50:
+                    break
+                page += 1
+            return repos
+        except PlatformError as exc:
+            last_error = exc
+            if "HTTP 404" not in str(exc):
+                raise
+    if last_error:
+        raise last_error
+    return []
+
+
+def _discover_codeberg_fallback(
+    http: Http,
+    *,
+    max_hits: int,
+    max_repos: int,
+    owner_limit: int,
+) -> list[dict[str, str]]:
+    """Find Codeberg skill repos without /repos/search.
+
+    Anonymous repo search can return HTTP 429 while owner, repo, and tree
+    endpoints still work. This walk lists a bounded set of public orgs and
+    users, then confirms SKILL.md in the repository tree. It is not a full
+    Codeberg scan: repo search is the only practical complete index.
+    """
+    seeds: list[dict[str, str]] = []
+    already: set[str] = set()
+    tree_budget = [max(max_repos, max_hits)]
+    owners_left = [max(1, owner_limit)]
+
+    def consider(repos: list[dict[str, Any]], *, query_id: str, owner_matched: bool) -> None:
+        seeds.extend(
+            _codeberg_seeds_from_repos(
+                http,
+                repos,
+                max_hits=max_hits - len(seeds),
+                query_id=query_id,
+                owner_matched=owner_matched,
+                already=already,
+                budget=tree_budget,
+            )
+        )
+
+    page = 1
+    while len(seeds) < max_hits and tree_budget[0] > 0 and owners_left[0] > 0 and page <= 8:
+        params = urllib.parse.urlencode({"limit": "50", "page": str(page)})
+        orgs, _ = codeberg_json(http, f"https://codeberg.org/api/v1/orgs?{params}")
+        if not isinstance(orgs, list) or not orgs:
+            break
+        for org in orgs:
+            if len(seeds) >= max_hits or tree_budget[0] <= 0 or owners_left[0] <= 0:
+                break
+            name = org.get("username") or org.get("name") or ""
+            if not name:
+                continue
+            owners_left[0] -= 1
+            try:
+                repos = _codeberg_owner_repos(http, name, org=True)
+            except PlatformError as exc:
+                print(f"  codeberg skip org {name}: {exc}", file=sys.stderr)
+                continue
+            consider(repos, query_id="codeberg_org_walk", owner_matched=False)
+        if len(orgs) < 50:
+            break
+        page += 1
+
+    # users/search requires a query. Single letters page public users without
+    # using the blocked /repos/search endpoint. Only the login is kept.
+    for letter in "abcdefghijklmnopqrstuvwxyz":
+        if len(seeds) >= max_hits or tree_budget[0] <= 0 or owners_left[0] <= 0:
+            break
+        page = 1
+        while len(seeds) < max_hits and tree_budget[0] > 0 and owners_left[0] > 0 and page <= 4:
+            params = urllib.parse.urlencode({"q": letter, "limit": "50", "page": str(page)})
+            data, _ = codeberg_json(http, f"https://codeberg.org/api/v1/users/search?{params}")
+            owners = data.get("data") if isinstance(data, dict) else []
+            if not owners:
+                break
+            for owner_row in owners:
+                if len(seeds) >= max_hits or tree_budget[0] <= 0 or owners_left[0] <= 0:
+                    break
+                login = owner_row.get("login") or ""
+                if not login:
+                    continue
+                owners_left[0] -= 1
+                try:
+                    repos = _codeberg_owner_repos(http, login, org=False)
+                except PlatformError as exc:
+                    print(f"  codeberg skip owner {login}: {exc}", file=sys.stderr)
+                    continue
+                consider(repos, query_id=f"codeberg_user_walk:{letter}", owner_matched=False)
+            if len(owners) < 50:
+                break
+            page += 1
+    return _dedupe(seeds)[:max_hits]
+
+
+def discover_codeberg(
+    http: Http,
+    *,
+    max_hits: int,
+    max_repos: int,
+    owner_limit: int | None = None,
+) -> list[dict[str, str]]:
+    try:
+        return _discover_codeberg_search(http, max_hits=max_hits, max_repos=max_repos)
+    except PlatformError as exc:
+        if not _codeberg_search_blocked(exc):
+            raise
+        print(
+            "  codeberg repo search is blocked for anonymous clients; "
+            "falling back to a bounded owner and repository listing",
+            file=sys.stderr,
+            flush=True,
+        )
+        return _discover_codeberg_fallback(
+            http,
+            max_hits=max_hits,
+            max_repos=max_repos,
+            owner_limit=owner_limit if owner_limit is not None else max(8, max_repos),
+        )
 
 
 def discover_huggingface(http: Http, *, max_hits: int, max_repos: int) -> list[dict[str, str]]:
@@ -604,7 +832,7 @@ def _confirm_forge_skills(
             )
         return seeds
     if forge == "codeberg":
-        meta, _ = http.json(f"https://codeberg.org/api/v1/repos/{repo}")
+        meta, _ = codeberg_json(http, f"https://codeberg.org/api/v1/repos/{repo}")
         if meta.get("private"):
             return []
         branch = meta.get("default_branch") or "main"
@@ -917,7 +1145,7 @@ DISCOVERERS = {
 def planned_steps() -> list[str]:
     return [
         "gitlab: public project search, then repository tree; keep SKILL.md / skill.md only. GitLab.com blob search is not used.",
-        "codeberg: public repo search, then git tree; keep SKILL.md / skill.md only. Honor crawl-delay 2s.",
+        "codeberg: public repo search when it responds; if anonymous search returns the influx 429, use a bounded owner and repository listing. Confirm SKILL.md in the git tree. Honor crawl-delay 2s. CODEBERG_TOKEN, FORGEJO_TOKEN, or GITEA_TOKEN is sent when set.",
         "huggingface: Hub full-text search, then repo tree; skip private and gated repos.",
         "npm: registry search, then source-repo tree or package tarball listing.",
         "pypi: Simple API name filter for 'skill', then JSON metadata, then source-repo tree or sdist listing. HTML search is not used.",
@@ -935,6 +1163,12 @@ def print_plan() -> None:
     print("A full --discover run is not started from setup.")
     token = bool(os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN"))
     print(f"GH_TOKEN present: {'yes' if token else 'no'}")
+    codeberg_token = bool(
+        os.environ.get("CODEBERG_TOKEN")
+        or os.environ.get("FORGEJO_TOKEN")
+        or os.environ.get("GITEA_TOKEN")
+    )
+    print(f"CODEBERG_TOKEN present: {'yes' if codeberg_token else 'no'}")
 
 
 def run_platforms(
@@ -957,7 +1191,12 @@ def run_platforms(
                     tree_pages=tree_pages,
                 )
             elif platform == "codeberg":
-                found = discover_codeberg(http, max_hits=max_hits, max_repos=max(6, max_hits * 4))
+                found = discover_codeberg(
+                    http,
+                    max_hits=max_hits,
+                    max_repos=max(6, max_hits * 4),
+                    owner_limit=max(8, max_hits * 6),
+                )
             elif platform == "huggingface":
                 found = discover_huggingface(http, max_hits=max_hits, max_repos=max(8, max_hits * 5))
             elif platform == "npm":

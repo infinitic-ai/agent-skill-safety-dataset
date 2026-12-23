@@ -110,11 +110,14 @@ Other allowlisted hosts (`docs/SOURCES.md`):
 ```bash
 python3 collectors/platform_discover.py --dry-run
 python3 collectors/platform_discover.py --live-sample --max-hits 2
-# Full discovery is a separate run; start it only when asked:
+# Full discovery is a separate run; start it only when asked.
+# The per-platform plan is docs/DISCOVERY_SCAN.md.
 # python3 collectors/platform_discover.py --discover --out /tmp/platform_seeds.json --max-results 50
 ```
 
 Non-GitHub seeds are discovery output. Option C fetch still accepts GitHub seeds only.
+
+Codeberg repo search currently returns HTTP 429 for anonymous clients. `platform_discover.py` sends `CODEBERG_TOKEN`, `FORGEJO_TOKEN`, or `GITEA_TOKEN` when one is set, and otherwise falls back to a bounded owner listing. A full Codeberg scan should use repo search once that endpoint responds. Do not start that scan unless asked.
 
 ## Principles
 
