@@ -8,6 +8,9 @@ Modes:
   --dry-run       Print the planned official API calls (default, no network)
   --live-sample   Tiny probe; print confirmed roots; write nothing
   --discover      Write a seeds JSON (do not start this unless asked)
+  --discover --full
+                  Page one platform to exhaustion and checkpoint progress.
+                  Do not start this unless asked.
 
 A seed is kept only when the file basename is exactly SKILL.md or skill.md.
 GitHub remains the only Option C fetch host. Seeds resolved to a public
@@ -32,6 +35,7 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
+from pathlib import Path
 from typing import Any, Callable
 from urllib.parse import urlparse
 
@@ -199,6 +203,55 @@ def _seed(
     return row
 
 
+def _limit_reached(count: int, limit: int | None) -> bool:
+    return limit is not None and count >= limit
+
+
+class Checkpoint:
+    """Resume state for one platform's full discovery scan."""
+
+    def __init__(self, path: str, platform: str) -> None:
+        self.path = Path(path)
+        self.platform = platform
+        self.processed: set[str] = set()
+        self.seeds: list[dict[str, str]] = []
+        self.done = False
+        if self.path.exists():
+            payload = json.loads(self.path.read_text(encoding="utf-8"))
+            if payload.get("platform") != platform:
+                raise PlatformError(platform, f"checkpoint platform mismatch: {self.path}")
+            self.processed = set(payload.get("processed") or [])
+            self.seeds = list(payload.get("seeds") or [])
+            self.done = bool(payload.get("done"))
+
+    def seen(self, key: str) -> bool:
+        return key in self.processed
+
+    def remember(self, key: str, seeds: list[dict[str, str]]) -> None:
+        self.processed.add(key)
+        if seeds:
+            self.seeds = _dedupe(self.seeds + seeds)
+        self.save()
+
+    def finish(self, seeds: list[dict[str, str]]) -> None:
+        self.seeds = _dedupe(seeds)
+        self.done = True
+        self.save()
+
+    def save(self) -> None:
+        payload = {
+            "platform": self.platform,
+            "updated_at": datetime.now(timezone.utc).isoformat(),
+            "done": self.done,
+            "processed": sorted(self.processed),
+            "seeds": _dedupe(self.seeds),
+        }
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        tmp = self.path.with_name(self.path.name + ".tmp")
+        tmp.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+        tmp.replace(self.path)
+
+
 def _dedupe(seeds: list[dict[str, str]]) -> list[dict[str, str]]:
     seen: set[tuple[str, str, str]] = set()
     out: list[dict[str, str]] = []
@@ -275,21 +328,51 @@ def github_headers() -> dict[str, str]:
     return headers
 
 
+def _github_tree(http: Http, repo: str, ref: str, *, recursive: bool) -> dict[str, Any]:
+    suffix = "?recursive=1" if recursive else ""
+    data, _ = http.json(
+        f"https://api.github.com/repos/{repo}/git/trees/{urllib.parse.quote(ref)}{suffix}",
+        headers=github_headers(),
+    )
+    return data if isinstance(data, dict) else {}
+
+
+def _github_walk_tree(
+    http: Http,
+    repo: str,
+    tree_sha: str,
+    prefix: str,
+    seen: set[str],
+) -> list[tuple[str, str]]:
+    if not tree_sha or tree_sha in seen:
+        return []
+    seen.add(tree_sha)
+    data = _github_tree(http, repo, tree_sha, recursive=False)
+    paths: list[tuple[str, str]] = []
+    for item in data.get("tree") or []:
+        name = item.get("path") or ""
+        path = f"{prefix}{name}"
+        if item.get("type") == "blob" and is_skill_root(path):
+            paths.append((path, item.get("sha") or ""))
+        elif item.get("type") == "tree" and item.get("sha"):
+            paths.extend(_github_walk_tree(http, repo, item["sha"], path + "/", seen))
+    return paths
+
+
 def github_skill_paths(http: Http, repo: str) -> tuple[str, list[tuple[str, str]]]:
     meta, _ = http.json(f"https://api.github.com/repos/{repo}", headers=github_headers())
     if meta.get("private"):
         return "", []
     branch = meta.get("default_branch") or "main"
-    tree, _ = http.json(
-        f"https://api.github.com/repos/{repo}/git/trees/{urllib.parse.quote(branch)}?recursive=1",
-        headers=github_headers(),
-    )
-    commit = ""
     ref, _ = http.json(
         f"https://api.github.com/repos/{repo}/git/ref/heads/{urllib.parse.quote(branch)}",
         headers=github_headers(),
     )
     commit = ((ref.get("object") or {}).get("sha")) or ""
+    tree = _github_tree(http, repo, commit or branch, recursive=True)
+    if tree.get("truncated"):
+        root = commit or branch
+        return commit, _github_walk_tree(http, repo, root, "", set())
     paths: list[tuple[str, str]] = []
     for item in tree.get("tree") or []:
         path = item.get("path") or ""
@@ -302,11 +385,11 @@ def gitlab_skill_paths(
     http: Http,
     project_id: str | int,
     *,
-    max_pages: int,
+    max_pages: int | None,
 ) -> list[tuple[str, str]]:
     paths: list[tuple[str, str]] = []
     page = 1
-    while page <= max_pages:
+    while max_pages is None or page <= max_pages:
         url = (
             "https://gitlab.com/api/v4/projects/"
             f"{urllib.parse.quote(str(project_id), safe='')}/repository/tree"
@@ -357,19 +440,27 @@ def codeberg_json(http: Http, url: str) -> tuple[Any, dict[str, str]]:
 
 def codeberg_skill_paths(http: Http, repo: str, ref: str) -> list[tuple[str, str]]:
     owner, name = repo.split("/", 1)
-    url = (
-        f"https://codeberg.org/api/v1/repos/{urllib.parse.quote(owner)}/"
-        f"{urllib.parse.quote(name)}/git/trees/{urllib.parse.quote(ref)}"
-        "?recursive=true&per_page=1000"
-    )
-    data, _ = codeberg_json(http, url)
-    entries = data.get("tree") if isinstance(data, dict) else data
     paths: list[tuple[str, str]] = []
-    for item in entries or []:
-        path = item.get("path") or ""
-        kind = item.get("type")
-        if kind in (None, "blob", "file") and is_skill_root(path):
-            paths.append((path, item.get("sha") or ""))
+    page = 1
+    while page <= 50:
+        url = (
+            f"https://codeberg.org/api/v1/repos/{urllib.parse.quote(owner)}/"
+            f"{urllib.parse.quote(name)}/git/trees/{urllib.parse.quote(ref)}"
+            f"?recursive=true&per_page=1000&page={page}"
+        )
+        data, _ = codeberg_json(http, url)
+        entries = data.get("tree") if isinstance(data, dict) else data
+        if not entries:
+            break
+        for item in entries:
+            path = item.get("path") or ""
+            kind = item.get("type")
+            if kind in (None, "blob", "file") and is_skill_root(path):
+                paths.append((path, item.get("sha") or ""))
+        truncated = bool(isinstance(data, dict) and data.get("truncated"))
+        if not truncated and len(entries) < 1000:
+            break
+        page += 1
     return paths
 
 
@@ -377,7 +468,13 @@ def hf_kind_plural(kind: str) -> str:
     return {"model": "models", "dataset": "datasets", "space": "spaces"}.get(kind, "models")
 
 
-def hf_skill_paths(http: Http, kind: str, repo_id: str) -> tuple[str, list[tuple[str, str]]]:
+def hf_skill_paths(
+    http: Http,
+    kind: str,
+    repo_id: str,
+    *,
+    max_pages: int | None = 20,
+) -> tuple[str, list[tuple[str, str]]]:
     plural = hf_kind_plural(kind)
     info, _ = http.json(f"https://huggingface.co/api/{plural}/{repo_id}")
     if info.get("private") or info.get("gated"):
@@ -389,7 +486,7 @@ def hf_skill_paths(http: Http, kind: str, repo_id: str) -> tuple[str, list[tuple
         f"{urllib.parse.quote(str(sha))}?recursive=true"
     )
     pages = 0
-    while url and pages < 20:
+    while url and (max_pages is None or pages < max_pages):
         pages += 1
         data, headers = http.json(url)
         if not isinstance(data, list):
@@ -426,29 +523,86 @@ def archive_skill_paths(blob: bytes) -> list[str]:
     return paths
 
 
-def discover_gitlab(http: Http, *, max_hits: int, max_projects: int, tree_pages: int) -> list[dict[str, str]]:
-    seeds: list[dict[str, str]] = []
+def _gitlab_offset_limited(exc: PlatformError) -> bool:
+    text = str(exc).lower()
+    return "offset" in text and ("maximum" in text or "pagination" in text or "http 400" in text)
+
+
+def _gitlab_project_page(
+    http: Http,
+    query: str,
+    *,
+    page: int,
+    keyset: bool,
+    cursor_url: str,
+    full: bool,
+) -> tuple[list[dict[str, Any]], dict[str, str], str, bool]:
+    if cursor_url:
+        data, headers = http.json(cursor_url)
+        return (
+            data if isinstance(data, list) else [],
+            headers,
+            _next_link(headers.get("link") or ""),
+            True,
+        )
+    params: dict[str, str] = {
+        "search": query,
+        "simple": "true",
+        "visibility": "public",
+        "per_page": "100" if full or keyset else "20",
+    }
+    if keyset:
+        params.update({"pagination": "keyset", "order_by": "id", "sort": "asc"})
+    else:
+        params.update({"page": str(page), "order_by": "last_activity_at"})
+    try:
+        data, headers = http.json("https://gitlab.com/api/v4/projects?" + urllib.parse.urlencode(params))
+    except PlatformError as exc:
+        if full and not keyset and _gitlab_offset_limited(exc):
+            return _gitlab_project_page(
+                http, query, page=1, keyset=True, cursor_url="", full=True
+            )
+        raise
+    return (
+        data if isinstance(data, list) else [],
+        headers,
+        _next_link(headers.get("link") or ""),
+        keyset,
+    )
+
+
+def discover_gitlab(
+    http: Http,
+    *,
+    max_hits: int | None,
+    max_projects: int | None,
+    tree_pages: int | None,
+    full: bool = False,
+    checkpoint: Checkpoint | None = None,
+) -> list[dict[str, str]]:
+    if checkpoint and checkpoint.done:
+        return list(checkpoint.seeds)
+    seeds: list[dict[str, str]] = list(checkpoint.seeds) if checkpoint else []
     seen_projects: set[str] = set()
     queries = ("SKILL.md", "skill.md", "agent skills")
     for query in queries:
         page = 1
         checked = 0
-        while len(seeds) < max_hits and checked < max_projects and page <= 5:
-            params = urllib.parse.urlencode(
-                {
-                    "search": query,
-                    "simple": "true",
-                    "visibility": "public",
-                    "per_page": "20",
-                    "page": str(page),
-                    "order_by": "last_activity_at",
-                }
-            )
-            data, headers = http.json(f"https://gitlab.com/api/v4/projects?{params}")
-            if not isinstance(data, list) or not data:
+        keyset = False
+        cursor_url = ""
+        while not _limit_reached(len(seeds), max_hits) and not _limit_reached(checked, max_projects):
+            if not keyset and max_hits is not None and page > 5:
                 break
-            for project in data:
-                if len(seeds) >= max_hits or checked >= max_projects:
+            projects, headers, next_url, used_keyset = _gitlab_project_page(
+                http, query, page=page, keyset=keyset, cursor_url=cursor_url, full=full
+            )
+            if used_keyset:
+                keyset = True
+                cursor_url = next_url
+            if not projects:
+                break
+            for project in projects:
+                if _limit_reached(len(seeds), max_hits) or _limit_reached(checked, max_projects):
                     break
                 path_ns = project.get("path_with_namespace") or ""
                 if not path_ns or path_ns in seen_projects:
@@ -456,17 +610,23 @@ def discover_gitlab(http: Http, *, max_hits: int, max_projects: int, tree_pages:
                 if project.get("visibility") not in (None, "public"):
                     continue
                 seen_projects.add(path_ns)
+                key = f"gitlab:{path_ns}"
+                if checkpoint and checkpoint.seen(key):
+                    continue
                 checked += 1
                 branch = project.get("default_branch") or "main"
+                found_seeds: list[dict[str, str]] = []
                 try:
                     found = gitlab_skill_paths(http, project.get("id") or path_ns, max_pages=tree_pages)
                     commit = gitlab_commit(http, project.get("id") or path_ns, branch) if found else ""
                 except PlatformError as exc:
                     print(f"  gitlab skip {path_ns}: {exc}", file=sys.stderr)
+                    if checkpoint:
+                        checkpoint.remember(key, [])
                     continue
                 ref = commit or branch
                 for path, blob_sha in found:
-                    seeds.append(
+                    found_seeds.append(
                         _seed(
                             host="gitlab",
                             repo=path_ns,
@@ -479,15 +639,27 @@ def discover_gitlab(http: Http, *, max_hits: int, max_projects: int, tree_pages:
                             discovered_via="gitlab",
                         )
                     )
-                    if len(seeds) >= max_hits:
+                    if _limit_reached(len(seeds) + len(found_seeds), max_hits):
                         break
+                seeds.extend(found_seeds)
+                if checkpoint:
+                    checkpoint.remember(key, found_seeds)
+            if keyset:
+                if not cursor_url:
+                    break
+                continue
             nxt = headers.get("x-next-page") or ""
             if not nxt:
                 break
             page = int(nxt)
-        if len(seeds) >= max_hits:
+        if _limit_reached(len(seeds), max_hits):
             break
-    return _dedupe(seeds)[:max_hits]
+    seeds = _dedupe(seeds)
+    if max_hits is not None:
+        seeds = seeds[:max_hits]
+    if checkpoint:
+        checkpoint.finish(seeds)
+    return seeds
 
 
 def _codeberg_search_blocked(exc: PlatformError) -> bool:
@@ -512,15 +684,16 @@ def _codeberg_seeds_from_repos(
     http: Http,
     repos: list[dict[str, Any]],
     *,
-    max_hits: int,
+    max_hits: int | None,
     query_id: str,
     owner_matched: bool,
     already: set[str],
     budget: list[int],
+    checkpoint: Checkpoint | None = None,
 ) -> list[dict[str, str]]:
     seeds: list[dict[str, str]] = []
     for repo in repos:
-        if len(seeds) >= max_hits or budget[0] <= 0:
+        if _limit_reached(len(seeds), max_hits) or budget[0] <= 0:
             break
         if repo.get("private") or repo.get("archived") or repo.get("fork"):
             continue
@@ -529,16 +702,23 @@ def _codeberg_seeds_from_repos(
         full = repo.get("full_name") or ""
         if "/" not in full or full in already:
             continue
+        key = f"codeberg:{full}"
+        if checkpoint and checkpoint.seen(key):
+            already.add(full)
+            continue
         already.add(full)
         budget[0] -= 1
         branch = repo.get("default_branch") or "main"
+        found_seeds: list[dict[str, str]] = []
         try:
             found = codeberg_skill_paths(http, full, branch)
         except PlatformError as exc:
             print(f"  codeberg skip {full}: {exc}", file=sys.stderr)
+            if checkpoint:
+                checkpoint.remember(key, [])
             continue
         for path, blob_sha in found:
-            seeds.append(
+            found_seeds.append(
                 _seed(
                     host="codeberg",
                     repo=full,
@@ -550,39 +730,59 @@ def _codeberg_seeds_from_repos(
                     discovered_via="codeberg",
                 )
             )
-            if len(seeds) >= max_hits:
+            if _limit_reached(len(seeds) + len(found_seeds), max_hits):
                 break
+        seeds.extend(found_seeds)
+        if checkpoint:
+            checkpoint.remember(key, found_seeds)
     return seeds
 
 
-def _discover_codeberg_search(http: Http, *, max_hits: int, max_repos: int) -> list[dict[str, str]]:
-    seeds: list[dict[str, str]] = []
+def _discover_codeberg_search(
+    http: Http,
+    *,
+    max_hits: int | None,
+    max_repos: int | None,
+    checkpoint: Checkpoint | None = None,
+) -> list[dict[str, str]]:
+    if checkpoint and checkpoint.done:
+        return list(checkpoint.seeds)
+    seeds: list[dict[str, str]] = list(checkpoint.seeds) if checkpoint else []
     already: set[str] = set()
-    budget = [max_repos]
+    budget = [max_repos if max_repos is not None else 10**9]
     page = 1
-    while len(seeds) < max_hits and budget[0] > 0 and page <= 10:
+    page_cap = None if max_hits is None else 10
+    page_size = 50 if max_repos is None else min(50, max_repos)
+    while not _limit_reached(len(seeds), max_hits) and budget[0] > 0 and (page_cap is None or page <= page_cap):
         params = urllib.parse.urlencode(
-            {"q": "SKILL.md", "limit": str(min(50, max_repos)), "page": str(page)}
+            {"q": "SKILL.md", "limit": str(page_size), "page": str(page)}
         )
         data, _ = codeberg_json(http, f"https://codeberg.org/api/v1/repos/search?{params}")
         repos = data.get("data") if isinstance(data, dict) else data
         if not repos:
             break
+        remaining = None if max_hits is None else max_hits - len(seeds)
         seeds.extend(
             _codeberg_seeds_from_repos(
                 http,
                 repos,
-                max_hits=max_hits - len(seeds),
+                max_hits=remaining,
                 query_id="codeberg_repo_search:SKILL.md",
                 owner_matched=True,
                 already=already,
                 budget=budget,
+                checkpoint=checkpoint,
             )
         )
-        if len(repos) < min(50, max_repos):
+        if len(repos) < page_size:
             break
         page += 1
-    return _dedupe(seeds)[:max_hits]
+    seeds = _dedupe(seeds)
+    if max_hits is not None:
+        seeds = seeds[:max_hits]
+    if checkpoint:
+        checkpoint.finish(seeds)
+    return seeds
 
 
 def _codeberg_owner_repos(http: Http, owner: str, *, org: bool) -> list[dict[str, Any]]:
@@ -703,77 +903,133 @@ def _discover_codeberg_fallback(
 def discover_codeberg(
     http: Http,
     *,
-    max_hits: int,
-    max_repos: int,
+    max_hits: int | None,
+    max_repos: int | None,
     owner_limit: int | None = None,
+    full: bool = False,
+    checkpoint: Checkpoint | None = None,
 ) -> list[dict[str, str]]:
     try:
-        return _discover_codeberg_search(http, max_hits=max_hits, max_repos=max_repos)
+        return _discover_codeberg_search(
+            http,
+            max_hits=max_hits,
+            max_repos=max_repos,
+            checkpoint=checkpoint,
+        )
     except PlatformError as exc:
         if not _codeberg_search_blocked(exc):
             raise
+        if full:
+            raise PlatformError(
+                "codeberg",
+                "repo search is blocked; full Codeberg scan stays pending until search returns 200",
+            ) from exc
         print(
             "  codeberg repo search is blocked for anonymous clients; "
             "falling back to a bounded owner and repository listing",
             file=sys.stderr,
             flush=True,
         )
+        sample_hits = max_hits if max_hits is not None else 1
+        sample_repos = max_repos if max_repos is not None else 6
         return _discover_codeberg_fallback(
             http,
-            max_hits=max_hits,
-            max_repos=max_repos,
-            owner_limit=owner_limit if owner_limit is not None else max(8, max_repos),
+            max_hits=sample_hits,
+            max_repos=sample_repos,
+            owner_limit=owner_limit if owner_limit is not None else max(8, sample_repos),
         )
 
 
-def discover_huggingface(http: Http, *, max_hits: int, max_repos: int) -> list[dict[str, str]]:
-    seeds: list[dict[str, str]] = []
+def discover_huggingface(
+    http: Http,
+    *,
+    max_hits: int | None,
+    max_repos: int | None,
+    tree_pages: int | None = 20,
+    full: bool = False,
+    checkpoint: Checkpoint | None = None,
+) -> list[dict[str, str]]:
+    if checkpoint and checkpoint.done:
+        return list(checkpoint.seeds)
+    seeds: list[dict[str, str]] = list(checkpoint.seeds) if checkpoint else []
     checked = 0
     seen: set[str] = set()
     for query in ("SKILL.md", "skill.md"):
-        params = urllib.parse.urlencode({"q": query, "limit": str(min(max(max_repos, 5), 50))})
-        data, _ = http.json(f"https://huggingface.co/api/search/full-text?{params}")
-        for hit in data.get("hits") or []:
-            if len(seeds) >= max_hits or checked >= max_repos:
+        skip = 0
+        limit = 50 if full or max_repos is None else min(max(max_repos, 5), 50)
+        while not _limit_reached(len(seeds), max_hits) and not _limit_reached(checked, max_repos):
+            params = {"q": query, "limit": str(limit)}
+            if full:
+                params["skip"] = str(skip)
+            data, _ = http.json(
+                "https://huggingface.co/api/search/full-text?" + urllib.parse.urlencode(params)
+            )
+            hits = data.get("hits") or []
+            if not hits:
                 break
-            if hit.get("isPrivate"):
-                continue
-            kind = hit.get("type") or "model"
-            owner = hit.get("repoOwner") or ""
-            name = hit.get("repoName") or ""
-            if not owner or not name:
-                continue
-            repo_id = f"{owner}/{name}"
-            key = f"{kind}:{repo_id}"
-            if key in seen:
-                continue
-            seen.add(key)
-            checked += 1
-            try:
-                sha, found = hf_skill_paths(http, kind, repo_id)
-            except PlatformError as exc:
-                print(f"  huggingface skip {repo_id}: {exc}", file=sys.stderr)
-                continue
-            prefix = {"dataset": "datasets/", "space": "spaces/"}.get(kind, "")
-            for path, oid in found:
-                seeds.append(
-                    _seed(
-                        host="huggingface",
-                        repo=repo_id,
-                        path=path,
-                        ref=sha or "main",
-                        sha=oid,
-                        commit_sha=sha,
-                        html_url=f"https://huggingface.co/{prefix}{repo_id}/blob/{sha or 'main'}/{path}",
-                        query_id=f"hf_full_text:{query}",
-                        discovered_via="huggingface",
-                    )
-                )
-                if len(seeds) >= max_hits:
+            for hit in hits:
+                if _limit_reached(len(seeds), max_hits) or _limit_reached(checked, max_repos):
                     break
-        if len(seeds) >= max_hits:
+                if hit.get("isPrivate"):
+                    continue
+                kind = hit.get("type") or "model"
+                owner = hit.get("repoOwner") or ""
+                name = hit.get("repoName") or ""
+                if not owner or not name:
+                    continue
+                repo_id = f"{owner}/{name}"
+                seen_key = f"{kind}:{repo_id}"
+                if seen_key in seen:
+                    continue
+                seen.add(seen_key)
+                key = f"huggingface:{seen_key}"
+                if checkpoint and checkpoint.seen(key):
+                    continue
+                checked += 1
+                found_seeds: list[dict[str, str]] = []
+                try:
+                    sha, found = hf_skill_paths(http, kind, repo_id, max_pages=tree_pages)
+                except PlatformError as exc:
+                    print(f"  huggingface skip {repo_id}: {exc}", file=sys.stderr)
+                    if checkpoint:
+                        checkpoint.remember(key, [])
+                    continue
+                prefix = {"dataset": "datasets/", "space": "spaces/"}.get(kind, "")
+                for path, oid in found:
+                    found_seeds.append(
+                        _seed(
+                            host="huggingface",
+                            repo=repo_id,
+                            path=path,
+                            ref=sha or "main",
+                            sha=oid,
+                            commit_sha=sha,
+                            html_url=f"https://huggingface.co/{prefix}{repo_id}/blob/{sha or 'main'}/{path}",
+                            query_id=f"hf_full_text:{query}",
+                            discovered_via="huggingface",
+                        )
+                    )
+                    if _limit_reached(len(seeds) + len(found_seeds), max_hits):
+                        break
+                seeds.extend(found_seeds)
+                if checkpoint:
+                    checkpoint.remember(key, found_seeds)
+            if not full:
+                break
+            skip += len(hits)
+            estimate = data.get("estimatedTotalHits", data.get("nbHits"))
+            if estimate is not None and skip >= int(estimate):
+                break
+            if len(hits) < limit:
+                break
+        if _limit_reached(len(seeds), max_hits):
             break
-    return _dedupe(seeds)[:max_hits]
+    seeds = _dedupe(seeds)
+    if max_hits is not None:
+        seeds = seeds[:max_hits]
+    if checkpoint:
+        checkpoint.finish(seeds)
+    return seeds
 
 
 def _confirm_forge_skills(
@@ -783,7 +1039,7 @@ def _confirm_forge_skills(
     *,
     discovered_via: str,
     query_id: str,
-    tree_pages: int,
+    tree_pages: int | None,
 ) -> list[dict[str, str]]:
     seeds: list[dict[str, str]] = []
     if forge == "github":
@@ -869,77 +1125,142 @@ def _source_urls_from_npm(packument: dict[str, Any]) -> list[str]:
     return urls
 
 
-def discover_npm(http: Http, *, max_hits: int, max_packages: int, tree_pages: int) -> list[dict[str, str]]:
+def _npm_package_seeds(
+    http: Http,
+    name: str,
+    *,
+    query_id: str,
+    tree_pages: int | None,
+    max_hits: int | None,
+    already: int,
+) -> list[dict[str, str]]:
     seeds: list[dict[str, str]] = []
-    params = urllib.parse.urlencode({"text": "SKILL.md", "size": str(min(max_packages, 20))})
-    data, _ = http.json(f"https://registry.npmjs.org/-/v1/search?{params}")
-    checked = 0
-    for obj in data.get("objects") or []:
-        if len(seeds) >= max_hits or checked >= max_packages:
-            break
-        name = ((obj.get("package") or {}).get("name")) or ""
-        if not name:
+    packument, _ = http.json("https://registry.npmjs.org/" + urllib.parse.quote(name, safe="@/"))
+    for url in _source_urls_from_npm(packument):
+        parsed = parse_forge_repo(url)
+        if not parsed:
             continue
-        checked += 1
+        forge, repo = parsed
         try:
-            packument, _ = http.json("https://registry.npmjs.org/" + urllib.parse.quote(name, safe="@/"))
+            found = _confirm_forge_skills(
+                http,
+                forge,
+                repo,
+                discovered_via=f"npm:{name}",
+                query_id=query_id,
+                tree_pages=tree_pages,
+            )
         except PlatformError as exc:
-            print(f"  npm skip {name}: {exc}", file=sys.stderr)
+            print(f"  npm source skip {name} -> {repo}: {exc}", file=sys.stderr)
             continue
-        resolved = False
-        for url in _source_urls_from_npm(packument):
-            parsed = parse_forge_repo(url)
-            if not parsed:
-                continue
-            forge, repo = parsed
+        if found:
+            return found
+    latest = (packument.get("dist-tags") or {}).get("latest") or ""
+    version = (packument.get("versions") or {}).get(latest) or {}
+    tarball = ((version.get("dist") or {}).get("tarball")) or ""
+    if not tarball:
+        return []
+    _status, _headers, blob = http.request(
+        tarball,
+        headers={"Accept": "application/octet-stream"},
+        max_bytes=MAX_ARCHIVE_BYTES,
+    )
+    for path in archive_skill_paths(blob):
+        seeds.append(
+            _seed(
+                host="npm",
+                repo=name,
+                path=path,
+                ref=latest,
+                html_url=f"https://www.npmjs.com/package/{name}/v/{latest}",
+                query_id=query_id,
+                discovered_via="npm",
+            )
+        )
+        if _limit_reached(already + len(seeds), max_hits):
+            break
+    return seeds
+
+
+def discover_npm(
+    http: Http,
+    *,
+    max_hits: int | None,
+    max_packages: int | None,
+    tree_pages: int | None,
+    full: bool = False,
+    checkpoint: Checkpoint | None = None,
+) -> list[dict[str, str]]:
+    if checkpoint and checkpoint.done:
+        return list(checkpoint.seeds)
+    seeds: list[dict[str, str]] = list(checkpoint.seeds) if checkpoint else []
+    checked = 0
+    seen: set[str] = set()
+    queries = ("SKILL.md", "skill.md") if full else ("SKILL.md",)
+    size = 250 if full or max_packages is None else min(max_packages, 20)
+    for query in queries:
+        offset = 0
+        query_id = f"npm_search:{query}"
+        while not _limit_reached(len(seeds), max_hits) and not _limit_reached(checked, max_packages):
+            params = {"text": query, "size": str(size)}
+            if full:
+                params["from"] = str(offset)
             try:
-                found = _confirm_forge_skills(
-                    http,
-                    forge,
-                    repo,
-                    discovered_via=f"npm:{name}",
-                    query_id="npm_search:SKILL.md",
-                    tree_pages=tree_pages,
+                data, _ = http.json(
+                    "https://registry.npmjs.org/-/v1/search?" + urllib.parse.urlencode(params)
                 )
             except PlatformError as exc:
-                print(f"  npm source skip {name} -> {repo}: {exc}", file=sys.stderr)
-                continue
-            if found:
+                if full and offset > 0:
+                    print(f"  npm search stopped at from={offset}: {exc}", file=sys.stderr)
+                    break
+                raise
+            objects = data.get("objects") or []
+            if not objects:
+                break
+            for obj in objects:
+                if _limit_reached(len(seeds), max_hits) or _limit_reached(checked, max_packages):
+                    break
+                name = ((obj.get("package") or {}).get("name")) or ""
+                if not name or name in seen:
+                    continue
+                seen.add(name)
+                key = f"npm:{name}"
+                if checkpoint and checkpoint.seen(key):
+                    continue
+                checked += 1
+                try:
+                    found = _npm_package_seeds(
+                        http,
+                        name,
+                        query_id=query_id,
+                        tree_pages=tree_pages,
+                        max_hits=max_hits,
+                        already=len(seeds),
+                    )
+                except (PlatformError, tarfile.TarError) as exc:
+                    print(f"  npm skip {name}: {exc}", file=sys.stderr)
+                    if checkpoint:
+                        checkpoint.remember(key, [])
+                    continue
                 seeds.extend(found)
-                resolved = True
+                if checkpoint:
+                    checkpoint.remember(key, found)
+            if not full:
                 break
-        if resolved:
-            continue
-        latest = (packument.get("dist-tags") or {}).get("latest") or ""
-        version = (packument.get("versions") or {}).get(latest) or {}
-        tarball = ((version.get("dist") or {}).get("tarball")) or ""
-        if not tarball:
-            continue
-        try:
-            _status, _headers, blob = http.request(
-                tarball,
-                headers={"Accept": "application/octet-stream"},
-                max_bytes=MAX_ARCHIVE_BYTES,
-            )
-            paths = archive_skill_paths(blob)
-        except (PlatformError, tarfile.TarError) as exc:
-            print(f"  npm tarball skip {name}: {exc}", file=sys.stderr)
-            continue
-        for path in paths:
-            seeds.append(
-                _seed(
-                    host="npm",
-                    repo=name,
-                    path=path,
-                    ref=latest,
-                    html_url=f"https://www.npmjs.com/package/{name}/v/{latest}",
-                    query_id="npm_search:SKILL.md",
-                    discovered_via="npm",
-                )
-            )
-            if len(seeds) >= max_hits:
+            offset += len(objects)
+            total = data.get("total")
+            if total is not None and offset >= int(total):
                 break
-    return _dedupe(seeds)[:max_hits]
+            if len(objects) < size:
+                break
+        if _limit_reached(len(seeds), max_hits):
+            break
+    seeds = _dedupe(seeds)
+    if max_hits is not None:
+        seeds = seeds[:max_hits]
+    if checkpoint:
+        checkpoint.finish(seeds)
+    return seeds
 
 
 def _pypi_source_urls(project: dict[str, Any]) -> list[str]:
@@ -960,8 +1281,85 @@ def _pypi_source_urls(project: dict[str, Any]) -> list[str]:
     return urls
 
 
-def discover_pypi(http: Http, *, max_hits: int, max_packages: int, tree_pages: int) -> list[dict[str, str]]:
+def _pypi_package_seeds(
+    http: Http,
+    name: str,
+    *,
+    tree_pages: int | None,
+    max_hits: int | None,
+    already: int,
+) -> list[dict[str, str]]:
+    project, _ = http.json(f"https://pypi.org/pypi/{urllib.parse.quote(name)}/json")
+    for url in _pypi_source_urls(project):
+        parsed = parse_forge_repo(url)
+        if not parsed:
+            continue
+        forge, repo = parsed
+        try:
+            found = _confirm_forge_skills(
+                http,
+                forge,
+                repo,
+                discovered_via=f"pypi:{name}",
+                query_id="pypi_simple_name:skill",
+                tree_pages=tree_pages,
+            )
+        except PlatformError as exc:
+            print(f"  pypi source skip {name} -> {repo}: {exc}", file=sys.stderr)
+            continue
+        if found:
+            return found
+    version = (project.get("info") or {}).get("version") or ""
+    files = (project.get("releases") or {}).get(version) or project.get("urls") or []
+    chosen = None
+    for item in files:
+        if item.get("packagetype") == "sdist" and item.get("url"):
+            chosen = item
+            break
+    if chosen is None:
+        for item in files:
+            if item.get("url") and str(item.get("filename") or "").endswith((".tar.gz", ".zip")):
+                chosen = item
+                break
+    if not chosen:
+        return []
+    size = int(chosen.get("size") or 0)
+    if size > MAX_ARCHIVE_BYTES:
+        return []
+    _status, _headers, blob = http.request(
+        chosen["url"],
+        headers={"Accept": "application/octet-stream"},
+        max_bytes=MAX_ARCHIVE_BYTES,
+    )
     seeds: list[dict[str, str]] = []
+    for path in archive_skill_paths(blob):
+        seeds.append(
+            _seed(
+                host="pypi",
+                repo=name,
+                path=path,
+                ref=version,
+                html_url=f"https://pypi.org/project/{name}/",
+                query_id="pypi_simple_name:skill",
+                discovered_via="pypi",
+            )
+        )
+        if _limit_reached(already + len(seeds), max_hits):
+            break
+    return seeds
+
+
+def discover_pypi(
+    http: Http,
+    *,
+    max_hits: int | None,
+    max_packages: int | None,
+    tree_pages: int | None,
+    checkpoint: Checkpoint | None = None,
+) -> list[dict[str, str]]:
+    if checkpoint and checkpoint.done:
+        return list(checkpoint.seeds)
+    seeds: list[dict[str, str]] = list(checkpoint.seeds) if checkpoint else []
     index, _ = http.json(
         "https://pypi.org/simple/",
         headers={"Accept": "application/vnd.pypi.simple.v1+json"},
@@ -971,82 +1369,36 @@ def discover_pypi(http: Http, *, max_hits: int, max_packages: int, tree_pages: i
         name = project.get("name") or ""
         if "skill" in name.lower():
             names.append(name)
-        if len(names) >= max_packages:
+        if _limit_reached(len(names), max_packages):
             break
     for name in names:
-        if len(seeds) >= max_hits:
+        if _limit_reached(len(seeds), max_hits):
             break
-        try:
-            project, _ = http.json(f"https://pypi.org/pypi/{urllib.parse.quote(name)}/json")
-        except PlatformError as exc:
-            print(f"  pypi skip {name}: {exc}", file=sys.stderr)
-            continue
-        resolved = False
-        for url in _pypi_source_urls(project):
-            parsed = parse_forge_repo(url)
-            if not parsed:
-                continue
-            forge, repo = parsed
-            try:
-                found = _confirm_forge_skills(
-                    http,
-                    forge,
-                    repo,
-                    discovered_via=f"pypi:{name}",
-                    query_id="pypi_simple_name:skill",
-                    tree_pages=tree_pages,
-                )
-            except PlatformError as exc:
-                print(f"  pypi source skip {name} -> {repo}: {exc}", file=sys.stderr)
-                continue
-            if found:
-                seeds.extend(found)
-                resolved = True
-                break
-        if resolved:
-            continue
-        version = (project.get("info") or {}).get("version") or ""
-        files = (project.get("releases") or {}).get(version) or project.get("urls") or []
-        chosen = None
-        for item in files:
-            if item.get("packagetype") == "sdist" and item.get("url"):
-                chosen = item
-                break
-        if chosen is None:
-            for item in files:
-                if item.get("url") and str(item.get("filename") or "").endswith((".tar.gz", ".zip")):
-                    chosen = item
-                    break
-        if not chosen:
-            continue
-        size = int(chosen.get("size") or 0)
-        if size > MAX_ARCHIVE_BYTES:
+        key = f"pypi:{name}"
+        if checkpoint and checkpoint.seen(key):
             continue
         try:
-            _status, _headers, blob = http.request(
-                chosen["url"],
-                headers={"Accept": "application/octet-stream"},
-                max_bytes=MAX_ARCHIVE_BYTES,
+            found = _pypi_package_seeds(
+                http,
+                name,
+                tree_pages=tree_pages,
+                max_hits=max_hits,
+                already=len(seeds),
             )
-            paths = archive_skill_paths(blob)
         except (PlatformError, tarfile.TarError) as exc:
-            print(f"  pypi archive skip {name}: {exc}", file=sys.stderr)
+            print(f"  pypi skip {name}: {exc}", file=sys.stderr)
+            if checkpoint:
+                checkpoint.remember(key, [])
             continue
-        for path in paths:
-            seeds.append(
-                _seed(
-                    host="pypi",
-                    repo=name,
-                    path=path,
-                    ref=version,
-                    html_url=f"https://pypi.org/project/{name}/",
-                    query_id="pypi_simple_name:skill",
-                    discovered_via="pypi",
-                )
-            )
-            if len(seeds) >= max_hits:
-                break
-    return _dedupe(seeds)[:max_hits]
+        seeds.extend(found)
+        if checkpoint:
+            checkpoint.remember(key, found)
+    seeds = _dedupe(seeds)
+    if max_hits is not None:
+        seeds = seeds[:max_hits]
+    if checkpoint:
+        checkpoint.finish(seeds)
+    return seeds
 
 
 def parse_skills_sh_sitemap(xml_text: str) -> list[tuple[str, str, str]]:
@@ -1071,7 +1423,15 @@ def parse_skills_sh_sitemap(xml_text: str) -> list[tuple[str, str, str]]:
     return rows
 
 
-def discover_skills_sh(http: Http, *, max_hits: int, max_repos: int) -> list[dict[str, str]]:
+def discover_skills_sh(
+    http: Http,
+    *,
+    max_hits: int | None,
+    max_repos: int | None,
+    checkpoint: Checkpoint | None = None,
+) -> list[dict[str, str]]:
+    if checkpoint and checkpoint.done:
+        return list(checkpoint.seeds)
     index = http.text(
         "https://www.skills.sh/sitemap.xml",
         headers={"Accept": "application/xml"},
@@ -1087,17 +1447,26 @@ def discover_skills_sh(http: Http, *, max_hits: int, max_repos: int) -> list[dic
     for sitemap_url in sitemap_urls:
         xml_text = http.text(sitemap_url, headers={"Accept": "application/xml"})
         candidates.extend(parse_skills_sh_sitemap(xml_text))
-        if len({(o, r) for o, r, _s in candidates}) >= max_repos and len(candidates) >= max_hits:
+        if (
+            max_repos is not None
+            and max_hits is not None
+            and len({(o, r) for o, r, _s in candidates}) >= max_repos
+            and len(candidates) >= max_hits
+        ):
             break
-    seeds: list[dict[str, str]] = []
+    seeds: list[dict[str, str]] = list(checkpoint.seeds) if checkpoint else []
     trees: dict[str, tuple[str, list[tuple[str, str]]]] = {}
     checked_repos = 0
     for owner, repo, slug in candidates:
-        if len(seeds) >= max_hits:
+        if _limit_reached(len(seeds), max_hits):
             break
         full = f"{owner}/{repo}"
+        key = f"skills_sh:{full}/{slug}"
+        if checkpoint and checkpoint.seen(key):
+            continue
+        found_seeds: list[dict[str, str]] = []
         if full not in trees:
-            if checked_repos >= max_repos:
+            if _limit_reached(checked_repos, max_repos):
                 continue
             checked_repos += 1
             try:
@@ -1105,6 +1474,8 @@ def discover_skills_sh(http: Http, *, max_hits: int, max_repos: int) -> list[dic
             except PlatformError as exc:
                 print(f"  skills.sh skip {full}: {exc}", file=sys.stderr)
                 trees[full] = ("", [])
+                if checkpoint:
+                    checkpoint.remember(key, [])
                 continue
         commit, found = trees[full]
         match = None
@@ -1112,24 +1483,31 @@ def discover_skills_sh(http: Http, *, max_hits: int, max_repos: int) -> list[dic
             if skill_parent(path) == slug or (path in SKILL_BASENAMES and slug == repo):
                 match = (path, blob_sha)
                 break
-        if not match:
-            continue
-        path, blob_sha = match
-        ref = commit or "main"
-        seeds.append(
-            _seed(
-                host="github",
-                repo=full,
-                path=path,
-                ref=ref,
-                sha=blob_sha,
-                commit_sha=commit,
-                html_url=f"https://github.com/{full}/blob/{ref}/{path}",
-                query_id="skills_sh_sitemap",
-                discovered_via=f"skills.sh:{slug}",
+        if match:
+            path, blob_sha = match
+            ref = commit or "main"
+            found_seeds.append(
+                _seed(
+                    host="github",
+                    repo=full,
+                    path=path,
+                    ref=ref,
+                    sha=blob_sha,
+                    commit_sha=commit,
+                    html_url=f"https://github.com/{full}/blob/{ref}/{path}",
+                    query_id="skills_sh_sitemap",
+                    discovered_via=f"skills.sh:{slug}",
+                )
             )
-        )
-    return _dedupe(seeds)[:max_hits]
+        seeds.extend(found_seeds)
+        if checkpoint:
+            checkpoint.remember(key, found_seeds)
+    seeds = _dedupe(seeds)
+    if max_hits is not None:
+        seeds = seeds[:max_hits]
+    if checkpoint:
+        checkpoint.finish(seeds)
+    return seeds
 
 
 DISCOVERERS = {
@@ -1144,12 +1522,12 @@ DISCOVERERS = {
 
 def planned_steps() -> list[str]:
     return [
-        "gitlab: public project search, then repository tree; keep SKILL.md / skill.md only. GitLab.com blob search is not used.",
-        "codeberg: public repo search when it responds; if anonymous search returns the influx 429, use a bounded owner and repository listing. Confirm SKILL.md in the git tree. Honor crawl-delay 2s. CODEBERG_TOKEN, FORGEJO_TOKEN, or GITEA_TOKEN is sent when set.",
-        "huggingface: Hub full-text search, then repo tree; skip private and gated repos.",
-        "npm: registry search, then source-repo tree or package tarball listing.",
-        "pypi: Simple API name filter for 'skill', then JSON metadata, then source-repo tree or sdist listing. HTML search is not used.",
-        "skills_sh: public sitemap only (robots disallow /api and /search), then confirm the matching SKILL.md on GitHub.",
+        "gitlab: public project search, then repository tree; keep SKILL.md / skill.md only. GitLab.com blob search is not used. A full scan pages past the sample cap and switches to keyset pagination if the offset limit is hit.",
+        "codeberg: public repo search when it responds; if anonymous search returns the influx 429, use a bounded owner and repository listing. Confirm SKILL.md in the git tree. Honor crawl-delay 2s. CODEBERG_TOKEN, FORGEJO_TOKEN, or GITEA_TOKEN is sent when set. A full scan pages repo search only and stays pending while search is blocked.",
+        "huggingface: Hub full-text search, then repo tree; skip private and gated repos. A full scan pages with limit and skip.",
+        "npm: registry search, then source-repo tree or package tarball listing. A full scan pages SKILL.md and skill.md with size=250.",
+        "pypi: Simple API name filter for 'skill', then JSON metadata, then source-repo tree or sdist listing. HTML search is not used. A full scan checks every name that contains skill.",
+        "skills_sh: public sitemap only (robots disallow /api and /search), then confirm the matching SKILL.md on GitHub. A full scan reads every skill sitemap and caches GitHub trees.",
     ]
 
 
@@ -1160,7 +1538,8 @@ def print_plan() -> None:
     print()
     print("Seeds are kept only when the basename is SKILL.md or skill.md.")
     print("Option C fetch is still GitHub-only. Non-GitHub seeds are discovery output.")
-    print("A full --discover run is not started from setup.")
+    print("A full --discover --full run is not started from setup.")
+    print("Full scan command, when asked: --discover --full --platform NAME --out PATH --checkpoint PATH")
     token = bool(os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN"))
     print(f"GH_TOKEN present: {'yes' if token else 'no'}")
     codeberg_token = bool(
@@ -1177,44 +1556,67 @@ def run_platforms(
     *,
     max_hits: int,
     tree_pages: int,
+    full: bool = False,
+    checkpoint: Checkpoint | None = None,
 ) -> tuple[list[dict[str, str]], dict[str, str]]:
     seeds: list[dict[str, str]] = []
     status: dict[str, str] = {}
+    hit_cap = None if full else max_hits
+    page_cap = None if full else tree_pages
     for platform in platforms:
         print(f"== {platform}", flush=True)
         try:
             if platform == "gitlab":
                 found = discover_gitlab(
                     http,
-                    max_hits=max_hits,
-                    max_projects=max(8, max_hits * 6),
-                    tree_pages=tree_pages,
+                    max_hits=hit_cap,
+                    max_projects=None if full else max(8, max_hits * 6),
+                    tree_pages=page_cap,
+                    full=full,
+                    checkpoint=checkpoint,
                 )
             elif platform == "codeberg":
                 found = discover_codeberg(
                     http,
-                    max_hits=max_hits,
-                    max_repos=max(6, max_hits * 4),
-                    owner_limit=max(8, max_hits * 6),
+                    max_hits=hit_cap,
+                    max_repos=None if full else max(6, max_hits * 4),
+                    owner_limit=None if full else max(8, max_hits * 6),
+                    full=full,
+                    checkpoint=checkpoint,
                 )
             elif platform == "huggingface":
-                found = discover_huggingface(http, max_hits=max_hits, max_repos=max(8, max_hits * 5))
+                found = discover_huggingface(
+                    http,
+                    max_hits=hit_cap,
+                    max_repos=None if full else max(8, max_hits * 5),
+                    tree_pages=page_cap if full else 20,
+                    full=full,
+                    checkpoint=checkpoint,
+                )
             elif platform == "npm":
                 found = discover_npm(
                     http,
-                    max_hits=max_hits,
-                    max_packages=max(4, max_hits * 3),
-                    tree_pages=tree_pages,
+                    max_hits=hit_cap,
+                    max_packages=None if full else max(4, max_hits * 3),
+                    tree_pages=page_cap,
+                    full=full,
+                    checkpoint=checkpoint,
                 )
             elif platform == "pypi":
                 found = discover_pypi(
                     http,
-                    max_hits=max_hits,
-                    max_packages=max(6, max_hits * 4),
-                    tree_pages=tree_pages,
+                    max_hits=hit_cap,
+                    max_packages=None if full else max(6, max_hits * 4),
+                    tree_pages=page_cap,
+                    checkpoint=checkpoint,
                 )
             elif platform == "skills_sh":
-                found = discover_skills_sh(http, max_hits=max_hits, max_repos=max(4, max_hits * 3))
+                found = discover_skills_sh(
+                    http,
+                    max_hits=hit_cap,
+                    max_repos=None if full else max(4, max_hits * 3),
+                    checkpoint=checkpoint,
+                )
             else:
                 raise PlatformError(platform, f"unknown platform {platform}")
         except PlatformError as exc:
@@ -1223,8 +1625,9 @@ def run_platforms(
             continue
         status[platform] = f"ok: {len(found)} seed(s)"
         print(f"  {status[platform]}")
-        for seed in found:
-            print(f"  - {seed['host']} {seed['repo']}:{seed['path']}")
+        if not full:
+            for seed in found:
+                print(f"  - {seed['host']} {seed['repo']}:{seed['path']}")
         seeds.extend(found)
     return _dedupe(seeds), status
 
@@ -1245,6 +1648,12 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--max-results", type=int, default=50, help="Discover cap per platform")
     parser.add_argument("--tree-pages", type=int, default=DEFAULT_TREE_PAGES)
     parser.add_argument("--out", type=str, default="", help="Seeds JSON path for --discover")
+    parser.add_argument(
+        "--full",
+        action="store_true",
+        help="Page one platform to exhaustion. Requires --discover, one --platform, --out, and --checkpoint.",
+    )
+    parser.add_argument("--checkpoint", type=str, default="", help="Resume file for --discover --full")
     parser.add_argument("--sleep-scale", type=float, default=1.0)
     return parser
 
@@ -1252,16 +1661,34 @@ def build_parser() -> argparse.ArgumentParser:
 def main(argv: list[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
     platforms = args.platform or list(PLATFORMS)
+    if args.full and not args.discover:
+        print("error: --full requires --discover", file=sys.stderr)
+        return 2
     if args.discover:
         if not args.out:
             print("error: --discover requires --out", file=sys.stderr)
             return 2
+        checkpoint = None
+        if args.full:
+            if not args.platform or len(platforms) != 1:
+                print("error: --full requires exactly one --platform", file=sys.stderr)
+                return 2
+            if not args.checkpoint:
+                print("error: --full requires --checkpoint", file=sys.stderr)
+                return 2
+            try:
+                checkpoint = Checkpoint(args.checkpoint, platforms[0])
+            except PlatformError as exc:
+                print(f"error: {exc}", file=sys.stderr)
+                return 2
         http = Http(sleep_scale=args.sleep_scale)
         seeds, status = run_platforms(
             http,
             platforms,
             max_hits=max(1, args.max_results),
             tree_pages=args.tree_pages,
+            full=args.full,
+            checkpoint=checkpoint,
         )
         payload = {
             "generated_at": datetime.now(timezone.utc).isoformat(),

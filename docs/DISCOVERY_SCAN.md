@@ -1,21 +1,30 @@
-# Full-scale discovery scan plan
+# Full-scale discovery scan
 
-This is a plan only. Do not start the scan until asked.
+The pagination and checkpoint path is implemented. Do not start the scan until asked.
 
-Discovery keeps a seed only when the file basename is exactly `SKILL.md` or `skill.md`. This plan covers discovery. Option C collection stays a separate step. GitHub-resolved seeds can be collected later with the current fetcher. GitLab, Hugging Face, Codeberg, npm-hosted, and PyPI-hosted seeds still need a host-aware fetcher before collection.
+Discovery keeps a seed only when the file basename is exactly `SKILL.md` or `skill.md`. This covers discovery. Option C collection stays a separate step. GitHub-resolved seeds can be collected later with the current fetcher. GitLab, Hugging Face, Codeberg, npm-hosted, and PyPI-hosted seeds still need a host-aware fetcher before collection.
 
-The current `collectors/platform_discover.py --discover --max-results 50` command is a capped sample. A full scan needs pagination, checkpoints, and per-platform output files before it runs.
+`collectors/platform_discover.py --discover --max-results 50` remains a capped sample. A full scan is one platform at a time:
+
+```bash
+python3 collectors/platform_discover.py --discover --full \
+  --platform skills_sh \
+  --out /tmp/skills_sh_seeds.json \
+  --checkpoint /tmp/skills_sh.checkpoint.json
+```
+
+`--full` requires exactly one `--platform`, `--out`, and `--checkpoint`. The checkpoint records processed candidates and confirmed seeds so a stopped scan can resume. Sample runs without `--full` keep the earlier caps.
 
 Measured on 2026-12-23, unless noted:
 
 | Platform | Candidate pool seen today | What the current CLI does |
 |---|---|---|
-| skills.sh | `sitemap-skills-1.xml` and `sitemap-skills-2.xml`, 10,000 `<loc>` entries each | Stops at the sample cap |
-| npm | `SKILL.md` registry search `total` 13,021 | First page only, `size` at most 20 |
-| PyPI | Simple index 975,964 projects; 1,557 names contain `skill` | Stops at the sample cap |
-| Hugging Face | Full-text `SKILL.md` estimate 899 | First 50 hits, no `skip` paging |
-| GitLab | Project search `SKILL.md` 42, `skill.md` 42, `agent skills` 552 | At most 5 pages per query |
-| Codeberg | Anonymous `GET /api/v1/repos/search` returns HTTP 429 | Falls back to a bounded owner walk |
+| skills.sh | `sitemap-skills-1.xml` and `sitemap-skills-2.xml`, 10,000 `<loc>` entries each | Sample stops at the cap. `--full` reads every skill sitemap and caches GitHub trees. |
+| npm | `SKILL.md` registry search `total` 13,021 | Sample reads the first page, `size` at most 20. `--full` pages `SKILL.md` and `skill.md` with `size=250`. |
+| PyPI | Simple index 975,964 projects; 1,557 names contain `skill` | Sample stops at the cap. `--full` checks every name that contains `skill`. |
+| Hugging Face | Full-text `SKILL.md` estimate 899 | Sample reads the first page. `--full` pages with `limit` and `skip`. |
+| GitLab | Project search `SKILL.md` 42, `skill.md` 42, `agent skills` 552 | Sample reads at most 5 pages per query. `--full` follows `x-next-page` and switches to keyset if the offset limit is hit. |
+| Codeberg | Anonymous `GET /api/v1/repos/search` returns HTTP 429 | Sample falls back to a bounded owner walk. `--full` pages repo search only and stays pending while search is blocked. |
 
 ## Shared rules
 
@@ -39,31 +48,31 @@ Measured on 2026-12-23, unless noted:
 
 Read `https://www.skills.sh/sitemap.xml`, then every `sitemap-skills-*.xml`. Confirm each sitemap slug against the GitHub tree and keep the matching `SKILL.md` path.
 
-The two skill sitemaps currently list 20,000 URLs. Many URLs share a repository, so cache each GitHub tree. Use `GH_TOKEN`. Skip sitemap rows that are not `owner/repo/slug`. Do not call `/api/` or `/search`.
+The two skill sitemaps currently list 20,000 URLs. Many URLs share a repository, so `--full` caches each GitHub tree. Use `GH_TOKEN`. Skip sitemap rows that are not `owner/repo/slug`. Do not call `/api/` or `/search`.
 
 Output host is `github` when the file is confirmed there.
 
 ## npm
 
-Page `GET https://registry.npmjs.org/-/v1/search` with `text=SKILL.md` and `text=skill.md`, `size=250`, and increasing `from`, until a page is empty or the API rejects the offset. The 2026-12-23 `SKILL.md` search reported `total` 13,021.
+`--full` pages `GET https://registry.npmjs.org/-/v1/search` with `text=SKILL.md` and `text=skill.md`, `size=250`, and increasing `from`, until a page is empty or the API rejects the offset. The 2026-12-23 `SKILL.md` search reported `total` 13,021.
 
 For each package, read the packument, confirm a public source repo when the URL is GitHub, GitLab, or Codeberg, and otherwise list the tarball. Keep a seed only after the skill filename is confirmed.
 
 ## PyPI
 
-Download `https://pypi.org/simple/` once with the Simple JSON Accept header. The 2026-12-23 index was about 48 MB and listed 975,964 projects. Keep the 1,557 names that contain `skill`. For each name, read `/pypi/{name}/json`, confirm a source repo when possible, and otherwise inspect the sdist.
+`--full` downloads `https://pypi.org/simple/` once with the Simple JSON Accept header. The 2026-12-23 index was about 48 MB and listed 975,964 projects. Keep the 1,557 names that contain `skill`. For each name, read `/pypi/{name}/json`, confirm a source repo when possible, and otherwise inspect the sdist.
 
 This name filter misses packages whose names do not contain `skill`. PyPI HTML search stays out of scope. Record that recall limit in the scan summary.
 
 ## Hugging Face
 
-Page `GET https://huggingface.co/api/search/full-text` for `SKILL.md` and `skill.md` with `limit` and `skip`. `skip=2` returned later hits on 2026-12-23, and the `SKILL.md` estimate was 899.
+`--full` pages `GET https://huggingface.co/api/search/full-text` for `SKILL.md` and `skill.md` with `limit` and `skip`. `skip=2` returned later hits on 2026-12-23, and the `SKILL.md` estimate was 899.
 
 Full-text hits include README and dataset-card mentions. Open each public repo tree and keep the hit only when a `SKILL.md` or `skill.md` file is present. Skip private and gated repos. Do not treat a card mention as a root.
 
 ## GitLab
 
-GitLab.com has no usable global filename search for this collector. Page public project search for `SKILL.md`, `skill.md`, and `agent skills`, then read each candidate tree.
+GitLab.com has no usable global filename search for this collector. `--full` pages public project search for `SKILL.md`, `skill.md`, and `agent skills`, then reads each candidate tree to exhaustion.
 
 On 2026-12-23 those searches reported 42, 42, and 552 projects. Follow `x-next-page`. If an unauthenticated offset passes GitLab's project-list limit, continue with keyset pagination.
 
@@ -71,7 +80,7 @@ A project whose name, path, and description omit those query strings will not ap
 
 ## Codeberg
 
-Use `GET /api/v1/repos/search` and page it, with `limit` at most 50. Send `CODEBERG_TOKEN`, `FORGEJO_TOKEN`, or `GITEA_TOKEN` when one is set. Wait 2 seconds between Codeberg calls.
+`--full` uses `GET /api/v1/repos/search` and pages it, with `limit` at most 50. Send `CODEBERG_TOKEN`, `FORGEJO_TOKEN`, or `GITEA_TOKEN` when one is set. Wait 2 seconds between Codeberg calls. A full Codeberg scan does not fall back to the owner walk.
 
 On 2026-12-23, anonymous search returned HTTP 429 with the Codeberg search-block message, while repo metadata, owner repo lists, user search, org listing, and git trees still returned 200. The baseline rate-limit header was nearly unused, so retrying the same anonymous search does not clear the block. No Codeberg token was set on the collector.
 
@@ -79,15 +88,16 @@ The bounded owner walk is a fallback for a sample. It is not the full scan. Code
 
 Start the Codeberg full scan only when repo search returns 200. If search is still blocked and no token is available, leave Codeberg pending and scan the other platforms.
 
-## Before the scan starts
+## Implemented before any scan
 
-These code changes are still needed. They are not part of the Codeberg sample fix:
+These changes are in `collectors/platform_discover.py`. They do not start the scan:
 
-- Remove the sample caps and page each platform to exhaustion or to a recorded API limit.
-- Write checkpoints so a stopped scan can resume.
-- Raise GitLab tree paging for large repositories.
-- Page Codeberg git trees when a recursive tree is truncated.
-- Keep GitHub confirmation authenticated for the skills.sh, npm, and PyPI volume.
+- `--full` removes the sample caps and pages each platform to exhaustion or to a recorded API limit.
+- `--checkpoint` records processed candidates and confirmed seeds so a stopped scan can resume.
+- GitLab tree paging continues until the tree ends when `--full` is set.
+- Codeberg git trees page while a recursive tree is truncated or a page is full, up to 50 pages.
+- A truncated GitHub recursive tree is walked one directory at a time.
+- GitHub confirmation still sends `GH_TOKEN` when it is set.
 
 ## What this scan does not do
 

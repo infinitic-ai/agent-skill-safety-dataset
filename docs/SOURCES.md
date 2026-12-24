@@ -30,7 +30,7 @@ Other public registries/docs sites may be added here **only** as hosts of `SKILL
 
 Respect robots.txt, published Terms of Service, API rate limits, and crawl-delay norms. Prefer official APIs over HTML scraping.
 
-CLI: `python3 collectors/platform_discover.py --dry-run`. A full discovery run is separate from this allowlist and starts only when asked.
+CLI: `python3 collectors/platform_discover.py --dry-run`. A full discovery run is separate from this allowlist and starts only when asked. The full-scan command is `docs/DISCOVERY_SCAN.md`.
 
 Option C fetch (`collectors/option_c_fetch.py`) remains GitHub-only. A non-GitHub seed may be recorded by discovery, and `load_seeds` rejects it until a host-aware fetcher exists. When npm, PyPI, or skills.sh resolves to a public GitHub repo and the `SKILL.md` path is confirmed there, the seed is emitted with `host=github`.
 
