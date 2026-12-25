@@ -62,6 +62,7 @@ python3 collectors/github_skills_search.py --dry-run
 python3 collectors/github_skills_search.py --live-sample --max-hits 5
 python3 collectors/platform_discover.py --dry-run
 # Full multi-platform discovery: docs/DISCOVERY_SCAN.md. Pagination is ready. Start that scan only when asked.
+# Ongoing discovery status for collaborators: docs/DISCOVERY_PROGRESS.md.
 
 # M0 Option C smoke test (needs GH_TOKEN) — see docs/M0.md
 python3 -m collectors.run_m0 --seeds collectors/fixtures/m0_seeds.json --out-dir /tmp/m0_out

@@ -1,9 +1,9 @@
 {
   "milestone": "M3",
-  "updated_at": "2026-12-19T08:40:00Z",
+  "updated_at": "2026-12-25T15:29:10Z",
   "status": "collect_started",
   "m2_token_baseline": 10191650,
   "combined_target_tokens": 100000000,
   "m3_target_new_tokens": 89808350,
-  "notes": "Long-running tmux: partition discover → merge seeds → run_m3 to /tmp/m3_out. Human audit deferred until 1B."
+  "notes": "Long-running tmux: partition discover → merge seeds → run_m3 to /tmp/m3_out. Human audit deferred until 1B. Current multi-platform discovery status is recorded in docs/DISCOVERY_PROGRESS.md."
 }
